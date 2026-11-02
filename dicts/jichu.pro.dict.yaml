@@ -11409,9 +11409,9 @@ sort: by_weight
 查车	ia;md ie;aa	387
 茶城	ia;cm ig;ti	257
 叉乘	ia;yd ig;pb	244
-茶匙	ia;cm ii;bu	675
+插翅	ia;fi ii;yv	675
 差池	ia;yg ii;dy	298
-插翅	ia;fi ii;yv	238
+茶匙	ia;cm ii;bu	238
 查重	ia;md is;pa	3090
 茶宠	ia;cm is;bl	630
 查出	ia;md iu;aa	4760
@@ -15389,9 +15389,9 @@ sort: by_weight
 冲绳	is;dv ug;sd	1155
 崇圣	is;uz ug;ty	743
 虫声	is;ad ug;um	484
-充实	is;wy ui;bt	8264
-重拾	is;pa ui;fh	2081
-重试	is;pa ui;yu	910
+重试	is;pa ui;yu	8264
+充实	is;wy ui;bt	2081
+重拾	is;pa ui;fh	910
 重施	is;pa ui;fy	711
 虫师	is;ad ui;ab	556
 崇实	is;uz ui;bt	338
@@ -24030,6 +24030,7 @@ sort: by_weight
 滴着	di;dd ve;yo	109
 抵折	di;fd ve;fj	62
 地震	di;ty vf;yi	7944
+低帧	di;rd vf;jv	439
 敌阵	di;wu vf;ei	276
 地政	di;ty vg;wv	38
 地址	di;ty vi;tv	43574
@@ -36802,6 +36803,7 @@ sort: by_weight
 高着	gk;wk vk;yo	97
 高者	gk;wk ve;ol	232
 高枕	gk;wk vf;mg	91
+高帧	gk;wk vf;jv	73
 高政	gk;wk vg;wv	1066
 高拯	gk;wk vg;fi	129
 告知	gk;kn vi;ku	14808
@@ -46978,10 +46980,11 @@ sort: by_weight
 后手	hb;pk ub;pa	3554
 后收	hb;pk ub;wj	1408
 后首	hb;pk ub;qz	1260
-后述	hb;pk uu;zu	945
+后束	hb;pk uu;ad	945
 后蜀	hb;pk uu;si	898
 厚书	hb;iz uu;ad	850
 后书	hb;pk uu;ad	784
+后述	hb;pk uu;zu	645
 后熟	hb;pk uu;hu	614
 侯叔	hb;ru uu;yx	454
 后说	hb;pk uo;yd	851
@@ -53525,6 +53528,7 @@ sort: by_weight
 家督	jw;bu du;ou	972
 夹断	jw;fb dr;ja	163
 甲队	jw;aa dv;er	729
+加对	jw;lk dv;cy	310
 嘉顿	jw;uj dp;yt	603
 加多	jw;lk do;xx	433
 价额	jw;rj ee;yk	634
@@ -70886,6 +70890,7 @@ sort: by_weight
 两门	ld;ad mf;dg	5878
 梁门	ld;md mf;dg	500
 两米	ld;ad mi;dd	2116
+粮米	ld;ml mi;dd	134
 量米	ld;ol mi;dd	62
 凉面	ld;dj mm;aa	4415
 两面	ld;ad mm;aa	910
@@ -74327,6 +74332,7 @@ sort: by_weight
 乱按	lr;ug an;fa	716
 乱摆	lr;ug bl;fb	62
 卵白	lr;pd bl;pa	9
+乱报	lr;ug bk;fy	145
 乱蹦	lr;ug bg;zb	110
 乱编	lr;ug bm;sb	765
 乱兵	lr;ug by;qb	148
@@ -74964,9 +74970,9 @@ sort: by_weight
 罗宋	lo;sx ss;bm	1116
 落俗	lo;cl su;rg	3118
 落苏	lo;cl su;cb	62
-啰嗦	lo;kl so;ks	10164
-落锁	lo;cl so;jb	734
-啰唆	lo;kl so;kj	622
+啰唆	lo;kl so;kj	10164
+啰嗦	lo;kl so;ks	734
+落锁	lo;cl so;jb	622
 洛塔	lo;dg ta;td	873
 落台	lo;cl tl;sk	62
 落胎	lo;cl tl;ot	62
@@ -83113,6 +83119,7 @@ sort: by_weight
 闹春	nk;mu ip;of	549
 闹大	nk;mu da;ad	1024
 脑袋	nk;ox dl;yd	23861
+孬蛋	nk;bh dj;ip	12
 闹到	nk;mu dk;dv	1334
 闹得	nk;mu de;xc	2672
 闹的	nk;mu de;bu	1777
@@ -84019,6 +84026,7 @@ sort: by_weight
 泥灸	ni;dn jq;hj	94
 你救	ni;re jq;wq	75
 拟就	ni;fy jq;yj	60
+你卡	ni;re ka;ub	646
 尼卡	ni;ub ka;ub	392
 你看	ni;re kj;ou	51169
 尼堪	ni;ub kj;tu	611
@@ -84821,7 +84829,7 @@ sort: by_weight
 您那	nn;xn na;el	185
 您呢	nn;xn ne;kn	220
 您能	nn;xn ng;sb	1736
-您怕	nn;xn pa;xb	0
+您怕	nn;xn pa;xb	40
 您瞧	nn;xn qc;oj	57
 您请	nn;xn qy;yq	113
 您去	nn;xn qu;ts	361
@@ -95022,7 +95030,7 @@ sort: by_weight
 去哭	qu;ts ku;kq	106
 区块	qu;ki ky;td	3545
 取款	qu;ey kr;qu	1369
-曲髋	qu;aa kr;gk	369
+屈髋	qu;ui kr;gk	369
 去蜡	qu;ts la;ix	62
 去啦	qu;ts la;kl	62
 取来	qu;ey ll;am	396
@@ -100895,6 +100903,7 @@ sort: by_weight
 筛片	ul;vu pm;pa	194
 晒青	ul;ox qy;of	684
 筛去	ul;vu qu;ts	88
+晒肉	ul;ox rb;ad	45
 筛入	ul;vu ru;pd	832
 筛沙	ul;vu ua;du	62
 晒晒	ul;ox ul;ox	769
@@ -102013,7 +102022,8 @@ sort: by_weight
 尚书	uh;xk uu;ad	3808
 上书	uh;aa uu;ad	2857
 上树	uh;aa uu;md	602
-上疏	uh;aa uu;pi	521
+上束	uh;aa uu;ad	521
+上疏	uh;aa uu;pi	321
 商数	uh;wk uu;wl	292
 尚属	uh;xk uu;uy	244
 上水	uh;aa uv;ad	421
@@ -109788,8 +109798,7 @@ sort: by_weight
 水肺	uv;ad fz;of	97
 水沸	uv;ad fz;df	94
 水分	uv;ad ff;bd	15744
-水份	uv;ad ff;rf	665
-水粉	uv;ad ff;mf	532
+水粉	uv;ad ff;mf	632
 水封	uv;ad fg;cg	113
 水风	uv;ad fg;ji	102
 水丰	uv;ad fg;aa	92
@@ -113005,7 +113014,8 @@ sort: by_weight
 所放	so;hj fh;wf	1098
 所费	so;hj fz;bf	204
 索菲	so;sb fz;cf	194
-索粉	so;sb ff;mf	693
+嗍粉	so;ko ff;mf	693
+索粉	so;sb ff;mf	339
 缩缝	so;ss fg;sf	711
 所封	so;hj fg;cg	597
 所附	so;hj fu;ef	286
@@ -113132,6 +113142,7 @@ sort: by_weight
 所卖	so;hj ml;um	654
 锁门	so;jb mf;dg	973
 索面	so;sb mm;aa	698
+嗍面	so;ko mm;aa	233
 所灭	so;hj mx;ah	421
 索命	so;sb my;re	402
 所谋	so;hj mb;ym	66
@@ -119378,6 +119389,7 @@ sort: by_weight
 投海	tb;fu hl;dm	72
 透汗	tb;zx hj;dg	31
 偷汉	tb;ry hj;dy	29
+投行	tb;fu hh;xi	1836
 头号	tb;dd hk;kk	1994
 偷喝	tb;ry he;kh	204
 投河	tb;fu he;dk	185
@@ -119604,7 +119616,6 @@ sort: by_weight
 偷心	tb;ry xn;dd	254
 透心	tb;zx xn;dd	241
 投信	tb;fu xn;ry	229
-投行	tb;fu xy;xi	1836
 头型	tb;dd xy;tx	113
 偷腥	tb;ry xy;ox	90
 头绪	tb;dd xu;sv	2003
@@ -122961,8 +122972,8 @@ sort: by_weight
 违法	wz;zw fa;dq	9866
 未发	wz;ex fa;ay	499
 微法	wz;xw fa;dq	449
-喂饭	wz;kw fj;uf	10591
-违反	wz;zw fj;py	527
+违反	wz;zw fj;py	10591
+喂饭	wz;kw fj;uf	527
 违犯	wz;zw fj;qe	150
 唯饭	wz;kv fj;uf	120
 胃反	wz;ot fj;py	96
@@ -128557,6 +128568,7 @@ sort: by_weight
 夏收	xw;wz ub;wj	680
 下属	xw;ab uu;uy	15970
 下述	xw;ab uu;zu	985
+下束	xw;ab uu;ad	304
 夏树	xw;wz uu;md	232
 下书	xw;ab uu;ad	185
 夏叔	xw;wz uu;yx	148
@@ -129415,12 +129427,12 @@ sort: by_weight
 嫌弃	xm;nj qi;cs	13383
 掀起	xm;fx qi;zj	4970
 限期	xm;eg qi;oq	891
-氙气	xm;qu qi;py	803
-先期	xm;ne qi;oq	584
-险企	xm;ea qi;rv	323
-仙气	xm;ru qi;py	222
-贤妻	xm;by qi;na	147
-险棋	xm;ea qi;mq	117
+仙气	xm;ru qi;py	803
+贤妻	xm;by qi;na	584
+险棋	xm;ea qi;mq	323
+氙气	xm;qu qi;py	222
+先期	xm;ne qi;oq	147
+险企	xm;ea qi;rv	117
 闲气	xm;mm qi;py	93
 现期	xm;wj qi;oq	74
 仙器	xm;ru qi;kk	59
@@ -132929,7 +132941,8 @@ sort: by_weight
 解数	xx;jn uu;wl	304
 谢叔	xx;yu uu;yx	243
 鞋刷	xx;gg uw;dj	53
-泄水	xx;du uv;ad	1755
+写谁	xx;by uv;yv	1755
+泄水	xx;du uv;ad	310
 邪说	xx;ey uo;yd	122
 写死	xx;by si;db	842
 邪祟	xx;ey sv;ui	204
@@ -132942,8 +132955,8 @@ sort: by_weight
 泄题	xx;du ti;uy	662
 写题	xx;by ti;uy	288
 楔体	xx;mq ti;rb	157
-谢天	xx;yu tm;ad	150
-些天	xx;ec tm;ad	36
+些天	xx;ec tm;ad	150
+谢天	xx;yu tm;ad	36
 协调	xx;ub tc;yv	14381
 谐调	xx;yj tc;yv	1312
 协同	xx;ub ts;kk	7894
@@ -152805,6 +152818,7 @@ sort: by_weight
 獐子	vh;qv zi;aa	121
 杖子	vh;mv zi;aa	96
 张总	vh;gi zs;xk	1250
+涨租	vh;dv zu;hq	59
 张嘴	vh;gi zv;kj	3693
 掌嘴	vh;uk zv;kj	693
 找爱	vk;fg ai;vy	0
@@ -155472,8 +155486,8 @@ sort: by_weight
 志丹	vi;xu dj;pd	39
 掷弹	vi;fv dj;gd	37
 只当	vi;kb dh;xx	1294
+治党	vi;dt dh;ek	355
 值当	vi;rv dh;xx	178
-治党	vi;dt dh;ek	142
 志当	vi;xu dh;xx	113
 支挡	vi;uy dh;fd	90
 知道	vi;ku dk;zu	196442
@@ -156113,6 +156127,7 @@ sort: by_weight
 支脉	vi;uy ml;oy	2734
 只卖	vi;kb ml;um	128
 直埋	vi;uq ml;tl	100
+枝蔓	vi;mv mj;cm	1781
 致盲	vi;wv mh;ow	534
 只猫	vi;kb mk;qm	499
 制帽	vi;dg mk;jm	150
@@ -156640,7 +156655,6 @@ sort: by_weight
 支腿	vi;uy tv;ot	773
 之外	vi;dd wl;xb	115310
 只玩	vi;kb wj;wy	1875
-枝蔓	vi;mv wj;cm	1781
 纸碗	vi;su wj;uw	1688
 至晚	vi;tv wj;om	1058
 指望	vi;fv wh;wo	21343
@@ -157862,6 +157876,7 @@ sort: by_weight
 中枢	vs;aa uu;mq	2050
 种树	vs;hv uu;md	1585
 众数	vs;rc uu;wl	436
+中束	vs;aa uu;ad	333
 中书	vs;aa uu;ad	282
 种属	vs;hv uu;uy	225
 钟叔	vs;jv uu;yx	180
@@ -163049,7 +163064,8 @@ sort: by_weight
 作字	zo;rv zi;bz	97
 座子	zo;gz zi;aa	77
 做足	zo;rg zu;kv	1008
-左足	zo;ug zu;kv	958
+做组	zo;rg zu;sq	958
+左足	zo;ug zu;kv	200
 坐坐	zo;tc zo;tc	6462
 做做	zo;rg zo;rg	2084
 做作	zo;rg zo;rv	1055
@@ -169777,7 +169793,6 @@ sort: by_weight
 把家搬	ba;fb jw;bu bj;fb	536
 把加班	ba;fb jw;lk bj;dw	384
 把家产	ba;fb jw;bu ij;wi	567
-把家长	ba;fb jw;bu ih;pd	670
 把家当	ba;fb jw;bu dh;xx	468
 把假的	ba;fb jw;rj de;bu	482
 把家底	ba;fb jw;bu di;gd	526
@@ -169832,6 +169847,7 @@ sort: by_weight
 把家业	ba;fb jw;bu ye;aa	400
 八加一	ba;pd jw;lk yi;aa	248
 把甲鱼	ba;fb jw;aa yu;da	396
+把家长	ba;fb jw;bu vh;pd	670
 把驾照	ba;fb jw;mj vk;hv	558
 把价值	ba;fb jw;rj vi;rv	675
 把家中	ba;fb jw;bu vs;aa	66
@@ -173502,6 +173518,7 @@ sort: by_weight
 把头放	ba;fb tb;dd fh;wf	558
 把头伏	ba;fb tb;dd fu;rq	297
 把头给	ba;fb tb;dd gz;sh	441
+把投行	ba;fb tb;fu hh;xi	342
 把头和	ba;fb tb;dd he;hk	436
 把头巾	ba;fb tb;dd jn;aa	464
 把头靠	ba;fb tb;dd kk;fg	702
@@ -173528,7 +173545,6 @@ sort: by_weight
 把头探	ba;fb tb;dd tj;fm	576
 把头往	ba;fb tb;dd wh;xv	549
 把头像	ba;fb tb;dd xd;rx	598
-把投行	ba;fb tb;fu xy;xi	342
 把头摇	ba;fb tb;dd yk;ff	549
 把头也	ba;fb tb;dd ye;gg	342
 把头一	ba;fb tb;dd yi;aa	603
@@ -196896,6 +196912,7 @@ sort: by_weight
 玻璃翠	bo;wp li;wl cv;yz	360
 玻璃带	bo;wp li;wl dl;jb	446
 玻璃刀	bo;wp li;wl dk;gp	22
+玻璃的	bo;wp li;wl de;bu	559
 玻璃灯	bo;wp li;wl dg;hd	19
 玻璃底	bo;wp li;wl di;gd	644
 玻璃店	bo;wp li;wl dm;gv	6
@@ -201590,6 +201607,7 @@ sort: by_weight
 不卡吧	bu;ad ka;ub ba;kb	230
 不卡点	bu;ad ka;ub dm;hv	180
 不卡顿	bu;ad ka;ub dp;yt	502
+补卡费	bu;yb ka;ub fz;bf	49
 不卡粉	bu;ad ka;ub ff;mf	35
 不卡机	bu;ad ka;ub ji;mj	464
 不卡了	bu;ad ka;ub le;aa	621
@@ -230055,7 +230073,6 @@ sort: by_weight
 从产品	cs;rr ij;wi pn;kk	1161
 从产生	cs;rr ij;wi ug;na	598
 从长安	cs;rr ih;pd an;bn	760
-从长辈	cs;rr ih;pd bz;if	549
 从常德	cs;rr ih;jk de;xx	436
 从场地	cs;rr ih;ty di;ty	522
 从厂房	cs;rr ih;ap fh;hf	410
@@ -233709,6 +233726,7 @@ sort: by_weight
 从站台	cs;rr vj;lv tl;sk	495
 从站在	cs;rr vj;lv zl;ut	428
 从站着	cs;rr vj;lv ve;yo	270
+从长辈	cs;rr vh;pd bz;if	549
 从账本	cs;rr vh;bi bf;aa	274
 从章程	cs;rr vh;lz ig;hi	225
 从账房	cs;rr vh;bi fh;hf	256
@@ -237021,7 +237039,6 @@ sort: by_weight
 大吊车	da;ad dc;kj ie;aa	490
 大吊灯	da;ad dc;kj dg;hd	608
 大调动	da;ad dc;yv ds;ly	477
-大调解	da;ad dc;yv jx;jn	441
 打掉了	da;fd dc;fv le;aa	735
 打掉你	da;fd dc;fv ni;re	477
 打吊瓶	da;fd dc;kj py;wb	179
@@ -237034,7 +237051,6 @@ sort: by_weight
 大雕鸮	da;ad dc;vv xc;nh	279
 大调研	da;ad dc;yv yj;uk	558
 打吊针	da;fd dc;kj vf;ju	207
-大调整	da;ad dc;yv vg;vi	1017
 大跌的	da;ad dx;zu de;bu	52
 大爹爹	da;ad dx;fd dx;fd	207
 大跌后	da;ad dx;zu hb;pk	734
@@ -239733,7 +239749,7 @@ sort: by_weight
 大口吃	da;ad kb;aa ii;kq	1044
 大口袋	da;ad kb;aa dl;yd	148
 大口地	da;ad kb;aa de;ty	52
-大口的	da;ad kb;aa de;bu	52
+大口的	da;ad kb;aa de;bu	50
 打口碟	da;fd kb;aa dx;um	472
 大口喝	da;ad kb;aa he;kh	91
 大口径	da;ad kb;aa jy;xg	1083
@@ -243182,11 +243198,13 @@ sort: by_weight
 打天钟	da;fd tm;ad vs;jv	90
 大天尊	da;ad tm;ad zp;cq	454
 大条幅	da;ad tc;wm fu;jf	351
+大调解	da;ad tc;yv jx;jn	441
 大条了	da;ad tc;wm le;aa	513
 大条氏	da;ad tc;wm ui;pg	90
 大跳水	da;ad tc;zv uv;ad	179
 大跳台	da;ad tc;zv tl;sk	207
 大挑战	da;ad tc;fv vj;gv	122
+大调整	da;ad tc;yv vg;vi	1017
 打条子	da;fd tc;wm zi;aa	3
 大贴吧	da;ad tx;bv ba;kb	518
 答贴吧	da;vh tx;bv ba;kb	163
@@ -243336,6 +243354,7 @@ sort: by_weight
 大头根	da;ad tb;dd gf;mg	194
 大头狗	da;ad tb;dd gb;qj	374
 大头鬼	da;ad tb;dd gv;pd	173
+大投行	da;ad tb;fu hh;xi	796
 大头宏	da;ad tb;dd hs;bh	4
 大头花	da;ad tb;dd hw;ch	324
 大头化	da;ad tb;dd hw;rb	42
@@ -243367,7 +243386,6 @@ sort: by_weight
 大头虾	da;ad tb;dd xw;ix	19
 大头像	da;ad tb;dd xd;rx	88
 大头鞋	da;ad tb;dd xx;gg	31
-大投行	da;ad tb;fu xy;xi	796
 大头兴	da;ad tb;dd xy;ba	65
 大头羊	da;ad tb;dd yh;da	234
 大头鱼	da;ad tb;dd yu;da	97
@@ -269000,6 +269018,7 @@ sort: by_weight
 定量限	dy;bp ld;ol xm;eg	405
 顶梁柱	dy;yd ld;md vu;mv	992
 叮铃铃	dy;kd ly;jl ly;jl	113
+丁零零	dy;aa ly;yl ly;yl	68
 定硫仪	dy;bp lq;ui yi;ry	50
 顶楼吧	dy;yd lb;ml ba;kb	180
 定路线	dy;bp lu;zg xm;sj	9
@@ -278432,7 +278451,7 @@ sort: by_weight
 多洛斯	do;xx lo;dg si;jq	418
 多洛丝	do;xx lo;dg si;aa	148
 多罗丝	do;xx lo;sx si;aa	122
-多啰嗦	do;xx lo;kl so;ks	644
+多啰唆	do;xx lo;kl so;kj	644
 多萝塔	do;xx lo;cl ta;td	202
 多罗塔	do;xx lo;sx ta;td	122
 多萝特	do;xx lo;cl te;ns	266
@@ -283277,7 +283296,6 @@ sort: by_weight
 发录音	fa;ay lu;au yn;lo	19
 法鲁兹	fa;dq lu;yo zi;qy	279
 法轮殿	fa;dq lp;il dm;ug	234
-法轮功	fa;dq lp;il gs;lg	28
 发论文	fa;ay lp;yl wf;wi	855
 发轮子	fa;ay lp;il zi;aa	297
 法洛法	fa;dq lo;dg fa;dq	374
@@ -300680,6 +300698,7 @@ sort: by_weight
 该同学	gl;yh ts;kk xt;zb	783
 该同志	gl;yh ts;kk vi;xu	144
 该通知	gl;yh ts;zy vi;ku	130
+该投行	gl;yh tb;fu hh;xi	410
 改透镜	gl;wj tb;zx jy;jj	212
 该头盔	gl;yh tb;dd kv;mh	378
 该偷懒	gl;yh tb;ry lj;xl	410
@@ -300689,7 +300708,6 @@ sort: by_weight
 该头衔	gl;yh tb;dd xm;xj	495
 改头像	gl;wj tb;dd xd;rx	522
 该偷笑	gl;yh tb;ry xc;vy	482
-该投行	gl;yh tb;fu xy;xi	410
 该投资	gl;yh tb;fu zi;bc	986
 该图案	gl;yh tu;kd an;ma	428
 该突变	gl;yh tu;xq bm;wy	392
@@ -326704,6 +326722,7 @@ sort: by_weight
 还在用	hl;zb zl;ut ys;kf	1120
 还在于	hl;zb zl;ut yu;aa	2154
 还在涨	hl;zb zl;ut vh;dv	176
+还在找	hl;zb zl;ut vk;fg	449
 还在招	hl;zb zl;ut vk;fv	47
 还在这	hl;zb zl;ut ve;zw	1238
 还在做	hl;zb zl;ut zo;rg	981
@@ -328035,7 +328054,6 @@ sort: by_weight
 航道局	hh;vk dk;zu ju;uk	16
 巷道口	hh;sg dk;zu kb;aa	360
 航道桥	hh;vk dk;zu qc;mq	396
-行道树	hh;xi dk;zu uu;md	860
 航道图	hh;vk dk;zu tu;kd	248
 巷道网	hh;sg dk;zu wh;ki	4
 杭丁顿	hh;mk dy;aa dp;yt	302
@@ -329067,6 +329085,7 @@ sort: by_weight
 好汉语	hk;nz hj;dy yu;yw	472
 好汉子	hk;nz hj;dy zi;aa	72
 号航班	hk;kk hh;vk bj;dw	752
+好行情	hk;nz hh;xi qy;xq	662
 好好啊	hk;nz hk;nz aa;ka	116
 好好爱	hk;nz hk;nz ai;vy	283
 好好办	hk;nz hk;nz bj;lb	508
@@ -329765,7 +329784,7 @@ sort: by_weight
 好伦哥	hk;nz lp;rl ge;kd	6
 好轮胎	hk;nz lp;il tl;ot	504
 好论文	hk;nz lp;yl wf;wi	598
-好啰嗦	hk;nz lo;kl so;ks	518
+好啰唆	hk;nz lo;kl so;kj	518
 好律师	hk;nz lv;xy ui;ab	675
 好旅游	hk;nz lv;fp yb;dz	958
 号码啊	hk;kk ma;um aa;ka	472
@@ -330856,7 +330875,6 @@ sort: by_weight
 好性感	hk;nz xy;xu gj;xx	630
 好性格	hk;nz xy;xu ge;mg	927
 好醒目	hk;nz xy;yx mu;aa	468
-好行情	hk;nz xy;xi qy;xq	662
 好形势	hk;nz xy;pk ui;lv	680
 好形式	hk;nz xy;pk ui;gy	441
 好形象	hk;nz xy;pk xd;du	119
@@ -337431,7 +337449,7 @@ sort: by_weight
 很萝莉	hf;xg lo;cl li;cl	400
 很落寞	hf;xg lo;cl mo;bm	60
 很落魄	hf;xg lo;cl po;gb	69
-很啰嗦	hf;xg lo;kl so;ks	670
+很啰唆	hf;xg lo;kl so;kj	670
 很落伍	hf;xg lo;cl wu;rw	486
 很绿色	hf;xg lv;sl se;db	554
 很麻烦	hf;xg ma;gl fj;hy	9106
@@ -372260,6 +372278,7 @@ sort: by_weight
 鉴红云	jm;jv hs;sg yp;es	4
 尖后段	jm;xd hb;pk dr;ud	243
 睑后面	jm;oa hb;pk mm;aa	76
+肩后束	jm;oh hb;pk uu;ad	60
 睑后缘	jm;oa hb;pk yr;st	45
 尖后支	jm;xd hb;pk vi;uy	45
 键呼出	jm;jj hu;kh iu;aa	405
@@ -373000,6 +373019,7 @@ sort: by_weight
 捡钱包	jm;fq qm;jj bk;gs	482
 睑前面	jm;oa qm;qd mm;aa	4
 见前任	jm;ag qm;qd rf;rr	508
+肩前束	jm;oh qm;qd uu;ad	60
 肩前穴	jm;oh qm;qd xt;bb	153
 睑前缘	jm;oa qm;qd yr;st	45
 坚强啊	jm;ty qd;gs aa;ka	472
@@ -374210,6 +374230,7 @@ sort: by_weight
 见众人	jm;ag vs;rc rf;pd	783
 见众生	jm;ag vs;rc ug;na	662
 简中式	jm;vj vs;aa ui;gy	225
+肩中束	jm;oh vs;aa uu;ad	60
 肩中腧	jm;oh vs;aa uu;oy	52
 建中汤	jm;zy vs;aa th;dy	432
 剑中仙	jm;da vs;aa xm;ru	4
@@ -398172,6 +398193,7 @@ sort: by_weight
 就以这	jq;yj yi;rd ve;zw	47
 就医者	jq;yj yi;ku ve;ol	42
 就一直	jq;yj yi;aa vi;uq	12739
+就一种	jq;yj yi;aa vs;hv	412
 酒一盅	jq;dy yi;aa vs;mv	279
 酒瘾大	jq;dy yn;by da;ad	52
 九音锣	jq;py yn;lo lo;jl	99
@@ -413570,7 +413592,6 @@ sort: by_weight
 快点做	ky;xd dm;hv zo;rg	562
 快掉到	ky;xd dc;fv dk;dv	472
 快掉了	ky;xd dc;fv le;aa	652
-快调整	ky;xd dc;yv vg;vi	788
 快订婚	ky;xd dy;yd hp;nh	410
 快丢了	ky;xd dq;pq le;aa	405
 快动手	ky;xd ds;ly ub;pa	662
@@ -414389,6 +414410,7 @@ sort: by_weight
 快添加	ky;xd tm;dt jw;lk	536
 快跳出	ky;xd tc;zv iu;aa	608
 快跳到	ky;xd tc;zv dk;dv	378
+快调整	ky;xd tc;yv vg;vi	788
 快贴在	ky;xd tx;bv zl;ut	342
 快停车	ky;xd ty;rt ie;aa	526
 快艇队	ky;xd ty;vt dv;er	495
@@ -433233,6 +433255,7 @@ sort: by_weight
 留全尸	lq;td qr;rw ui;ap	374
 留人才	lq;td rf;pd cl;ap	518
 六人份	lq;wb rf;pd ff;rf	356
+留任何	lq;td rf;rr he;rk	498
 六人间	lq;wb rf;pd jm;mo	752
 留人难	lq;td rf;pd nj;vy	477
 六人寝	lq;wb rf;pd qn;by	540
@@ -437621,10 +437644,9 @@ sort: by_weight
 螺丝钻	lo;il si;aa zr;jv	284
 罗宋汤	lo;sx ss;bm th;dy	217
 洛苏湖	lo;dg su;cb hu;dh	50
-啰嗦吧	lo;kl so;ks ba;kb	279
-啰嗦不	lo;kl so;ks bu;ad	526
-啰嗦了	lo;kl so;ks le;aa	891
-啰唆了	lo;kl so;kj le;aa	277
+啰唆吧	lo;kl so;kj ba;kb	279
+啰唆不	lo;kl so;kj bu;ad	526
+啰唆了	lo;kl so;kj le;aa	877
 落锁了	lo;cl so;jb le;aa	169
 罗塔岛	lo;sx ta;td dk;nu	464
 洛泰尔	lo;dg tl;uf er;dx	711
@@ -456855,9 +456877,9 @@ sort: by_weight
 某几箱	mb;mg ji;py xd;vx	102
 某几只	mb;mg ji;py vi;kb	108
 某几周	mb;mg ji;py vb;kt	109
-某家长	mb;mg jw;bu ih;pd	531
 某家属	mb;mg jw;bu uu;uy	706
 某家庭	mb;mg jw;bu ty;gt	441
+某家长	mb;mg jw;bu vh;pd	531
 某件事	mb;mg jm;rn ui;aa	1400
 某建筑	mb;mg jm;zy vu;vg	648
 某教师	mb;mg jc;wx ui;ab	423
@@ -461858,7 +461880,6 @@ sort: by_weight
 南极座	nj;ua ji;mj zo;gz	472
 南佳保	nj;ua jw;rg bk;rd	382
 男嘉宾	nj;tl jw;uj bn;bb	958
-男家长	nj;tl jw;bu ih;pd	320
 南加大	nj;ua jw;lk da;ad	680
 难加工	nj;vy jw;lk gs;aa	432
 南甲宫	nj;ua jw;aa gs;bl	84
@@ -461867,6 +461888,7 @@ sort: by_weight
 南甲庙	nj;ua jw;aa mc;gy	50
 南家桃	nj;ua jw;bu tk;mv	50
 难驾驭	nj;vy jw;mj yu;my	63
+男家长	nj;tl jw;bu vh;pd	320
 南加州	nj;ua jw;lk vb;id	543
 难坚持	nj;vy jm;ty ii;fs	922
 南煎肝	nj;ua jm;hq gj;og	16
@@ -473395,7 +473417,7 @@ sort: by_weight
 你落魄	ni;re lo;cl po;gb	441
 你落入	ni;re lo;cl ru;pd	472
 你落水	ni;re lo;cl uv;ad	405
-你啰嗦	ni;re lo;kl so;ks	436
+你啰唆	ni;re lo;kl so;kj	436
 你落在	ni;re lo;cl zl;ut	432
 你屡次	ni;re lv;ul ci;dq	328
 你滤镜	ni;re lv;dl jy;jj	130
@@ -481022,6 +481044,7 @@ sort: by_weight
 你找几	ni;re vk;fg ji;py	156
 你召集	ni;re vk;kd ji;vm	140
 你赵家	ni;re vk;zi jw;bu	324
+你找见	ni;re vk;fg jm;ag	108
 你招进	ni;re vk;fv jn;zj	410
 你照旧	ni;re vk;hv jq;ao	212
 你召开	ni;re vk;kd kl;ac	207
@@ -485952,8 +485975,8 @@ sort: by_weight
 女机长	nv;aa ji;mj vh;pd	338
 女记者	nv;aa ji;yj ve;ol	981
 女嘉宾	nv;aa jw;uj bn;bb	1022
-女家长	nv;aa jw;bu ih;pd	572
 女家教	nv;aa jw;bu jc;wx	274
+女家长	nv;aa jw;bu vh;pd	572
 女间谍	nv;aa jm;mo dx;ym	675
 女剑客	nv;aa jm;da ke;bg	364
 女剑士	nv;aa jm;da ui;aa	436
@@ -505493,7 +505516,6 @@ sort: by_weight
 请点赞	qy;yq dm;hv zj;bx	1044
 情调啊	qy;xq dc;yv aa;ka	572
 情调吧	qy;xq dc;yv ba;kb	585
-请调整	qy;yq dc;yv vg;vi	608
 请动了	qy;yq ds;ly le;aa	315
 氢动力	qy;qg ds;ly li;gp	544
 清东陵	qy;dq ds;ad ly;el	35
@@ -507097,6 +507119,8 @@ sort: by_weight
 清暑殿	qy;dq uu;ov dm;ug	297
 轻熟风	qy;ig uu;hu fg;ji	486
 轻熟感	qy;ig uu;hu gj;xx	288
+请梳理	qy;yq uu;mi li;wl	153
+情书里	qy;xq uu;ad li;aa	84
 轻熟龄	qy;ig uu;hu ly;il	13
 轻熟男	qy;ig uu;hu nj;tl	423
 轻熟女	qy;ig uu;hu nv;aa	752
@@ -507321,6 +507345,7 @@ sort: by_weight
 擎天柱	qy;uj tm;ad vu;mv	3595
 轻佻的	qy;ig tc;rv de;bu	173
 请挑选	qy;yq tc;fv xr;zx	333
+请调整	qy;yq tc;yv vg;vi	608
 青铁冠	qy;of tx;ju gr;bc	270
 轻铁市	qy;ig tx;ju ui;wj	180
 倾听吧	qy;rq ty;kj ba;kb	266
@@ -509800,7 +509825,6 @@ sort: by_weight
 去锻炼	qu;ts dr;jd lm;hd	990
 去对吧	qu;ts dv;cy ba;kb	396
 去对比	qu;ts dv;cy bi;bb	806
-区队长	qu;ki dv;er ih;pd	598
 去对待	qu;ts dv;cy dl;xs	994
 去对方	qu;ts dv;cy fh;wd	837
 去对付	qu;ts dv;cy fu;rc	386
@@ -509810,6 +509834,7 @@ sort: by_weight
 去对了	qu;ts dv;cy le;aa	490
 取对数	qu;ey dv;cy uu;wl	612
 取对象	qu;ey dv;cy xd;du	16
+区队长	qu;ki dv;er vh;pd	598
 趣多多	qu;zq do;xx do;xx	60
 去多久	qu;ts do;xx jq;pd	752
 去多了	qu;ts do;xx le;aa	783
@@ -530317,6 +530342,8 @@ sort: by_weight
 赏黄金	uh;bk hd;cb jn;ra	327
 上黄泥	uh;aa hd;cb ni;dn	288
 上黄山	uh;aa hd;cb uj;aa	540
+上回的	uh;aa hv;kk de;bu	661
+商会的	uh;wk hv;ry de;bu	97
 上会儿	uh;aa hv;ry er;pg	19
 商会法	uh;wk hv;ry fa;dq	284
 上会稿	uh;aa hv;ry gk;hg	220
@@ -565721,7 +565748,6 @@ sort: by_weight
 所以叫	so;hj yi;rd jc;kj	1152
 所以就	so;hj yi;rd jq;yj	14689
 所依据	so;hj yi;ry ju;fj	458
-嗦一口	so;ks yi;aa kb;aa	266
 嗍一口	so;ko yi;aa kb;aa	52
 所以来	so;hj yi;rd ll;am	1305
 所以两	so;hj yi;rd ld;ad	1120
@@ -571735,7 +571761,6 @@ sort: by_weight
 它家菜	ta;bb jw;bu cl;cc	322
 他夹菜	ta;ry jw;fb cl;cc	283
 他家差	ta;ry jw;bu ia;yg	585
-他家长	ta;ry jw;bu ih;pd	850
 他家炒	ta;ry jw;bu ik;hu	594
 他驾车	ta;ry jw;mj ie;aa	603
 他家吃	ta;ry jw;bu ii;kq	1292
@@ -571890,6 +571915,7 @@ sort: by_weight
 他家再	ta;ry jw;bu zl;aa	270
 他架在	ta;ry jw;mj zl;ut	154
 他家炸	ta;ry jw;bu va;hv	472
+他家长	ta;ry jw;bu vh;pd	850
 他家找	ta;ry jw;bu vk;fg	544
 他家这	ta;ry jw;bu ve;zw	850
 他驾着	ta;ry jw;mj ve;yo	327
@@ -573988,7 +574014,6 @@ sort: by_weight
 他落水	ta;ry lo;cl uv;ad	374
 塔罗斯	ta;td lo;sx si;jq	760
 塔洛斯	ta;td lo;dg si;jq	475
-他啰嗦	ta;ry lo;kl so;ks	436
 他啰唆	ta;ry lo;kl so;kj	175
 他落网	ta;ry lo;cl wh;ki	315
 他落下	ta;ry lo;cl xw;ab	486
@@ -584691,7 +584716,7 @@ sort: by_weight
 太落后	tl;dd lo;cl hb;pk	185
 钛螺丝	tl;jt lo;il si;aa	346
 泰罗斯	tl;uf lo;sx si;jq	99
-太啰嗦	tl;dd lo;kl so;ks	738
+太啰唆	tl;dd lo;kl so;kj	738
 太落伍	tl;dd lo;cl wu;rw	31
 泰旅局	tl;uf lv;fp ju;uk	374
 钛滤器	tl;jt lv;dl qi;kk	45
@@ -594746,7 +594771,8 @@ sort: by_weight
 铁掌帮	tx;ju vh;uk bh;jb	508
 贴照片	tx;bv vk;hv pm;pa	644
 贴着脸	tx;bv ve;yo lm;oa	47
-铁着呢	tx;ju ve;yo ne;kn	212
+贴着呢	tx;bv ve;yo ne;kn	212
+铁着呢	tx;ju ve;yo ne;kn	109
 贴着墙	tx;bv ve;yo qd;th	179
 贴着我	tx;bv ve;yo wo;pd	66
 铁砧山	tx;ju vf;uv uj;aa	468
@@ -598465,6 +598491,10 @@ sort: by_weight
 偷孩子	tb;ry hl;zh zi;aa	562
 头汗出	tb;dd hj;dg iu;aa	256
 偷汉子	tb;ry hj;dy zi;aa	47
+投行啊	tb;fu hh;xi aa;ka	346
+投行吧	tb;fu hh;xi ba;kb	248
+投行部	tb;fu hh;xi bu;ek	927
+投行业	tb;fu hh;xi ye;aa	990
 头好吧	tb;dd hk;nz ba;kb	450
 头好大	tb;dd hk;nz da;ad	711
 头号的	tb;dd hk;kk de;bu	441
@@ -599152,13 +599182,8 @@ sort: by_weight
 透心凉	tb;zx xn;dd ld;dj	430
 偷心贼	tb;ry xn;dd zz;br	302
 偷心者	tb;ry xn;dd ve;ol	144
-投行啊	tb;fu xy;xi aa;ka	346
-投行吧	tb;fu xy;xi ba;kb	248
-投行部	tb;fu xy;xi bu;ek	927
 偷腥猫	tb;ry xy;ox mk;qm	117
 透性酶	tb;zx xy;xu mz;ym	10
-投行时	tb;fu xy;xi ui;oc	446
-投行业	tb;fu xy;xi ye;aa	990
 头胸部	tb;dd xs;ox bu;ek	22
 头胸甲	tb;dd xs;ox jw;aa	9
 头绪吧	tb;dd xu;sv ba;kb	212
@@ -613057,8 +613082,9 @@ sort: by_weight
 我背对	wo;pd bz;ob dv;cy	482
 我被罚	wo;pd bz;yp fa;sd	364
 我北方	wo;pd bz;ag fh;wd	468
-我被分	wo;pd bz;yp ff;bd	630
-我备份	wo;pd bz;wt ff;rf	315
+我备份	wo;pd bz;wt ff;rf	630
+我辈分	wo;pd bz;if ff;bd	346
+我被分	wo;pd bz;yp ff;bd	315
 我悲愤	wo;pd bz;xf ff;xb	205
 我背负	wo;pd bz;ob fu;db	495
 我被赶	wo;pd bz;yp gj;zg	702
@@ -618863,7 +618889,6 @@ sort: by_weight
 我夹菜	wo;pd jw;fb cl;cc	426
 我家蹭	wo;pd jw;bu cg;zc	540
 我家差	wo;pd jw;bu ia;yg	504
-我家长	wo;pd jw;bu ih;pd	752
 我家车	wo;pd jw;bu ie;aa	540
 我驾车	wo;pd jw;mj ie;aa	342
 我家吃	wo;pd jw;bu ii;kq	882
@@ -619001,6 +619026,7 @@ sort: by_weight
 我家原	wo;pd jw;bu yr;ix	483
 我家在	wo;pd jw;bu zl;ut	1035
 我夹在	wo;pd jw;fb zl;ut	486
+我家长	wo;pd jw;bu vh;pd	752
 我驾照	wo;pd jw;mj vk;hv	567
 我家找	wo;pd jw;bu vk;fg	331
 我家这	wo;pd jw;bu ve;zw	968
@@ -621344,8 +621370,7 @@ sort: by_weight
 我落水	wo;pd lo;cl uv;ad	374
 沃洛斯	wo;dy lo;dg si;jq	410
 斡罗思	wo;ud lo;sx si;xt	338
-我啰嗦	wo;pd lo;kl so;ks	639
-我罗嗦	wo;pd lo;sx so;ks	372
+我啰唆	wo;pd lo;kl so;kj	639
 我落伍	wo;pd lo;cl wu;rw	477
 我落下	wo;pd lo;cl xw;ab	500
 我落在	wo;pd lo;cl zl;ut	522
@@ -633123,6 +633148,7 @@ sort: by_weight
 无汗症	wu;ag hj;dg vg;bv	25
 武汉中	wu;vy hj;dy vs;aa	904
 无航母	wu;ag hh;vk mu;vd	351
+无行情	wu;ag hh;xi qy;xq	292
 五航战	wu;aa hh;vk vj;gv	297
 唔好吧	wu;kw hk;nz ba;kb	261
 五号吧	wu;aa hk;kk ba;kb	217
@@ -636181,7 +636207,6 @@ sort: by_weight
 五星坪	wu;aa xy;ou py;tp	310
 五星旗	wu;aa xy;ou qi;fq	126
 五行旗	wu;aa xy;xi qi;fq	113
-无行情	wu;ag xy;xi qy;xq	292
 无兴趣	wu;ag xy;ba qu;zq	119
 五行拳	wu;aa xy;xi qr;uf	163
 吴兴人	wu;kt xy;ba rf;pd	482
@@ -637539,6 +637564,7 @@ sort: by_weight
 洗窗帘	xi;dx id;xx lm;xj	16
 锡创投	xi;jy id;dc tb;fu	99
 西窗下	xi;aa id;xx xw;ab	279
+西窗烛	xi;aa id;xx vu;hi	70
 烯醇化	xi;hx ip;yx hw;rb	432
 喜春来	xi;uk ip;of ll;am	220
 惜春郎	xi;xx ip;of lh;el	4
@@ -641601,6 +641627,7 @@ sort: by_weight
 下海子	xw;ab hl;dm zi;aa	392
 厦航的	xw;ix hh;vk de;bu	423
 下杭路	xw;ab hh;mk lu;zg	266
+下行情	xw;ab hh;xi qy;xq	801
 下杭州	xw;ab hh;mk vb;id	720
 下好大	xw;ab hk;nz da;ad	9
 下好了	xw;ab hk;nz le;aa	1094
@@ -642734,7 +642761,6 @@ sort: by_weight
 下行了	xw;ab xy;xi le;aa	139
 下星期	xw;ab xy;ou qi;oq	185
 下行期	xw;ab xy;xi qi;oq	166
-下行情	xw;ab xy;xi qy;xq	801
 下行时	xw;ab xy;xi ui;oc	652
 下行线	xw;ab xy;xi xm;sj	9
 下性子	xw;ab xy;xu zi;aa	626
@@ -648348,6 +648374,7 @@ sort: by_weight
 橡皮艇	xd;mx pi;ad ty;vt	166
 橡皮头	xd;mx pi;ad tb;dd	472
 橡皮线	xd;mx pi;ad xm;sj	76
+橡皮屑	xd;mx pi;ad xx;ux	49
 橡皮鸭	xd;mx pi;ad ya;nj	43
 橡皮章	xd;mx pi;ad vh;lz	760
 橡皮障	xd;mx pi;ad vh;ev	224
@@ -651419,7 +651446,6 @@ sort: by_weight
 小屌丝	xc;ad dc;ud si;aa	621
 小雕像	xc;ad dc;vv xd;rx	31
 笑掉牙	xc;vy dc;fv ya;ap	387
-小调整	xc;ad dc;yv vg;vi	900
 小吊坠	xc;ad dc;kj vv;td	432
 小碟菜	xc;ad dx;um cl;cc	441
 小碟装	xc;ad dx;um vd;yv	446
@@ -652354,6 +652380,7 @@ sort: by_weight
 小汗腺	xc;ad hj;dg xm;oq	35
 小巷道	xc;ad hh;sg dk;zu	436
 小行家	xc;ad hh;xi jw;bu	185
+小行情	xc;ad hh;xi qy;xq	504
 小号啊	xc;ad hk;kk aa;ka	396
 小号吧	xc;ad hk;kk ba;kb	477
 消耗吧	xc;dx hk;lm ba;kb	346
@@ -652974,7 +653001,6 @@ sort: by_weight
 小鸡嘴	xc;ad ji;ny zv;kj	310
 小夹板	xc;ad jw;fb bj;mf	13
 小嘉宾	xc;ad jw;uj bn;bb	400
-小家长	xc;ad jw;bu ih;pd	558
 小甲虫	xc;ad jw;aa is;ad	28
 小家的	xc;ad jw;bu de;bu	644
 小家电	xc;ad jw;bu dm;ag	1705
@@ -652996,6 +653022,7 @@ sort: by_weight
 小驾校	xc;ad jw;mj xc;mj	468
 萧嘉怡	xc;cs jw;uj yi;xt	252
 小甲鱼	xc;ad jw;aa yu;da	198
+小家长	xc;ad jw;bu vh;pd	558
 小家子	xc;ad jw;bu zi;aa	31
 小夹子	xc;ad jw;fb zi;aa	28
 小架子	xc;ad jw;mj zi;aa	25
@@ -656086,6 +656113,7 @@ sort: by_weight
 小跳蛙	xc;ad tc;zv wa;ig	248
 小跳蚤	xc;ad tc;zv zk;ii	19
 小挑战	xc;ad tc;fv vj;gv	612
+小调整	xc;ad tc;yv vg;vi	900
 萧条中	xc;cs tc;wm vs;aa	567
 小条子	xc;ad tc;wm zi;aa	315
 小贴吧	xc;ad tx;bv ba;kb	648
@@ -656780,7 +656808,6 @@ sort: by_weight
 小型机	xc;ad xy;tx ji;mj	641
 笑醒了	xc;vy xy;yx le;aa	598
 小行李	xc;ad xy;xi li;mz	608
-小行情	xc;ad xy;xi qy;xq	504
 小星球	xc;ad xy;ou qq;wq	634
 小兴趣	xc;ad xy;ba qu;zq	536
 小型犬	xc;ad xy;tx qr;dd	824
@@ -659624,6 +659651,10 @@ sort: by_weight
 新穿搭	xn;jq ir;xy da;fd	3
 新穿法	xn;jq ir;xy fa;dq	360
 新川路	xn;jq ir;pa lu;zg	310
+新传媒	xn;jq ir;rv mz;nm	950
+新传奇	xn;jq ir;rv qi;dk	562
+新传说	xn;jq ir;rv uo;yd	369
+新传统	xn;jq ir;rv ts;si	702
 新船员	xn;jq ir;vk yr;kb	306
 信创版	xn;ry id;dc bj;pf	3
 新床单	xn;jq id;gm dj;ba	441
@@ -663820,10 +663851,6 @@ sort: by_weight
 新传记	xn;jq vr;rv ji;yj	302
 新转来	xn;jq vr;iv ll;am	25
 新专利	xn;jq vr;ad li;hd	742
-新传媒	xn;jq vr;rv mz;nm	950
-新传奇	xn;jq vr;rv qi;dk	562
-新传说	xn;jq vr;rv uo;yd	369
-新传统	xn;jq vr;rv ts;si	702
 新专业	xn;jq vr;ad ye;aa	752
 心专注	xn;dd vr;ad vu;dv	824
 新撰组	xn;jq vr;fx zu;sq	47
@@ -664120,6 +664147,7 @@ sort: by_weight
 型导轨	xy;tx dk;cs gv;ij	243
 星岛湖	xy;ou dk;nu hu;dh	288
 行到了	xy;xi dk;dv le;aa	828
+行道树	xy;xi dk;zu uu;md	860
 星岛网	xy;ou dk;nu wh;ki	194
 行的啊	xy;xi de;bu aa;ka	590
 行的吧	xy;xi de;bu ba;kb	634
@@ -695200,6 +695228,7 @@ sort: by_weight
 营销员	yy;cl xc;jx yr;kb	301
 营销云	yy;cl xc;jx yp;es	544
 营销战	yy;cl xc;jx vj;gv	918
+应消站	yy;ga xc;dx vj;lv	18
 营销者	yy;cl xc;jx ve;ol	198
 营销中	yy;cl xc;jx vs;aa	1174
 营销总	yy;cl xc;jx zs;xk	909
@@ -698438,6 +698467,7 @@ sort: by_weight
 有涵养	yb;ou hj;dh yh;ya	824
 有寒饮	yb;ou hj;bd yn;uq	4
 有汉语	yb;ou hj;dy yu;yw	716
+有行情	yb;ou hh;xi qy;xq	752
 游杭州	yb;dz hh;mk vb;id	562
 友好啊	yb;yu hk;nz aa;ka	495
 有好吧	yb;ou hk;nz ba;kb	580
@@ -700288,6 +700318,8 @@ sort: by_weight
 有趣了	yb;ou qu;zq le;aa	477
 游去了	yb;dz qu;ts le;aa	381
 又娶了	yb;vd qu;nq le;aa	304
+有趣吗	yb;ou qu;zq ma;km	61
+有去吗	yb;ou qu;ts ma;km	43
 又去哪	yb;vd qu;ts na;kn	648
 有趣呢	yb;ou qu;zq ne;kn	680
 右曲球	yb;ku qu;aa qq;wq	405
@@ -700677,7 +700709,9 @@ sort: by_weight
 有势场	yb;ou ui;lv ih;ty	162
 优势大	yb;ry ui;lv da;ad	878
 又是当	yb;vd ui;op dh;xx	626
-有时到	yb;ou ui;oc dk;dv	603
+又是到	yb;vd ui;op dk;dv	203
+有十道	yb;ou ui;aa dk;zu	166
+有时到	yb;ou ui;oc dk;dv	61
 有事的	yb;ou ui;aa de;bu	1490
 优势的	yb;ry ui;lv de;bu	885
 油似的	yb;dy ui;ry de;bu	333
@@ -701846,7 +701880,6 @@ sort: by_weight
 有腥气	yb;ou xy;ox qi;py	594
 油性漆	yb;dy xy;xu qi;dq	483
 油型气	yb;dy xy;tx qi;py	44
-有行情	yb;ou xy;xi qy;xq	752
 有兴趣	yb;ou xy;ba qu;zq	44302
 游行时	yb;dz xy;xi ui;oc	598
 有腥味	yb;ou xy;ox wz;kw	999
@@ -721786,6 +721819,7 @@ sort: by_weight
 这不会	ve;zw bu;ad hv;ry	0
 这不叫	ve;zw bu;ad jc;kj	1356
 这不仅	ve;zw bu;ad jn;ry	3303
+这不禁	ve;zw bu;ad jn;ul	310
 这不就	ve;zw bu;ad jq;yj	2352
 这部剧	ve;zw bu;ek ju;dj	10378
 遮不了	ve;zu bu;ad lc;aa	9
@@ -722562,7 +722596,8 @@ sort: by_weight
 这块吧	ve;zw ky;td ba;kb	378
 这块板	ve;zw ky;td bj;mf	38
 这块布	ve;zw ky;td bu;ju	531
-这块地	ve;zw ky;td di;ty	606
+这快递	ve;zw ky;xd di;zd	606
+这块地	ve;zw ky;td di;ty	201
 这块儿	ve;zw ky;td er;pg	1262
 这块料	ve;zw ky;td lc;md	107
 这块肉	ve;zw ky;td rb;ad	644
@@ -723418,6 +723453,9 @@ sort: by_weight
 这样很	ve;zw yh;my hf;xg	1300
 这样画	ve;zw yh;my hw;ak	724
 这样会	ve;zw yh;my hv;ry	4644
+这样记	ve;zw yh;my ji;yj	145
+这样计	ve;zw yh;my ji;yu	111
+这样既	ve;zw yh;my ji;gg	73
 这样叫	ve;zw yh;my jc;kj	927
 这样教	ve;zw yh;my jc;wx	745
 遮阳镜	ve;zu yh;eo jy;jj	3
@@ -725018,7 +725056,7 @@ sort: by_weight
 镇罗堡	vf;jv lo;sx bk;tb	153
 真落雷	vf;uj lo;cl lz;yt	212
 真裸皮	vf;uj lo;yg pi;ad	356
-真啰嗦	vf;uj lo;kl so;ks	428
+真啰唆	vf;uj lo;kl so;kj	428
 镇罗营	vf;jv lo;sx yy;cl	3
 振绿发	vf;fi lv;sl fa;ay	4
 真滤子	vf;uj lv;dl zi;aa	189
@@ -729615,6 +729653,7 @@ sort: by_weight
 只管出	vi;kb gr;vg iu;aa	9
 只管到	vi;kb gr;vg dk;dv	310
 直观的	vi;uq gr;jy de;bu	6409
+直观地	vi;uq gr;jy de;ty	319
 直管段	vi;uq gr;vg dr;ud	328
 直观法	vi;uq gr;jy fa;dq	288
 置冠服	vi;sv gr;bc fu;oy	382
@@ -736452,6 +736491,7 @@ sort: by_weight
 种子库	vs;hv zi;aa ku;gi	576
 种子了	vs;hv zi;aa le;aa	572
 种子类	vs;hv zi;aa lz;md	576
+种子粮	vs;hv zi;aa ld;ml	44
 中子流	vs;aa zi;aa lq;di	53
 种子轮	vs;hv zi;aa lp;il	765
 中字幕	vs;aa zi;bz mu;jm	436
@@ -770297,6 +770337,7 @@ sort: by_weight
 北矿科技	bz;ag kd;ug ke;hd ji;fv	243
 被困车内	bz;yp kp;km ie;aa nz;ad	590
 被困电梯	bz;yp kp;km dm;ag ti;md	720
+被困垓下	bz;yp kp;km gl;th xw;ab	8
 被困孤岛	bz;yp kp;km gu;zg dk;nu	306
 被困荒岛	bz;yp kp;km hd;ci dk;nu	342
 被困群众	bz;yp kp;km qp;yj vs;rc	652
@@ -783715,9 +783756,9 @@ sort: by_weight
 不管如何	bu;ad gr;vg ru;nk he;rk	1372
 不管三七	bu;ad gr;vg sj;aa qi;ag	837
 不管啥子	bu;ad gr;vg ua;ku zi;aa	189
+不管什么	bu;ad gr;vg uf;ru me;ps	1314
 不关事的	bu;ad gr;qd ui;aa de;bu	130
 不管是否	bu;ad gr;vg ui;op fb;kb	873
-不管什么	bu;ad gr;vg ui;ru me;ps	1314
 不管是谁	bu;ad gr;vg ui;op uv;yv	936
 不管是在	bu;ad gr;vg ui;op zl;ut	1084
 不管他了	bu;ad gr;vg ta;ry le;aa	598
@@ -784344,9 +784385,9 @@ sort: by_weight
 不会失望	bu;ad hv;ry ui;pf wh;wo	179
 不会失业	bu;ad hv;ry ui;pf ye;aa	544
 不会使用	bu;ad hv;ry ui;rl ys;kf	829
-部会首长	bu;ek hv;ry ub;qz ih;pd	495
 不会受到	bu;ad hv;ry ub;vy dk;dv	1192
 不会受伤	bu;ad hv;ry ub;vy uh;rl	179
+部会首长	bu;ek hv;ry ub;qz vh;pd	495
 不会数数	bu;ad hv;ry uu;wl uu;wl	428
 不会说话	bu;ad hv;ry uo;yd hw;yu	1840
 不会说谎	bu;ad hv;ry uo;yd hd;yh	760
@@ -790360,7 +790401,7 @@ sort: by_weight
 不要乱说	bu;ad yk;xn lr;ug uo;yd	842
 不要乱想	bu;ad yk;xn lr;ug xd;xx	91
 不要乱整	bu;ad yk;xn lr;ug vg;vi	99
-不要啰嗦	bu;ad yk;xn lo;kl so;ks	378
+不要啰唆	bu;ad yk;xn lo;kl so;kj	378
 不要落下	bu;ad yk;xn lo;cl xw;ab	50
 不要埋怨	bu;ad yk;xn mj;tl yr;xe	670
 不要芒果	bu;ad yk;xn mh;cw go;tm	153
@@ -813138,13 +813179,13 @@ sort: by_weight
 床头床尾	id;gm tb;dd id;gm wz;um	382
 创投风投	id;dc tb;fu fg;ji tb;fu	284
 床头柜罩	id;gm tb;dd gv;mj vk;sv	45
+创投行业	id;dc tb;fu hh;xi ye;aa	594
 创投机构	id;dc tb;fu ji;mj gb;mg	742
 创投基金	id;dc tb;fu ji;tq jn;ra	135
 床头金尽	id;gm tb;dd jn;ra jn;id	248
 床头靠垫	id;gm tb;dd kk;fg dm;tv	162
 床头软包	id;gm tb;dd rr;iq bk;gs	171
 床头台灯	id;gm tb;dd tl;sk dg;hd	274
-创投行业	id;dc tb;fu xy;xi ye;aa	594
 窗外芭蕉	id;xx wl;xb ba;cb jc;cj	162
 窗外的风	id;xx wl;xb de;bu fg;ji	868
 窗外的事	id;xx wl;xb de;bu ui;aa	189
@@ -818438,7 +818479,8 @@ sort: by_weight
 大波斯菊	da;ad bo;dp si;jq ju;cj	464
 大博医疗	da;ad bo;uc yi;ku lc;bl	288
 大脖子病	da;ad bo;ob zi;aa by;bb	72
-答不出的	da;vh bu;ad iu;aa de;bu	9
+打不出的	da;fd bu;ad iu;aa de;bu	421
+答不出的	da;vh bu;ad iu;aa de;bu	119
 答不出话	da;vh bu;ad iu;aa hw;yu	3
 打不出来	da;fd bu;ad iu;aa ll;am	992
 答不出来	da;vh bu;ad iu;aa ll;am	518
@@ -841382,7 +841424,7 @@ sort: by_weight
 顶级食材	dy;yd ji;sj ui;rl cl;mc	612
 顶级水平	dy;yd ji;sj uv;ad py;aa	688
 顶级水准	dy;yd ji;sj uv;ad vp;dv	616
-顶级投行	dy;yd ji;sj tb;fu xy;xi	634
+顶级投行	dy;yd ji;sj tb;fu hh;xi	634
 丁基橡胶	dy;aa ji;tq xd;mx jc;oj	41
 顶级艺人	dy;yd ji;sj yi;cy rf;pd	310
 顶级医院	dy;yd ji;sj yi;ku yr;ew	572
@@ -850262,9 +850304,9 @@ sort: by_weight
 堆积作用	dv;tv ji;hv zo;rv ys;kf	6
 对甲苯胺	dv;cy jw;aa bf;cb an;oa	117
 对甲苯酚	dv;cy jw;aa bf;cb ff;yf	117
-对家长说	dv;cy jw;bu ih;pd uo;yd	446
 对夹蝶阀	dv;cy jw;fb dx;im fa;mf	76
 对甲基红	dv;cy jw;aa ji;tq hs;sg	45
+对家长说	dv;cy jw;bu vh;pd uo;yd	446
 对讲电话	dv;cy jd;yj dm;ag hw;yu	279
 对讲门铃	dv;cy jd;yj mf;dg ly;jl	162
 对讲系统	dv;cy jd;yj xi;ps ts;si	38
@@ -874138,7 +874180,7 @@ sort: by_weight
 伏秋大汛	fu;rq qq;hh da;ad xp;du	52
 浮丘丹井	fu;df qq;pa dj;pd jy;aa	117
 伏秋汛期	fu;rq qq;hh xp;du qi;oq	52
-副区队长	fu;df qu;ki dv;er ih;pd	297
+副区队长	fu;df qu;ki dv;er vh;pd	297
 覆去翻来	fu;xf qu;ts fj;yf ll;am	238
 负屈含冤	fu;db qu;ui hj;rk yr;bt	162
 氟曲马唑	fu;qf qu;aa ma;aa zo;kz	117
@@ -882007,7 +882049,7 @@ sort: by_weight
 高三复课	gk;wk sj;aa fu;wo ke;yg	117
 高三复习	gk;wk sj;aa fu;wo xi;ga	621
 搞三搞四	gk;fg sj;aa gk;fg si;aa	25
-高三家长	gk;wk sj;aa jw;bu ih;pd	540
+高三家长	gk;wk sj;aa jw;bu vh;pd	540
 高三九班	gk;wk sj;aa jq;py bj;dw	171
 高三考生	gk;wk sj;aa kk;lk ug;na	608
 高三励志	gk;wk sj;aa li;ll vi;xu	180
@@ -902944,7 +902986,7 @@ sort: by_weight
 国际同行	go;ky ji;eu ts;kk hh;xi	113
 国际通行	go;ky ji;eu ts;zy xy;xi	226
 国机通用	go;ky ji;mj ts;zy ys;kf	284
-国际投行	go;ky ji;eu tb;fu xy;xi	630
+国际投行	go;ky ji;eu tb;fu hh;xi	630
 国际投资	go;ky ji;eu tb;fu zi;bc	154
 国际团队	go;ky ji;eu tr;kc dv;er	621
 国际玩笑	go;ky ji;eu wj;wy xc;vy	608
@@ -932647,6 +932689,8 @@ sort: by_weight
 活动育人	ho;du ds;ly yu;os rf;pd	225
 活动运营	ho;du ds;ly yp;zy yy;cl	765
 活动召集	ho;du ds;ly vk;kd ji;vm	495
+活动支出	ho;du ds;ly vi;uy iu;aa	77
+活动指出	ho;du ds;ly vi;fv iu;aa	28
 活动致辞	ho;du ds;ly vi;wv ci;ux	405
 活动指导	ho;du ds;ly vi;fv dk;cs	558
 活动支架	ho;du ds;ly vi;uy jw;mj	220
@@ -958661,8 +958705,8 @@ sort: by_weight
 解锁手机	jx;jn so;jb ub;pa ji;mj	724
 解锁条件	jx;jn so;jb tc;wm jm;rn	670
 解锁文件	jx;jn so;jb wf;wi jm;rn	234
+解锁钥匙	jx;jn so;jb yk;jo ui;bu	162
 解锁要素	jx;jn so;jb yk;xn su;sf	52
-解锁钥匙	jx;jn so;jb yt;jo ui;bu	162
 接他的班	jx;fq ta;ry de;bu bj;dw	52
 接他回家	jx;fq ta;ry hv;kk jw;bu	522
 捷太格特	jx;fj tl;dd ge;mg te;ns	338
@@ -967699,7 +967743,7 @@ sort: by_weight
 精品商务	jy;mq pn;kk uh;wk wu;wl	441
 精品生丝	jy;mq pn;kk ug;na si;aa	45
 精品套图	jy;mq pn;kk tk;di tu;kd	45
-精品投行	jy;mq pn;kk tb;fu xy;xi	657
+精品投行	jy;mq pn;kk tb;fu hh;xi	657
 精品图书	jy;mq pn;kk tu;kd uu;ad	608
 精品推荐	jy;mq pn;kk tv;fv jm;cc	675
 精品卫浴	jy;mq pn;kk wz;ga yu;dg	4
@@ -991146,6 +991190,7 @@ sort: by_weight
 昆药集团	kp;ob yk;cy ji;vm tr;kc	477
 困倚东风	kp;km yi;rq ds;ad fg;ji	4
 困倚危楼	kp;km yi;rq wz;de lb;ml	225
+困于垓下	kp;km yu;aa gl;th xw;ab	9
 琨玉秋霜	kp;wk yu;wd qq;hh ud;yx	13
 坤元通乳	kp;tu yr;aw ts;zy ru;gf	45
 捆扎牢固	kp;fk za;fg lk;bn gu;kg	230
@@ -1013476,9 +1013521,7 @@ sort: by_weight
 啰里八嗦	lo;kl li;aa ba;pd so;ks	657
 罗里吧嗦	lo;sx li;aa ba;kb so;ks	369
 瘰疬流注	lo;bl li;bl lq;di vu;dv	99
-啰里啰嗦	lo;kl li;aa lo;kl so;ks	562
-啰哩啰嗦	lo;kl li;kl lo;kl so;ks	388
-啰里啰唆	lo;kl li;aa lo;kl so;kj	237
+啰里啰唆	lo;kl li;aa lo;kl so;kj	562
 洛丽塔裙	lo;dg li;ad ta;td qp;yj	252
 萝莉一姐	lo;cl li;cl yi;aa jx;nq	45
 洛林皇朝	lo;dg ln;mm hd;bw ik;ou	238
@@ -1013497,7 +1013540,6 @@ sort: by_weight
 落落难合	lo;cl lo;cl nj;vy he;rk	292
 落落清欢	lo;cl lo;cl qy;dq hr;qy	333
 珞珞如石	lo;wg lo;wg ru;nk ui;kp	6
-啰啰嗦嗦	lo;kl lo;kl so;ks so;ks	571
 啰啰唆唆	lo;kl lo;kl so;kj so;kj	297
 罗缕纪存	lo;sx lv;sl ji;sj cp;uz	4
 骡马成群	lo;ml ma;aa ig;gg qp;yj	306
@@ -1013703,7 +1013745,7 @@ sort: by_weight
 啰唆事儿	lo;kl so;kj ui;aa er;pg	45
 啰唆死啦	lo;kl so;kj si;db la;kl	45
 啰唆死了	lo;kl so;kj si;db le;aa	45
-啰嗦一遍	lo;kl so;ks yi;aa bm;zb	297
+啰唆一遍	lo;kl so;kj yi;aa bm;zb	297
 啰唆一句	lo;kl so;kj yi;aa ju;gk	130
 落汤螃蟹	lo;cl th;dy ph;ip xx;ij	50
 裸体女尸	lo;yg ti;rb nv;aa ui;ap	288
@@ -1017698,7 +1017740,6 @@ sort: by_weight
 满满登登	mj;dl mj;dl dg;dd dg;dd	28
 慢慢调理	mj;xm mj;xm dc;yv li;wl	126
 漫漫钓鱼	mj;dm mj;dm dc;ju yu;da	4
-慢慢调整	mj;xm mj;xm dc;yv vg;vi	515
 慢慢懂了	mj;xm mj;xm ds;xd le;aa	28
 慢慢都是	mj;xm mj;xm db;ev ui;op	396
 满满都是	mj;dl mj;dl db;ev ui;op	52
@@ -1017770,6 +1017811,7 @@ sort: by_weight
 慢慢提高	mj;xm mj;xm ti;fu gk;wk	724
 慢慢体会	mj;xm mj;xm ti;rb hv;ry	850
 慢慢提升	mj;xm mj;xm ti;fu ug;pc	621
+慢慢调整	mj;xm mj;xm tc;yv vg;vi	515
 慢慢退出	mj;xm mj;xm tv;zg iu;aa	536
 慢慢吞吞	mj;xm mj;xm tp;kt tp;kt	119
 慢慢往上	mj;xm mj;xm wh;xv uh;aa	634
@@ -1017857,7 +1017899,7 @@ sort: by_weight
 慢你一步	mj;xm ni;re yi;aa bu;vx	50
 曼宁公式	mj;oy ny;bd gs;sb ui;gy	194
 蛮牛冲撞	mj;iy nq;pa is;dv vd;ft	13
-慢牛行情	mj;xm nq;pa xy;xi qy;xq	598
+慢牛行情	mj;xm nq;pa hh;xi qy;xq	598
 曼努埃尔	mj;oy nu;ln ai;tu er;dx	132
 曼努埃拉	mj;oy nu;ln ai;tu la;fl	387
 慢拍摇滚	mj;xm pl;fb yk;ff gp;dg	230
@@ -1024413,8 +1024455,8 @@ sort: by_weight
 没有可说	mz;du yb;ou ke;dk uo;yd	369
 没有坑吧	mz;du yb;ou kg;tk ba;kb	50
 没有空当	mz;du yb;ou ks;xg dh;xx	144
-没有空调	mz;du yb;ou ks;xg dc;yv	1076
 没有空间	mz;du yb;ou ks;xg jm;mo	389
+没有空调	mz;du yb;ou ks;xg tc;yv	1076
 没有空位	mz;du yb;ou ks;xg wz;rl	20
 没有困难	mz;du yb;ou kp;km nj;vy	179
 没有辣气	mz;du yb;ou la;xu qi;py	4
@@ -1024556,6 +1024598,7 @@ sort: by_weight
 没有伤害	mz;du yb;ou uh;rl hl;bk	584
 没有涉及	mz;du yb;ou ue;db ji;nd	578
 没有设计	mz;du yb;ou ue;yu ji;yu	209
+没有什么	mz;du yb;ou uf;ru me;ps	2372
 没有生气	mz;du yb;ou ug;na qi;py	371
 没有胜券	mz;du yb;ou ug;ou qr;df	76
 没有声音	mz;du yb;ou ug;um yn;lo	688
@@ -1024569,7 +1024612,6 @@ sort: by_weight
 没有示警	mz;du yb;ou ui;ex jy;yj	180
 没有事了	mz;du yb;ou ui;aa le;aa	513
 没优势了	mz;du yb;ry ui;lv le;aa	338
-没有什么	mz;du yb;ou ui;ru me;ps	2372
 没有试听	mz;du yb;ou ui;yu ty;kj	364
 没有实现	mz;du yb;ou ui;bt xm;wj	1005
 没有食欲	mz;du yb;ou ui;rl yu;qg	52
@@ -1033362,6 +1033404,7 @@ sort: by_weight
 目前股价	mu;aa qm;qd gu;ou jw;rj	770
 目前国内	mu;aa qm;qd go;ky nz;ad	8626
 目前还没	mu;aa qm;qd hl;zb mz;du	1377
+目前行情	mu;aa qm;qd hh;xi qy;xq	832
 目前航天	mu;aa qm;qd hh;vk tm;ad	392
 目前好像	mu;aa qm;qd hk;nz xd;rx	301
 目前沪指	mu;aa qm;qd hu;dh vi;fv	558
@@ -1033393,7 +1033436,6 @@ sort: by_weight
 目前我们	mu;aa qm;qd wo;pd mf;rm	2415
 目前现状	mu;aa qm;qd xm;wj vd;qp	634
 目前小米	mu;aa qm;qd xc;ad mi;dd	666
-目前行情	mu;aa qm;qd xy;xi qy;xq	832
 目前形势	mu;aa qm;qd xy;pk ui;lv	716
 目前行驶	mu;aa qm;qd xy;xi ui;mu	441
 目前已经	mu;aa qm;qd yi;vg jy;sg	8004
@@ -1051093,6 +1051135,7 @@ sort: by_weight
 判断方法	pj;db dr;ja fh;wd fa;dq	788
 判断覆盖	pj;db dr;ja fu;xf gl;my	297
 判断过程	pj;db dr;ja go;zc ig;hi	495
+判断行情	pj;db dr;ja hh;xi qy;xq	662
 判断后市	pj;db dr;ja hb;pk ui;wj	428
 判断基准	pj;db dr;ja ji;tq vp;dv	369
 判断结果	pj;db dr;ja jx;sj go;tm	742
@@ -1051106,7 +1051149,6 @@ sort: by_weight
 判断思路	pj;db dr;ja si;xt lu;zg	292
 判断素数	pj;db dr;ja su;sf uu;wl	153
 判断未来	pj;db dr;ja wz;ex ll;am	765
-判断行情	pj;db dr;ja xy;xi qy;xq	662
 判断形势	pj;db dr;ja xy;pk ui;lv	504
 判断依据	pj;db dr;ja yi;ry ju;fj	855
 判断一下	pj;db dr;ja yi;aa xw;ab	796
@@ -1058432,10 +1058474,10 @@ sort: by_weight
 普通鸡蛋	pu;ob ts;zy ji;ny dj;ip	644
 普通机件	pu;ob ts;zy ji;mj jm;rn	45
 普通机油	pu;ob ts;zy ji;mj yb;dy	374
-普通家长	pu;ob ts;zy jw;bu ih;pd	842
 普通家具	pu;ob ts;zy jw;bu ju;ba	405
 普通家居	pu;ob ts;zy jw;bu ju;ug	323
 普通家庭	pu;ob ts;zy jw;bu ty;gt	3906
+普通家长	pu;ob ts;zy jw;bu vh;pd	842
 普通家装	pu;ob ts;zy jw;bu vd;yv	333
 普通剪刀	pu;ob ts;zy jm;dq dk;gp	248
 普通键盘	pu;ob ts;zy jm;jj pj;mv	522
@@ -1060039,6 +1060081,7 @@ sort: by_weight
 七分沉迷	qi;ag ff;bd if;dj mi;zm	45
 七分打扮	qi;ag ff;bd da;fd bj;ff	832
 气分大热	qi;py ff;bd da;ad re;hv	76
+气愤地说	qi;py ff;xb de;ty uo;yd	122
 七分短裤	qi;ag ff;bd dr;ud ku;yk	117
 七分讽刺	qi;ag ff;bd fg;yf ci;dc	4
 七分讽喻	qi;ag ff;bd fg;yf yu;ky	45
@@ -1079997,7 +1080040,7 @@ sort: by_weight
 犬伤门诊	qr;dd uh;rl mf;dg vf;yp	238
 券商牌照	qr;df uh;wk pl;pb vk;hv	680
 券商人士	qr;df uh;wk rf;pd ui;aa	828
-券商投行	qr;df uh;wk tb;fu xy;xi	846
+券商投行	qr;df uh;wk tb;fu hh;xi	846
 券商研报	qr;df uh;wk yj;uk bk;fy	626
 券商研究	qr;df uh;wk yj;uk jq;xj	801
 券商业绩	qr;df uh;wk ye;aa ji;sz	648
@@ -1083221,7 +1083264,6 @@ sort: by_weight
 人才资讯	rf;pd cl;ap zi;bc xp;yu	374
 人才资源	rf;pd cl;ap zi;bc yr;dy	163
 人长丑了	rf;pd ih;pd ib;aa le;aa	117
-人长得帅	rf;pd ih;pd de;xc uy;aj	603
 仁昌酱园	rf;re ih;oo jd;yx yr;ky	194
 人长树大	rf;pd ih;pd uu;md da;ad	99
 忍唱挑战	rf;xr ih;ki tc;fv vj;gv	45
@@ -1086844,6 +1086886,7 @@ sort: by_weight
 任寨北街	rf;rr vl;mb bz;ag jx;xg	238
 仁斋直指	rf;re vl;we vi;uq vi;fv	279
 人长得美	rf;pd vh;pd de;xc mz;dy	16
+人长得帅	rf;pd vh;pd de;xc uy;aj	603
 人找不到	rf;pd vk;fg bu;ad dk;dv	864
 人找工作	rf;pd vk;fg gs;aa zo;rv	662
 仁者爱人	rf;re ve;ol ai;vy rf;pd	72
@@ -1107481,6 +1107524,8 @@ sort: by_weight
 肾精不足	uf;oy jy;mq bu;ad zu;kv	572
 神经成像	uf;uu jy;sg ig;gg xd;rx	418
 神经冲动	uf;uu jy;sg is;dv ds;ly	273
+神经传导	uf;uu jy;sg ir;rv dk;cs	774
+神经传递	uf;uu jy;sg ir;rv di;zd	644
 神经垂体	uf;uu jy;sg iv;pa ti;rb	306
 神经磁图	uf;uu jy;sg ci;uz tu;kd	45
 神经丛点	uf;uu jy;sg cs;ac dm;hv	45
@@ -1107599,8 +1107644,6 @@ sort: by_weight
 神经中枢	uf;uu jy;sg vs;aa uu;mq	502
 神经重症	uf;uu jy;sg vs;pa vg;bv	320
 深井注水	uf;dm jy;aa vu;dv uv;ad	4
-神经传导	uf;uu jy;sg vr;rv dk;cs	774
-神经传递	uf;uu jy;sg vr;rv di;zd	644
 神经专题	uf;uu jy;sg vr;ad ti;uy	45
 神经阻滞	uf;uu jy;sg zu;eq vi;dd	295
 神经组织	uf;uu jy;sg zu;sq vi;sv	266
@@ -1108612,7 +1108655,6 @@ sort: by_weight
 深情的吻	uf;dm qy;xq de;bu wf;kw	468
 深情的眼	uf;dm qy;xq de;bu yj;og	562
 申请登记	uf;aa qy;yq dg;dd ji;yj	151
-申请调解	uf;aa qy;yq dc;yv jx;jn	486
 申请调走	uf;aa qy;yq dc;yv zb;tv	144
 深情动人	uf;dm qy;xq ds;ly rf;pd	428
 深情对唱	uf;dm qy;xq dv;cy ih;ki	464
@@ -1108754,6 +1108796,7 @@ sort: by_weight
 申请提取	uf;aa qy;yq ti;fu qu;ey	670
 申请提现	uf;aa qy;yq ti;fu xm;wj	504
 申请条件	uf;aa qy;yq tc;wm jm;rn	1476
+申请调解	uf;aa qy;yq tc;yv jx;jn	486
 申请退出	uf;aa qy;yq tv;zg iu;aa	490
 申请退费	uf;aa qy;yq tv;zg fz;bf	423
 申请退款	uf;aa qy;yq tv;zg kr;qu	999
@@ -1136683,6 +1136726,8 @@ sort: by_weight
 睡觉得了	uv;oi jc;jb de;xc le;aa	207
 睡觉的人	uv;oi jc;jb de;bu rf;pd	160
 税交得少	uv;hd jc;li de;xc uk;xp	4
+水浇多了	uv;ad jc;dy do;xx le;aa	146
+睡觉多了	uv;oi jc;jb do;xx le;aa	97
 水饺皇后	uv;ad jc;uj hd;bw hb;pk	288
 睡觉机器	uv;oi jc;jb ji;mj qi;kk	76
 水饺加盟	uv;ad jc;uj jw;lk mg;mm	50
@@ -1145348,11 +1145393,11 @@ sort: by_weight
 苏启渔号	su;cb qi;hk yu;dy hk;kk	130
 诉前保全	su;yi qm;qd bk;rd qr;rw	82
 诉前程序	su;yi qm;qd ig;hi xu;gy	400
-诉前调解	su;yi qm;qd dc;yv jx;jn	477
 诉前化解	su;yi qm;qd hw;rb jx;jn	225
 诉前鉴定	su;yi qm;qd jm;jv dy;bp	50
 诉前禁令	su;yi qm;qd jn;ul ly;rs	270
 诉前扣船	su;yi qm;qd kb;fk ir;vk	50
+诉前调解	su;yi qm;qd tc;yv jx;jn	477
 苏秦刺股	su;cb qn;hf ci;dc gu;ou	76
 苏沁牧场	su;cb qn;dx mu;nw ih;ty	4
 素琴听弦	su;sf qn;wj ty;kj xm;gx	45
@@ -1162118,10 +1162163,10 @@ sort: by_weight
 听其自便	ty;kj qi;ba zi;pa bm;rg	3
 听其自然	ty;kj qi;ba zi;pa rj;hq	25
 庭前柏树	ty;gt qm;qd bl;mb uu;md	153
-庭前调解	ty;gt qm;qd dc;yv jx;jn	356
 庭前花落	ty;gt qm;qd hw;ch lo;cl	153
 庭前会议	ty;gt qm;qd hv;ry yi;yy	806
 庭前落叶	ty;gt qm;qd lo;cl ye;ku	4
+庭前调解	ty;gt qm;qd tc;yv jx;jn	356
 听墙根儿	ty;kj qd;th gf;mg er;pg	266
 挺枪守备	ty;ft qd;mc ub;bc bz;wt	117
 亭桥南路	ty;wd qc;mq nj;ua lu;zg	130
@@ -1162230,8 +1162275,8 @@ sort: by_weight
 挺痛苦的	ty;ft ts;by ku;cg de;bu	301
 挺秃然的	ty;ft tu;hj rj;hq de;bu	446
 挺突然的	ty;ft tu;xq rj;hq de;bu	163
-庭外调解	ty;gt wl;xb dc;yv jx;jn	310
 庭外和解	ty;gt wl;xb he;hk jx;jn	135
+庭外调解	ty;gt wl;xb tc;yv jx;jn	310
 挺外向的	ty;ft wl;xb xd;pk de;bu	16
 挺晚的了	ty;ft wj;om de;bu le;aa	28
 挺顽固的	ty;ft wj;yy gu;kg de;bu	117
@@ -1165947,6 +1165992,10 @@ sort: by_weight
 透过障碍	tb;zx go;zc vh;ev ai;uc	99
 投海自尽	tb;fu hl;dm zi;pa jn;id	454
 偷寒送暖	tb;ry hj;bd ss;zg nr;oy	99
+投行风云	tb;fu hh;xi fg;ji yp;es	171
+投行精英	tb;fu hh;xi jy;mq yy;cy	441
+投行人士	tb;fu hh;xi rf;pd ui;aa	796
+投行业务	tb;fu hh;xi ye;aa wu;wl	932
 头号大敌	tb;dd hk;kk da;ad di;wu	423
 头号敌人	tb;dd hk;kk di;wu rf;pd	100
 头号粉丝	tb;dd hk;kk ff;mf si;aa	129
@@ -1166604,11 +1166653,7 @@ sort: by_weight
 偷心女盗	tb;ry xn;dd nv;aa dk;mc	99
 偷腥的猫	tb;ry xy;ox de;bu mk;qm	418
 偷星地铁	tb;ry xy;ou di;ty tx;ju	45
-投行风云	tb;fu xy;xi fg;ji yp;es	171
-投行精英	tb;fu xy;xi jy;mq yy;cy	441
 透性屏障	tb;zx xy;xu py;ub vh;ev	76
-投行人士	tb;fu xy;xi rf;pd ui;aa	796
-投行业务	tb;fu xy;xi ye;aa wu;wl	932
 头眩短气	tb;dd xr;ox dr;ud qi;py	45
 头眩心悸	tb;dd xr;ox xn;dd ji;xj	76
 头旋眼花	tb;dd xr;fp yj;og hw;ch	162
@@ -1171623,7 +1171668,7 @@ sort: by_weight
 外眦韧带	wl;xb zi;oc rf;wr dl;jb	252
 外眦手术	wl;xb zi;oc ub;pa uu;md	117
 外自同构	wl;xb zi;pa ts;kk gb;mg	328
-外资投行	wl;xb zi;bc tb;fu xy;xi	747
+外资投行	wl;xb zi;bc tb;fu hh;xi	747
 外资外贸	wl;xb zi;bc wl;xb mk;bd	261
 外资险企	wl;xb zi;bc xm;ea qi;rv	297
 外资银行	wl;xb zi;bc yn;jg hh;xi	776
@@ -1173894,6 +1173939,7 @@ sort: by_weight
 玩些什么	wj;wy xx;ec uf;ru me;ps	25
 晚些时候	wj;om xx;ec ui;oc hb;ru	380
 玩心不退	wj;wy xn;dd bu;ad tv;zg	99
+皖新传媒	wj;bw xn;jq ir;rv mz;nm	580
 玩心大发	wj;wy xn;dd da;ad fa;ay	369
 玩心大起	wj;wy xn;dd da;ad qi;zj	504
 玩心很重	wj;wy xn;dd hf;xg vs;pa	35
@@ -1173901,7 +1173947,6 @@ sort: by_weight
 玩新模式	wj;wy xn;jq mo;mm ui;gy	45
 玩心太重	wj;wy xn;dd tl;dd vs;pa	9
 剜心摘胆	wj;dw xn;dd vl;fd dj;od	99
-皖新传媒	wj;bw xn;jq vr;rv mz;nm	580
 万兴百货	wj;ag xy;ba bl;ab ho;bh	4
 完形崩溃	wj;by xy;pk bg;up kv;dg	230
 完形测验	wj;by xy;pk ce;dz yj;ma	45
@@ -1173972,6 +1174017,7 @@ sort: by_weight
 万一出事	wj;ag yi;aa iu;aa ui;aa	558
 玩一次啊	wj;wy yi;aa ci;dq aa;ka	171
 万亿大关	wj;ag yi;ry da;ad gr;qd	603
+晚一点点	wj;om yi;aa dm;hv dm;hv	50
 晚一点去	wj;om yi;aa dm;hv qu;ts	508
 玩意儿啊	wj;wy yi;xy er;pg aa;ka	66
 万亿法郎	wj;ag yi;ry fa;dq lh;el	50
@@ -1179381,6 +1179427,8 @@ sort: by_weight
 围三阙一	wz;kw sj;aa qt;mj yi;aa	52
 为啥不接	wz;dd ua;ku bu;ad jx;fq	292
 为啥没有	wz;dd ua;ku mz;du yb;ou	484
+为啥又是	wz;dd ua;ku yb;vd ui;op	261
+为啥有时	wz;dd ua;ku yb;ou ui;oc	32
 为啥子啊	wz;dd ua;ku zi;aa aa;ka	50
 为啥子不	wz;dd ua;ku zi;aa bu;ad	346
 为啥子了	wz;dd ua;ku zi;aa le;aa	76
@@ -1183719,7 +1183767,6 @@ sort: by_weight
 稳重大气	wf;hj vs;pa da;ad qi;py	72
 稳中带皮	wf;hj vs;aa dl;jb pi;ad	306
 稳重低调	wf;hj vs;pa di;rd dc;yv	9
-稳中调整	wf;hj vs;aa dc;yv vg;vi	202
 稳重风格	wf;hj vs;pa fg;ji ge;mg	19
 文中观点	wf;wi vs;aa gr;jy dm;hv	860
 文中广告	wf;wi vs;aa gd;dp gk;kn	234
@@ -1183747,6 +1183794,7 @@ sort: by_weight
 稳重踏实	wf;hj vs;pa ta;zt ui;bt	53
 文中提及	wf;wi vs;aa ti;fu ji;nd	634
 稳中提质	wf;hj vs;aa ti;fu vi;bu	675
+稳中调整	wf;hj vs;aa tc;yv vg;vi	202
 文中图片	wf;wi vs;aa tu;kd pm;pa	940
 稳中下跌	wf;hj vs;aa xw;ab dx;zu	144
 温中下气	wf;dm vs;aa xw;ab qi;py	446
@@ -1193326,8 +1193374,8 @@ sort: by_weight
 无论穷富	wu;ag lp;yl qs;xl fu;bf	52
 无论如何	wu;ag lp;yl ru;nk he;rk	14378
 五轮沙漏	wu;aa lp;il ua;du lb;dl	162
+无论什么	wu;ag lp;yl uf;ru me;ps	1282
 无论是从	wu;ag lp;yl ui;op cs;rr	1125
-无论什么	wu;ag lp;yl ui;ru me;ps	1282
 无论是谁	wu;ag lp;yl ui;op uv;yv	927
 无论魏晋	wu;ag lp;yl wz;gw jn;oy	57
 无论以后	wu;ag lp;yl yi;rd hb;pk	580
@@ -1203429,11 +1203477,11 @@ sort: by_weight
 下周大盘	xw;ab vb;kt da;ad pj;mv	670
 下周二晚	xw;ab vb;kt er;aa wj;om	387
 下周股市	xw;ab vb;kt gu;ou ui;wj	504
+下周行情	xw;ab vb;kt hh;xi qy;xq	684
 瞎诌胡咧	xw;oh vb;yi hu;og lx;kl	45
 下周就考	xw;ab vb;kt jq;yj kk;lk	194
 下周开始	xw;ab vb;kt kl;ac ui;nt	82
 下粥小菜	xw;ab vb;mg xc;ad cl;cc	52
-下周行情	xw;ab vb;kt xy;xi qy;xq	684
 下周走势	xw;ab vb;kt zb;tv ui;lv	657
 下逐客令	xw;ab vu;zu ke;bg ly;rs	31
 下侏罗统	xw;ab vu;rv lo;sx ts;si	52
@@ -1207503,7 +1207551,7 @@ sort: by_weight
 想吃啥了	xd;xx ii;kq ua;ku le;aa	202
 想吃啥呀	xd;xx ii;kq ua;ku ya;ky	117
 想吃啥子	xd;xx ii;kq ua;ku zi;aa	288
-想吃什么	xd;xx ii;kq ui;ru me;ps	1260
+想吃什么	xd;xx ii;kq uf;ru me;ps	1260
 香豉四合	xd;ho ii;dv si;aa he;rk	45
 想吃甜食	xd;xx ii;kq tm;ug ui;rl	549
 相持未决	xd;mo ii;fs wz;ex jt;dd	153
@@ -1210343,7 +1210391,7 @@ sort: by_weight
 想说的是	xd;xx uo;yd de;bu ui;op	1395
 想说明啥	xd;xx uo;yd my;oo ua;ku	252
 想说啥子	xd;xx uo;yd ua;ku zi;aa	117
-想说什么	xd;xx uo;yd ui;ru me;ps	1264
+想说什么	xd;xx uo;yd uf;ru me;ps	1264
 想说一句	xd;xx uo;yd yi;aa ju;gk	1008
 想说一下	xd;xx uo;yd yi;aa xw;ab	914
 想死啊你	xd;xx si;db aa;ka ni;re	117
@@ -1215249,10 +1215297,10 @@ sort: by_weight
 小学同学	xc;ad xt;zb ts;kk xt;zb	826
 小学文化	xc;ad xt;zb wf;wi hw;rb	192
 小学习巷	xc;ad xt;zb xi;ga xd;sg	292
-小学校长	xc;ad xt;zb xc;mj ih;pd	994
 小学校服	xc;ad xt;zb xc;mj fu;oy	19
 小学校徽	xc;ad xt;zb xc;mj hv;xw	171
 小学校友	xc;ad xt;zb xc;mj yb;yu	400
+小学校长	xc;ad xt;zb xc;mj vh;pd	994
 小学学历	xc;ad xt;zb xt;zb li;il	544
 小学学生	xc;ad xt;zb xt;zb ug;na	819
 小雪养生	xc;ad xt;yx yh;ya ug;na	45
@@ -1216333,7 +1216381,6 @@ sort: by_weight
 协商不成	xx;ub uh;wk bu;ad ig;gg	774
 协商处理	xx;ub uh;wk iu;wb li;wl	706
 写上答案	xx;by uh;aa da;vh an;ma	297
-协商调解	xx;ub uh;wk dc;yv jx;jn	554
 协商分期	xx;ub uh;wk ff;bd qi;oq	279
 协商共治	xx;ub uh;wk gs;cb vi;dt	153
 协商会议	xx;ub uh;wk hv;ry yi;yy	1089
@@ -1216346,6 +1216393,7 @@ sort: by_weight
 写上名字	xx;by uh;aa my;xk zi;bz	44
 协商确定	xx;ub uh;wk qt;uj dy;bp	945
 协商谈判	xx;ub uh;wk tj;yy pj;db	594
+协商调解	xx;ub uh;wk tc;yv jx;jn	554
 协商未果	xx;ub uh;wk wz;ex go;tm	626
 写上我们	xx;by uh;aa wo;pd mf;rm	346
 协商无果	xx;ub uh;wk wu;ag go;tm	608
@@ -1217273,6 +1217321,7 @@ sort: by_weight
 新出台的	xn;jq iu;aa tl;sk de;bu	122
 信川康氏	xn;ry ir;pa kh;gl ui;pg	194
 心传口授	xn;dd ir;rv kb;aa ub;fu	117
+新传媒报	xn;jq ir;rv mz;nm bk;fy	130
 新川日常	xn;jq ir;pa ri;aa ih;jk	4
 新川沙路	xn;jq ir;pa ua;du lu;zg	50
 信创产业	xn;ry id;dc ij;wi ye;aa	274
@@ -1221911,7 +1221960,6 @@ sort: by_weight
 心著欲境	xn;dd vu;cv yu;qg jy;tj	76
 新专辑里	xn;jq vr;ad ji;ie li;aa	567
 新专辑中	xn;jq vr;ad ji;ie vs;aa	657
-新传媒报	xn;jq vr;rv mz;nm bk;fy	130
 心转物移	xn;dd vr;iv wu;nw yi;hd	50
 心状梨叶	xn;dd vd;qp li;ml ye;ku	76
 辛庄路口	xn;lu vd;gt lu;zg kb;aa	418
@@ -1244319,7 +1244367,7 @@ sort: by_weight
 一点点油	yi;aa dm;hv dm;hv yb;dy	706
 仪电电子	yi;ry dm;ag dm;ag zi;aa	459
 一点动静	yi;aa dm;hv ds;ly jy;qv	837
-亿点东西	yi;ry dm;hv ds;ad xi;aa	50
+一点东西	yi;aa dm;hv ds;ad xi;aa	750
 一点都不	yi;aa dm;hv db;ev bu;ad	10167
 一点都没	yi;aa dm;hv db;ev mz;du	967
 一点多时	yi;aa dm;hv do;xx ui;oc	266
@@ -1258038,6 +1258086,7 @@ sort: by_weight
 已于去年	yi;vg yu;aa qu;ts nm;ra	706
 异域人生	yi;cs yu;th rf;pd ug;na	76
 意与日去	yi;xy yu;aa ri;aa qu;ts	52
+一鱼三吃	yi;aa yu;da sj;aa ii;kq	15
 一隅三反	yi;aa yu;ey sj;aa fj;py	76
 异域色彩	yi;cs yu;th se;db cl;pc	428
 呓语森林	yi;ky yu;yw sf;ml ln;mm	31
@@ -1268352,6 +1268401,8 @@ sort: by_weight
 优点介绍	yb;ry dm;hv jx;ra uk;sv	279
 有点紧张	yb;ou dm;hv jn;sy vh;gi	1042
 有点纠结	yb;ou dm;hv jq;sj jx;sj	846
+有点旧了	yb;ou dm;hv jq;ao le;aa	61
+有点久了	yb;ou dm;hv jq;pd le;aa	28
 优点就是	yb;ry dm;hv jq;yj ui;op	1116
 有点距离	yb;ou dm;hv ju;zj li;ws	163
 有点看法	yb;ou dm;hv kj;ou fa;dq	396
@@ -1286162,6 +1286213,7 @@ sort: by_weight
 再就业率	zl;aa jq;yj ye;aa lv;wu	162
 再就业者	zl;aa jq;yj ye;aa ve;ol	238
 在就遇到	zl;ut jq;yj yu;zy dk;dv	248
+在就在吧	zl;ut jq;yj zl;ut ba;kb	61
 载具墓地	zl;ig ju;ba mu;tm di;ty	4
 再聚上了	zl;aa ju;ed uh;aa le;aa	45
 再具体点	zl;aa ju;ba ti;rb dm;hv	495
@@ -1294493,6 +1294545,7 @@ sort: by_weight
 这副场面	ve;zw fu;df ih;ty mm;aa	414
 这副德行	ve;zw fu;df de;xx xy;xi	116
 这副德性	ve;zw fu;df de;xx xy;xu	104
+这副屌样	ve;zw fu;df dc;ud yh;my	20
 这副对联	ve;zw fu;df dv;cy lm;eg	526
 蛰伏多年	ve;iv fu;rq do;xx nm;ra	446
 浙富股份	ve;dv fu;bf gu;ou ff;rf	99
@@ -1294501,7 +1294554,6 @@ sort: by_weight
 这副模样	ve;zw fu;df mu;mm yh;my	327
 折伏摄受	ve;fj fu;rq ue;fn ub;vy	4
 这副样子	ve;zw fu;df yh;my zi;aa	229
-这幅样子	ve;zw fu;jf yh;my zi;aa	206
 蛰伏已久	ve;iv fu;rq yi;vg jq;pd	410
 这该不是	ve;zw gl;yh bu;ad ui;op	6
 这该换了	ve;zw gl;yh hr;fh le;aa	4
@@ -1301762,7 +1301814,7 @@ sort: by_weight
 郑铁六中	vg;eg tx;ju lq;wb vs;aa	4
 正铁氧体	vg;av tx;ju yh;qy ti;rb	180
 郑铁中院	vg;eg tx;ju vs;aa yr;ew	130
-正厅长级	vg;av ty;id ih;pd ji;sj	428
+正厅长级	vg;av ty;id vh;pd ji;sj	428
 证通电子	vg;yv ts;zy dm;ag zi;aa	504
 整同调群	vg;vi ts;kk dc;yv qp;yj	4
 正通集团	vg;av ts;zy ji;vm tr;kc	202
@@ -1305147,6 +1305199,7 @@ sort: by_weight
 知瓜数据	vi;ku gw;pd uu;wl ju;fj	45
 志怪者也	vi;xu gy;xu ve;ol ye;gg	248
 只怪自己	vi;kb gy;xu zi;pa ji;ag	738
+直观得很	vi;uq gr;jy de;xc hf;xg	201
 智冠电子	vi;ov gr;bc dm;ag zi;aa	144
 止观法门	vi;aa gr;jy fa;dq mf;dg	292
 直观反映	vi;uq gr;jy fj;py yy;oy	536
@@ -1308921,6 +1308974,8 @@ sort: by_weight
 只是大二	vi;kb ui;op da;ad er;aa	338
 知识大全	vi;ku ui;yv da;ad qr;rw	742
 知识大赛	vi;ku ui;yv da;ad sl;bb	410
+知识大赏	vi;ku ui;yv da;ad uh;bk	50
+只是打赏	vi;kb ui;op da;fd uh;bk	34
 只是打算	vi;kb ui;op da;fd sr;vc	634
 知识答题	vi;ku ui;yv da;vh ti;uy	400
 枳实大者	vi;mv ui;bt da;ad ve;ol	45
@@ -1311580,7 +1311635,6 @@ sort: by_weight
 支着帐篷	vi;uy ve;yo vh;ji pg;vf	180
 智者之虑	vi;ov ve;ol vi;dd lv;hx	189
 致臻版款	vi;wv vf;vq bj;pf kr;qu	50
-智真长老	vi;ov vf;uj ih;pd lk;lb	382
 指针常量	vi;fv vf;ju ih;jk ld;ol	310
 指针函数	vi;fv vf;ju hj;lk uu;wl	351
 致真酒家	vi;wv vf;uj jq;dy jw;bu	248
@@ -1311591,6 +1311645,7 @@ sort: by_weight
 至臻商店	vi;tv vf;vq uh;wk dm;gv	45
 至臻完美	vi;tv vf;vq wj;by mz;dy	405
 至臻系列	vi;tv vf;vq xi;ps lx;dd	4
+智真长老	vi;ov vf;uj vh;pd lk;lb	382
 至真至诚	vi;tv vf;uj vi;tv ig;yi	19
 至真至纯	vi;tv vf;uj vi;tv ip;st	477
 至真至美	vi;tv vf;uj vi;tv mz;dy	333
@@ -1311690,6 +1311745,7 @@ sort: by_weight
 直至今天	vi;uq vi;tv jn;ra tm;ad	702
 执之炬烛	vi;fw vi;dd ju;hj vu;hi	76
 制止浪费	vi;dg vi;aa lh;dl fz;bf	274
+枝枝蔓蔓	vi;mv vi;mv mj;cm mj;cm	35
 直至灭亡	vi;uq vi;tv mx;ah wh;da	297
 直至目前	vi;uq vi;tv mu;aa qm;qd	526
 植脂奶油	vi;mv vi;ov nl;nn yb;dy	436
@@ -1311716,7 +1311772,6 @@ sort: by_weight
 吱吱歪歪	vi;kv vi;kv wl;bv wl;bv	270
 直至完成	vi;uq vi;tv wj;by ig;gg	536
 纸制玩具	vi;su vi;dg wj;wy ju;ba	117
-枝枝蔓蔓	vi;mv vi;mv wj;cm mj;cm	35
 直直望着	vi;uq vi;uq wh;wo ve;yo	369
 制止违法	vi;dg vi;aa wz;zw fa;dq	464
 知之为知	vi;ku vi;dd wz;dd vi;ku	616
@@ -1319754,7 +1319809,6 @@ sort: by_weight
 逐步达到	vu;zu bu;vx da;zd dk;dv	44
 逐步打开	vu;zu bu;vx da;fd kl;ac	626
 逐步到位	vu;zu bu;vx dk;dv wz;rl	576
-逐步调整	vu;zu bu;vx dc;yv vg;vi	770
 逐步发展	vu;zu bu;vx fa;ay vj;uy	493
 逐步放开	vu;zu bu;vx fh;wf kl;ac	734
 逐步改变	vu;zu bu;vx gl;wj bm;wy	756
@@ -1319808,6 +1319862,7 @@ sort: by_weight
 逐步淘汰	vu;zu bu;vx tk;dt tl;dt	144
 逐步提高	vu;zu bu;vx ti;fu gk;wk	842
 逐步提升	vu;zu bu;vx ti;fu ug;pc	900
+逐步调整	vu;zu bu;vx tc;yv vg;vi	770
 逐步统一	vu;zu bu;vx ts;si yi;aa	495
 逐步退出	vu;zu bu;vx tv;zg iu;aa	752
 逐步推出	vu;zu bu;vx tv;fv iu;aa	490
@@ -1330794,9 +1330849,9 @@ sort: by_weight
 自制武器	zi;pa vi;dg wu;vy qi;kk	392
 自制系统	zi;pa vi;dg xi;ps ts;si	38
 自治系统	zi;pa vi;dt xi;ps ts;si	34
-自治县长	zi;pa vi;dt xm;sq ih;pd	356
 自制咸蛋	zi;pa vi;dg xm;kg dj;ip	76
 自治县委	zi;pa vi;dt xm;sq wz;hn	486
+自治县长	zi;pa vi;dt xm;sq vh;pd	356
 自治小区	zi;pa vi;dt xc;ad qu;ki	180
 自治小组	zi;pa vi;dt xc;ad zu;sq	266
 资质许可	zi;bc vi;bu xu;yw ke;dk	549
@@ -1370455,6 +1370510,7 @@ sort: by_weight
 交直流电源	jc;li vi;uq lq;di dm;ag yr;dy	10
 交直流两用	jc;li vi;uq lq;di ld;ad ys;kf	10
 角质煤素质	jc;dy vi;bu mz;hm su;sf vi;bu	10
+脚指头断了	jc;oq vi;fv tb;dd dr;ja le;aa	10
 胶质细胞瘤	jc;oj vi;bu xi;st bk;ob lq;bl	10
 矫治心理学	jc;uq vi;dt xn;dd li;wl xt;zb	10
 交州刺史部	jc;li vb;id ci;dc ui;ki bu;ek	10
@@ -1385996,7 +1386052,7 @@ sort: by_weight
 起飞的小鸟	qi;zj fz;yd de;bu xc;ad nc;pa	10
 起飞和降落	qi;zj fz;yd he;hk jd;ef lo;cl	10
 气氛的烘托	qi;py ff;qf de;bu hs;hg to;fq	10
-气愤的说道	qi;py ff;xb de;bu uo;yd dk;zu	10
+气愤地说道	qi;py ff;xb de;ty uo;yd dk;zu	10
 气氛的渲染	qi;py ff;qf de;bu xr;dx rj;mg	10
 气氛的营造	qi;py ff;qf de;bu yy;cl zk;zg	10
 七分牛仔裤	qi;ag ff;bd nq;pa zl;rz ku;yk	10
@@ -1391027,6 +1391083,9 @@ sort: by_weight
 三角函数线	sj;aa jc;dy hj;lk uu;wl xm;sj	10
 三教合归儒	sj;aa jc;wx he;rk gv;ax ru;rx	10
 三角化引理	sj;aa jc;dy hw;rb yn;ga li;wl	10
+三角肌后束	sj;aa jc;dy ji;oj hb;pk uu;ad	10
+三角肌前束	sj;aa jc;dy ji;oj qm;qd uu;ad	10
+三角肌中束	sj;aa jc;dy ji;oj vs;aa uu;ad	10
 三角视差法	sj;aa jc;dy ui;ju ia;yg fa;dq	10
 三角图反常	sj;aa jc;dy tu;kd fj;py ih;jk	10
 三焦无所御	sj;aa jc;hv wu;ag so;hj yu;xx	10
@@ -1393009,6 +1393068,7 @@ sort: by_weight
 深交所主板	uf;dm jc;li so;hj vu;dw bj;mf	10
 伸筋丹胶囊	uf;ru jn;vl dj;pd jc;oj nh;ay	10
 伸筋活络丸	uf;ru jn;vl ho;du lo;sg wj;jd	10
+神经传递素	uf;uu jy;sg ir;rv di;zd su;sf	10
 神经根性痛	uf;uu jy;sg gf;mg xy;xu ts;by	10
 神经管畸形	uf;uu jy;sg gr;vg ji;tq xy;pk	10
 神经和血管	uf;uu jy;sg he;hk xt;pa gr;vg	10
@@ -1393021,7 +1393081,6 @@ sort: by_weight
 神经性贪食	uf;uu jy;sg xy;xu tj;bj ui;rl	10
 神经性厌食	uf;uu jy;sg xy;xu yj;qi ui;rl	10
 神经元变性	uf;uu jy;sg yr;aw bm;wy xy;xu	10
-神经传递素	uf;uu jy;sg vr;rv di;zd su;sf	10
 肾开窍于耳	uf;oy kl;ac qc;xq yu;aa er;aa	10
 深刻的变革	uf;dm ke;dh de;bu bm;wy ge;ca	10
 深刻地反思	uf;dm ke;dh de;ty fj;py si;xt	10
@@ -1397153,6 +1397212,7 @@ sort: by_weight
 收支不平衡	ub;wj vi;uy bu;ad py;aa hg;xd	10
 收支两条线	ub;wj vi;uy ld;ad tc;wm xm;sj	10
 收支平衡点	ub;wj vi;uy py;aa hg;xd dm;hv	10
+手指头断了	ub;pa vi;fv tb;dd dr;ja le;aa	10
 首支预告片	ub;qz vi;uy yu;yy gk;kn pm;pa	10
 手中的长剑	ub;pa vs;aa de;bu ih;pd jm;da	10
 手中的筹码	ub;pa vs;aa de;bu ib;vu ma;um	10
@@ -1399373,9 +1399433,7 @@ sort: by_weight
 所发生的事	so;hj fa;ay ug;na de;bu ui;aa	10
 所犯的错误	so;hj fj;qe de;bu co;jx wu;yw	10
 索菲罗城堡	so;sb fz;cf lo;sx ig;ti bk;tb	10
-索菲娅公主	so;sb fz;cf ya;ny gs;sb vu;dw	10
 索菲亚公主	so;sb fz;cf ya;ay gs;sb vu;dw	10
-嗦粉克不咯	so;ks ff;mf ke;eg bu;ad ge;kg	10
 索佛克里斯	so;sb fo;rf ke;eg li;aa si;jq	10
 所负的债务	so;hj fu;db de;bu vl;rz wu;wl	10
 索福克勒斯	so;sb fu;uf ke;eg le;lg si;jq	10
@@ -1409513,7 +1409571,6 @@ sort: by_weight
 小美牛肝菌	xc;ad mz;dy nq;pa gj;og jp;ch	10
 小美洲黑雁	xc;ad mz;dy vb;dv hz;ha yj;iv	10
 小门鲸鱼洞	xc;ad mf;dg jy;yj yu;da ds;dt	10
-小米虫虫翔	xc;ad mi;dd is;ad is;ad xd;yy	10
 小咪大喇叭	xc;ad mi;km da;ad la;kd ba;kb	10
 小米的产品	xc;ad mi;dd de;bu ij;wi pn;kk	10
 小米的成功	xc;ad mi;dd de;bu ig;gg gs;lg	10
@@ -1409582,7 +1409639,6 @@ sort: by_weight
 小朋友们玩	xc;ad pg;oo yb;yu mf;rm wj;wy	10
 笑贫不笑娼	xc;vy pn;bf bu;ad xc;vy ih;ni	10
 小屏爱好者	xc;ad py;ub ai;vy hk;nz ve;ol	10
-萧平实导师	xc;cs py;aa ui;bt dk;cs ui;ab	10
 小普济尔基	xc;ad pu;ob ji;dq er;dx ji;tq	10
 肖普朗大学	xc;xo pu;ob lh;ol da;ad xt;zb	10
 小普里齐基	xc;ad pu;ob li;aa qi;wa ji;tq	10
@@ -1409604,7 +1409660,6 @@ sort: by_weight
 小箐口水库	xc;ad qy;vq kb;aa uv;ad ku;gi	10
 小青龙合剂	xc;ad qy;of ls;ad he;rk ji;dq	10
 小青蛙呱呱	xc;ad qy;of wa;ig gw;kg gw;kg	10
-小鲭鱼薇薇	xc;ad qy;yq yu;da wz;cw wz;cw	10
 消球差透镜	xc;dx qq;wq ia;yg tb;zx jy;jj	12
 小球的动能	xc;ad qq;wq de;bu ds;ly ng;sb	10
 小区的保安	xc;ad qu;ki de;bu bk;rd an;bn	10
@@ -1409794,7 +1409849,6 @@ sort: by_weight
 潇湘在何处	xc;dx xd;dx zl;ut he;rk iu;wb	10
 萧萧班马鸣	xc;cs xc;cs bj;dw ma;aa my;kn	10
 笑笑不说话	xc;vy xc;vy bu;ad uo;yd hw;yu	10
-笑笑的离开	xc;vy xc;vy de;bu li;ws kl;ac	10
 萧萧联络线	xc;cs xc;cs lm;eg lo;sg xm;sj	10
 笑小说系列	xc;vy xc;ad uo;yd xi;ps lx;dd	10
 笑笑孙亚龙	xc;vy xc;vy sp;zx ya;ay ls;ad	10
@@ -1409804,11 +1409858,9 @@ sort: by_weight
 潇潇雨未歇	xc;dx xc;dx yu;ad wz;ex xx;qh	10
 小谢尔巴基	xc;ad xx;yu er;dx ba;ag ji;tq	10
 小谢与秋容	xc;ad xx;yu yu;aa qq;hh rs;bg	10
-小新的蜡笔	xc;ad xn;jq de;bu la;ix bi;vm	10
 小心谨慎地	xc;ad xn;dd jn;yj uf;xv de;ty	10
 小辛码头村	xc;ad xn;lu ma;um tb;dd cp;mc	10
 小心没大错	xc;ad xn;dd mz;du da;ad co;jx	10
-小新没蜡笔	xc;ad xn;jq mz;du la;ix bi;vm	10
 小新萌萌哒	xc;ad xn;jq mg;cm mg;cm da;kd	10
 小新牌螺丝	xc;ad xn;jq pl;pb lo;il si;aa	10
 小心无大错	xc;ad xn;dd wu;ag da;ad co;jx	10
@@ -1409856,7 +1409908,6 @@ sort: by_weight
 消炎利胆片	xc;dx yj;hh li;hd dj;od pm;pa	10
 小眼鳗鳞鳕	xc;ad yj;og mj;ym ln;yl xt;yx	10
 小眼一眨巴	xc;ad yj;og yi;aa va;of ba;ag	10
-小燕子紫薇	xc;ad yj;ch zi;aa zi;sc wz;cw	10
 逍遥津之战	xc;zx yk;zf jn;dy vi;dd vj;gv	10
 逍遥丸水丸	xc;zx yk;zf wj;jd uv;ad wj;jd	10
 逍遥无极扇	xc;zx yk;zf wu;ag ji;mj uj;hy	10
@@ -1409908,7 +1409959,6 @@ sort: by_weight
 小盂鼎铭文	xc;ad yu;my dy;oa my;jm wf;wi	10
 小于或等于	xc;ad yu;aa ho;gk dg;vs yu;aa	10
 小鱼冒个泡	xc;ad yu;da mk;oo ge;ra pk;db	10
-小羽萌萌哒	xc;ad yu;xx mg;cm mg;cm da;kd	10
 小鱼去德国	xc;ad yu;da qu;ts de;xx go;ky	10
 小于胎龄儿	xc;ad yu;aa tl;ot ly;il er;pg	10
 小鱼吐泡泡	xc;ad yu;da tu;kt pk;db pk;db	10
@@ -1410187,6 +1410237,7 @@ sort: by_weight
 薪酬和福利	xn;cx ib;yv he;hk fu;uf li;hd	10
 心传导系统	xn;dd ir;rv dk;cs xi;ps ts;si	10
 新川科技园	xn;jq ir;pa ke;hd ji;fv yr;ky	10
+新传媒艺人	xn;jq ir;rv mz;nm yi;cy rf;pd	10
 信创工作组	xn;ry id;dc gs;aa zo;rv zu;sq	10
 新春的祝福	xn;jq ip;of de;bu vu;ux fu;uf	10
 新春团拜会	xn;jq ip;of tr;kc bl;uf hv;ry	10
@@ -1410915,7 +1410966,6 @@ sort: by_weight
 心中有方向	xn;dd vs;aa yb;ou fh;wd xd;pk	10
 心轴试验法	xn;dd vb;iy ui;yu yj;ma fa;dq	10
 信主的见证	xn;ry vu;dw de;bu jm;ag vg;yv	10
-新传媒艺人	xn;jq vr;rv mz;nm yi;cy rf;pd	10
 莘庄地铁站	xn;cx vd;gt di;ty tx;ju vj;lv	10
 薪资和福利	xn;cx zi;bc he;hk fu;uf li;hd	10
 心字已成灰	xn;dd zi;bz yi;vg ig;gg hv;hu	10
@@ -1419566,7 +1419616,7 @@ sort: by_weight
 原先想象的	yr;ix xm;ne xd;xx xd;du de;bu	10
 元宪宗蒙哥	yr;aw xm;bx zs;bu mg;cm ge;kd	10
 院校毕业生	yr;ew xc;mj bi;bu ye;aa ug;na	10
-院校大调整	yr;ew xc;mj da;ad dc;yv vg;vi	10
+院校大调整	yr;ew xc;mj da;ad tc;yv vg;vi	10
 院校的选择	yr;ew xc;mj de;bu xr;zx ze;ff	10
 远销东南亚	yr;zy xc;jx ds;ad nj;ua ya;ay	10
 远销俄罗斯	yr;zy xc;jx ee;rw lo;sx si;jq	10
@@ -1485227,7 +1485277,7 @@ sort: by_weight
 高效太阳能电池	gk;wk xc;wj tl;dd yh;eo ng;sb dm;ag ii;dy	10
 高效液相色普法	gk;wk xc;wj ye;dy xd;mo se;db pu;ob fa;dq	10
 高校应届毕业生	gk;wk xc;mj yy;ga jx;uy bi;bu ye;aa ug;na	10
-高校院系大调整	gk;wk xc;mj yr;ew xi;ps da;ad dc;yv vg;vi	10
+高校院系大调整	gk;wk xc;mj yr;ew xi;ps da;ad tc;yv vg;vi	10
 高性价比的产品	gk;wk xy;xu jw;rj bi;bb de;bu ij;wi pn;kk	10
 高性价比的商品	gk;wk xy;xu jw;rj bi;bb de;bu uh;wk pn;kk	10
 高雄出口加工区	gk;wk xs;vh iu;aa kb;aa jw;lk gs;aa qu;ki	10
