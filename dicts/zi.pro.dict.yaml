@@ -19851,6 +19851,7 @@ sort: by_weight
 雷	lz;yt	5248
 累	lz;st	5143
 泪	lz;do	5040
+嘞	lz;kl	2141
 蕾	lz;cl	1387
 垒	lz;tl	894
 磊	lz;uu	569
@@ -19882,7 +19883,6 @@ sort: by_weight
 絫	lz;sl	154
 蕌	lz;cj	150
 勒	lz;lg	148
-嘞	lz;kl	141
 鑸	lz;jl	136
 纇	lz;my	134
 櫑	lz;ml	134
@@ -28865,12 +28865,12 @@ sort: by_weight
 擒	qn;fq	527
 芹	qn;cj	509
 禽	qn;rl	458
-嗪	qn;kq	445
+噙	qn;kq	445
 芩	qn;cj	426
 檎	qn;mq	408
 溱	qn;dq	408
 衾	qn;yj	393
-噙	qn;kq	380
+嗪	qn;kq	380
 揿	qn;fq	374
 骎	qn;my	309
 吣	qn;kx	302
@@ -47016,11 +47016,11 @@ sort: by_weight
 秩	vi;hu	625
 稚	vi;hv	593
 蜘	vi;iv	555
-挚	vi;uv	552
+掷	vi;fv	552
 侄	vi;rv	532
 帜	vi;jv	518
+挚	vi;uv	502
 趾	vi;zv	502
-掷	vi;fv	502
 窒	vi;xv	475
 酯	vi;yv	394
 痔	vi;bs	381
