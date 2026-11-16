@@ -356,7 +356,7 @@ sort: by_weight
 杜鹏	du;mt pg;np	630
 杜普	du;mt pu;ob	657
 杜桑	du;mt sh;mr	549
-杜莎	du;mt ua;cu	1184
+杜莎	du;mt ua;cu	284
 杜尚	du;mt uh;xk	342
 杜诗	du;mt ui;ys	252
 杜松	du;mt ss;mg	125
@@ -1788,7 +1788,6 @@ sort: by_weight
 王俊	wh;aa jp;rj	1264
 王朗	wh;aa lh;ol	983
 王磊	wh;aa lz;uu	2168
-王力	wh;aa li;gp	135
 王莉	wh;aa li;cl	86
 王离	wh;aa li;ws	54
 王玲	wh;aa ly;wl	138
@@ -8472,6 +8471,7 @@ sort: by_weight
 马可尼	ma;aa ke;dk ni;ub	69
 马克沁	ma;aa ke;eg qn;dx	104
 马克思	ma;aa ke;eg si;xt	9203
+马库斯	ma;aa ku;gi si;jq	19
 马奎尔	ma;aa kv;dg er;dx	770
 马拉美	ma;aa la;fl mz;dy	490
 马拉特	ma;aa la;fl te;ns	19
@@ -21079,6 +21079,7 @@ sort: by_weight
 夏侯妙才	xw;wz hb;ru mc;nu cl;ap	130
 夏侯始昌	xw;wz hb;ru ui;nt ih;oo	212
 夏侯太初	xw;wz hb;ru tl;dd iu;yd	270
+夏侯元让	xw;wz hb;ru yr;aw rh;yu	5
 夏里亚宾	xw;wz li;aa ya;ay bn;bb	351
 夏琳王妃	xw;wz ln;wl wh;aa fz;nj	315
 夏目贵志	xw;wz mu;aa gv;ba vi;xu	486
@@ -22128,6 +22129,8 @@ sort: by_weight
 桥本龙太郎	qc;mq bf;aa ls;ad tl;dd lh;el	14
 若槻礼次郎	ro;cy gv;mg li;ug ci;dq lh;el	14
 山本权兵卫	uj;aa bf;aa qr;my by;qb wz;ga	14
+田宫谦次郎	tm;aa gs;bl qm;yj ci;dq lh;el	10
+田龟源五郎	tm;aa gv;dd yr;dy wu;aa lh;el	10
 威廉高德曼	wz;gn lm;gj gk;wk de;xx mj;oy	64
 西园寺公望	xi;aa yr;ky si;ct gs;sb wh;wo	14
 小泉纯一郎	xc;ad qr;ub ip;st yi;aa lh;el	14
