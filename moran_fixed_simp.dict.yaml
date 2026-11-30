@@ -5,7 +5,7 @@
 
 ---
 name: moran_fixed_simp
-version: "20261001"
+version: "20261129"
 sort: original
 columns:
   - text
@@ -105,7 +105,6 @@ AA制	aav
 阿布哈兹	abhz
 熬不出头	abit
 按部就班	abjb
-阿波罗计划	abjh
 安倍晋三	abjs
 阿波罗计划	ablh
 爱别离苦	ablk
@@ -128,7 +127,6 @@ AC自动机	aczj
 爱答不理	adbl
 啊对对对	addd
 阿迪达斯	adds
-哀的美敦书	addu
 爱的供养	adgy
 艾迪霍尔	adhe
 按倒葫芦浮起瓢	adhp
@@ -170,8 +168,6 @@ AC自动机	aczj
 阿尔及利亚	aejy
 阿尔卡特	aekt
 爱尔兰岛	aeld
-阿尔及利亚	aely
-阿尔巴尼亚	aeny
 阿尔泰山	aetu
 阿尔泰语系	aetx
 挨饿受冻	aeud
@@ -188,7 +184,6 @@ AC自动机	aczj
 安非他命	aftm
 安非他明	aftm
 安分守己	afuj
-安份守己	afuj
 按方抓药	afvy
 安分知足	afvz
 案发现场	afxi
@@ -545,7 +540,6 @@ A股	agu
 岸边	anbm
 安瓿	anbu
 按捺不住	anbv
-按耐不住	anbv
 懊恼不已	anby
 暗藏	anch
 按此	anci
@@ -1490,7 +1484,6 @@ AVL树	avlu
 并不支持	bbvi
 不便之处	bbvi
 八拜之交	bbvj
-八拜至交	bbvj
 憋不住了	bbvl
 绷不住了	bbvl
 蚌埠住了	bbvl
@@ -2966,6 +2959,7 @@ AVL树	avlu
 笔谈	bitj
 笔套	bitk
 补充体力	bitl
+必填	bitm
 畀	bitq
 笔筒	bits
 不成体统	bitt
@@ -3034,7 +3028,6 @@ AVL树	avlu
 愎	bixf
 报仇雪恨	bixh
 虑	bixh
-报仇血恨	bixh
 鼻息	bixi
 辟	bixk
 避嫌	bixm
@@ -6188,6 +6181,7 @@ B盘	bpj
 不知道了	bvdl
 不知道怎么样了	bvdl
 不知道为什么	bvdm
+不知道什么	bvdm
 不知道呢	bvdn
 不知道捏	bvdn
 不知道能不能	bvdn
@@ -6296,7 +6290,6 @@ B盘	bpj
 不知死活	bvsh
 不知什么时候	bvsh
 不着四六	bvsl
-不知道什么	bvsm
 不知所以然	bvsr
 不知所终	bvsv
 不知所谓	bvsw
@@ -7246,7 +7239,6 @@ B盘	bpj
 不亦说乎	byyh
 兵役	byyi
 表演艺术家	byyj
-不一样了	byyl
 不遗余力	byyl
 病因	byyn
 病源	byyr
@@ -8733,7 +8725,7 @@ C++	cjj
 猜题	clti
 菜摊	cltj
 彩陶	cltk
-菜苔	cltl
+菜薹	cltl
 财团	cltr
 彩图	cltu
 采收	club
@@ -10736,7 +10728,6 @@ C语言	cyy
 凋谢	dcxx
 调性	dcxy
 大材小用	dcxy
-大才小用	dcxy
 调	dcy
 掉牙	dcya
 调研	dcyj
@@ -11477,7 +11468,6 @@ C语言	cyy
 灯座	dgzo
 打个暂停	dgzt
 打躬作揖	dgzy
-打恭作揖	dgzy
 当	dh
 电话	dh
 档案	dhan
@@ -12945,7 +12935,6 @@ C语言	cyy
 带累	dllz
 代码	dlma
 顶礼膜拜	dlmb
-顶礼模拜	dlmb
 岱庙	dlmc
 带来麻烦	dlmf
 呆萌	dlmg
@@ -14055,7 +14044,6 @@ D盘	dpj
 当然明白	drmb
 堕入魔道	drmd
 呆若木鸡	drmj
-呆如木鸡	drmj
 断面	drmm
 端木	drmu
 单人模式	drmu
@@ -15800,8 +15788,8 @@ D盘	dpj
 定时	dyui
 定势	dyui
 第一时间	dyuj
-第一书记	dyuj
 第一视角	dyuj
+第一书记	dyuj
 盯梢	dyuk
 第一手材料	dyul
 第一生产力	dyul
@@ -16578,6 +16566,7 @@ E盘	epj
 二人世界	eruj
 耳顺	erup
 耳熟	eruu
+哑然失笑	erux
 二者	erve
 耳针	ervf
 二战	ervj
@@ -17530,7 +17519,6 @@ E盘	epj
 非负整数	ffvu
 方方正正	ffvv
 非分之想	ffvx
-非份之想	ffvx
 肺腑之言	ffvy
 玢	ffw
 发放完毕	ffwb
@@ -18104,7 +18092,7 @@ E盘	epj
 方砖	fhvr
 房主	fhvu
 符号执行	fhvx
-方	fhw
+放	fhw
 风鬟雾鬓	fhwb
 发挥稳定	fhwd
 访问	fhwf
@@ -18864,6 +18852,7 @@ E盘	epj
 风流儒雅	flry
 法律诉讼	flss
 富丽堂皇	flth
+分类讨论	fltl
 法律条例	fltl
 风流倜傥	fltt
 犯了天条	fltt
@@ -19014,7 +19003,6 @@ E盘	epj
 妇女权益	fnqy
 妇女团体	fntt
 分内之事	fnvu
-份内之事	fnvu
 妇女之友	fnvy
 妇女卫生	fnwu
 非那雄胺	fnxa
@@ -19106,7 +19094,9 @@ F盘	fpj
 夫妻肺片	fqfp
 分期分批	fqfp
 番茄工作法	fqgf
+夫妻共同财产	fqgi
 夫妻感情	fqgq
+夫妻共同债务	fqgv
 夫妻关系	fqgx
 发起话题	fqht
 负屈含冤	fqhy
@@ -19501,6 +19491,8 @@ F盘	fpj
 斧	fujf
 幞	fujf
 伏击	fuji
+腹肌	fuji
+父级	fuji
 丰神俊朗	fujl
 福建	fujm
 附件	fujm
@@ -19972,7 +19964,6 @@ F盘	fpj
 仿真系统	fvxt
 繁殖系数	fvxu
 附赘悬疣	fvxy
-附赘悬肬	fvxy
 付诸于行动	fvyd
 付之一炬	fvyj
 疯痔瘀瘩痨	fvyl
@@ -20269,7 +20260,6 @@ F盘	fpj
 风雨大作	fydz
 风云二号	fyeh
 蜂拥而来	fyel
-蜂涌而来	fyel
 拂衣而去	fyeq
 蜂拥而入	fyer
 蜂拥而上	fyeu
@@ -20742,6 +20732,7 @@ F盘	fpj
 高傲自大	gazd
 嘎子	gazi
 够	gb
+根本	gb
 苟安	gban
 孤标傲世	gbau
 购	gbb
@@ -22951,6 +22942,7 @@ F盘	fpj
 高台	gktl
 公开透明	gktm
 搞通	gkts
+隔空投送	gkts
 顾客投诉	gkts
 高空跳伞	gkts
 高徒	gktu
@@ -23109,12 +23101,12 @@ F盘	fpj
 钙	glj
 古灵精怪	gljg
 管理机构	gljg
+过了几个时辰	glji
 过了几个世纪	gljj
 改建	gljm
 过了几秒	gljm
 改进	gljn
 过了几年	gljn
-过了几个时辰	gljo
 改卷	gljr
 过了几日	gljr
 过了几天	gljt
@@ -24485,6 +24477,7 @@ G盘	gpj
 关停并转	gtbv
 顾头不顾尾	gtbw
 感叹不已	gtby
+共同财产	gtci
 共同参与	gtcy
 感天动地	gtdd
 高头大马	gtdm
@@ -24570,6 +24563,7 @@ G盘	gpj
 钢铁直男	gtvn
 钢铁直女	gtvn
 寡头政治	gtvv
+共同债务	gtvw
 各条战线	gtvx
 个体主义	gtvy
 共同维护	gtwh
@@ -26874,6 +26868,7 @@ G盘	gpj
 龢	hehy
 赫	hei
 喝茶	heia
+核查	heia
 何愁	heib
 河床	heid
 合成	heig
@@ -26980,6 +26975,7 @@ G盘	gpj
 饸	heuh
 合适	heui
 何时	heui
+核实	heui
 和善	heuj
 黑恶势力	heul
 和顺	heup
@@ -27614,7 +27610,6 @@ H股	hgu
 好好珍惜	hhvx
 淮海战役	hhvy
 何患无辞	hhwc
-何患无词	hhwc
 挥霍无度	hhwd
 后悔无及	hhwj
 浩瀚无际	hhwj
@@ -30706,8 +30701,8 @@ H盘	hpj
 划船	hwir
 画出	hwiu
 行伍出身	hwiu
-和往常一样	hwiy
 毫无诚意	hwiy
+和往常一样	hwiy
 海外赤子	hwiz
 铧	hwj
 花椒	hwjc
@@ -35898,7 +35893,6 @@ I盘	ipj
 彻夜长谈	iyit
 创业垂统	iyit
 惩一儆百	iyjb
-惩一警百	iyjb
 产业结构	iyjg
 茶余酒后	iyjh
 抽样检查	iyji
@@ -36178,7 +36172,6 @@ I盘	ipj
 基本农田	jbnt
 肩不能挑	jbnt
 剑拔弩张	jbnv
-箭拔弩张	jbnv
 奇变偶不变	jbob
 拒不配合	jbph
 极不平衡	jbph
@@ -36857,7 +36850,7 @@ I盘	ipj
 尖端科学	jdkx
 简单可行	jdkx
 绝对可以	jdky
-浆料	jdlc
+酱料	jdlc
 加大力度	jdld
 绝对零度	jdld
 经典老番	jdlf
@@ -37278,8 +37271,8 @@ I盘	ipj
 机关刊物	jgkw
 几个礼拜	jglb
 几个来回	jglh
-结构力学	jglx
 居高临下	jglx
+结构力学	jglx
 进攻路线	jglx
 建功立业	jgly
 举个例子	jglz
@@ -38013,6 +38006,7 @@ I盘	ipj
 接触生活	jiuh
 即使	jiui
 及时	jiui
+即食	jiui
 饥	jiuj
 矶	jiuj
 嵴	jiuj
@@ -40117,8 +40111,8 @@ JK制服	jkvf
 见人矮三分	jraf
 眷爱	jrai
 蠲	jrb
-兼容并包	jrbb
 坚韧不拔	jrbb
+兼容并包	jrbb
 坚忍不拔	jrbb
 卷标	jrbc
 精锐部队	jrbd
@@ -40130,7 +40124,6 @@ JK制服	jkvf
 积弱不振	jrbv
 井然不紊	jrbw
 兼容并蓄	jrbx
-兼容幷蓄	jrbx
 卷次	jrci
 今日词云	jrcy
 涓	jrd
@@ -40867,7 +40860,6 @@ JK制服	jkvf
 技术爆炸	jubv
 建设部部长	jubv
 兼收并蓄	jubx
-兼收幷蓄	jubx
 举兵	juby
 精神病院	juby
 具备	jubz
@@ -42703,7 +42695,6 @@ JK制服	jkvf
 竞	jyl
 精料	jylc
 将遇良才	jylc
-将遇良材	jylc
 精良	jyld
 静乐	jyle
 劲	jylg
@@ -43589,6 +43580,7 @@ JK制服	jkvf
 客店	kedm
 溘	kedm
 刻度	kedu
+可读	kedu
 客队	kedv
 克	kee
 可否	kefb
@@ -43755,6 +43747,7 @@ JK制服	jkvf
 颏	keyh
 可以	keyi
 刻意	keyi
+可疑	keyi
 科研	keyj
 可要	keyk
 刻印	keyn
@@ -45838,7 +45831,6 @@ JK制服	jkvf
 开心的笑	kxdx
 凯旋而归	kxeg
 可想而知	kxev
-可想而之	kxev
 可行方案	kxfa
 科学方法	kxff
 科学发展观	kxfg
@@ -45857,6 +45849,7 @@ JK制服	jkvf
 科学幻想小说	kxhu
 科学幻想	kxhx
 科学成果	kxig
+科学计数法	kxjf
 开心就好	kxjh
 苦心积虑	kxjl
 空虚寂寞冷	kxjl
@@ -47767,7 +47760,6 @@ JK制服	jkvf
 另据报道	ljbd
 蓝本	ljbf
 屡教不改	ljbg
-累教不改	ljbg
 逻辑闭环	ljbh
 临近不惑	ljbh
 路见不平一声吼	ljbh
@@ -47780,7 +47772,6 @@ JK制服	jkvf
 滥捕	ljbu
 屡禁不止	ljbv
 屡见不鲜	ljbx
-累见不鲜	ljbx
 蓝	ljc
 路经此地	ljcd
 兰草	ljck
@@ -49004,6 +48995,7 @@ JK制服	jkvf
 裸麦	loml
 落寞	lomo
 落幕	lomu
+螺母	lomu
 洛美	lomz
 荦	lon
 落难	lonj
@@ -50848,6 +50840,7 @@ JK制服	jkvf
 连续作战	lxzv
 另	ly
 零	ly
+〇	lya
 立业安邦	lyab
 令爱	lyai
 乐业安居	lyaj
@@ -51719,6 +51712,8 @@ JK制服	jkvf
 每次	mc
 秒表	mcbc
 妙笔	mcbi
+描边	mcbm
+秒变	mcbm
 苗	mcc
 藐	mcce
 没猜错的话	mcch
@@ -51910,7 +51905,6 @@ JK制服	jkvf
 目的在于	mdzy
 么	me
 秘而不宣	mebx
-密而不宣	mebx
 马尔代夫	medf
 摩尔定律	medl
 摩尔多瓦	medw
@@ -53007,6 +53001,7 @@ JK制服	jkvf
 贸易	mkyi
 毛衣	mkyi
 冒烟	mkyj
+猫眼	mkyj
 猫腰	mkyk
 目空一切	mkyq
 冒用	mkys
@@ -63150,7 +63145,6 @@ P站	pvj
 情景模拟	qjmn
 情景模式	qjmu
 千金买笑	qjmx
-千斤买笑	qjmx
 劝君莫惜金缕衣	qjmy
 强奸民意	qjmy
 千金难买心头好	qjnh
@@ -63219,7 +63213,6 @@ P站	pvj
 齐集于此	qjyc
 千军易得	qjyd
 千钧一发	qjyf
-千斤一发	qjyf
 取精用弘	qjyh
 千金一刻	qjyk
 千金一诺	qjyn
@@ -63751,6 +63744,8 @@ P站	pvj
 启蒙主义	qmvy
 虔	qmw
 千瓦	qmwa
+前文	qmwf
+千问	qmwf
 前往	qmwh
 千门万户	qmwh
 虔	qmwh
@@ -64874,7 +64869,6 @@ P站	pvj
 缺门	qtmf
 阕	qtmg
 穷途末路	qtml
-穷途末录	qtml
 前途渺茫	qtmm
 阕	qtmt
 榷	qtmv
@@ -66414,7 +66408,6 @@ P站	pvj
 肉畜	rbiu
 肉酱	rbjd
 弱不禁风	rbjf
-弱不经风	rbjf
 肉鸡	rbji
 日本进口	rbjk
 若不及时	rbju
@@ -66523,7 +66516,6 @@ P站	pvj
 人不走时	rbzu
 如此	rc
 人才辈出	rcbi
-人材辈出	rcbi
 如此灿烂	rccl
 如此才能	rccn
 人才档案	rcda
@@ -67041,6 +67033,7 @@ P站	pvj
 人格尊严	rgzy
 让	rh
 然后	rh
+如何	rh
 任何办法	rhbf
 任何变化	rhbh
 攘臂	rhbi
@@ -67598,6 +67591,7 @@ P站	pvj
 人民军队	rmjd
 人民解放	rmjf
 人民警察	rmji
+人民警察	rmji
 人民解放军	rmjj
 容貌焦虑	rmjl
 人民教师	rmju
@@ -67963,7 +67957,6 @@ P站	pvj
 人人为我，我为人人	rrwr
 人人为我	rrww
 任人唯贤	rrwx
-任人为贤	rrwx
 惹人喜爱	rrxa
 热入心包	rrxb
 让人笑话	rrxh
@@ -68871,7 +68864,6 @@ P站	pvj
 日益严重	ryyv
 人要衣装	ryyv
 人云亦云	ryyy
-人云也云	ryyy
 日益月滋	ryyz
 日益增多	ryzd
 如有再犯	ryzf
@@ -70220,8 +70212,8 @@ P站	pvj
 三令五申	slwu
 森罗万象	slwx
 斯洛文尼亚	slwy
+塞来昔布	slxb
 塑料兄弟	slxd
-塞来昔布	slxf
 斯拉雪麦格	slxg
 苏联笑话	slxh
 耸了下肩	slxj
@@ -80594,7 +80586,6 @@ T恤衫	txuj
 睡眠疗法	umlf
 睡梦罗汉	umlh
 声名狼藉	umlj
-声名狼籍	umlj
 圣马力诺	umln
 神秘老人	umlr
 沙漠骆驼	umlt
@@ -81311,7 +81302,6 @@ U盘	upj
 栓子	urzi
 受人尊敬	urzj
 山人自有妙计	urzj
-人生自古谁无死	urzs
 事实	us
 是啥	us
 誓死不从	usbc
@@ -81361,6 +81351,7 @@ U盘	upj
 是什么啊	usma
 慎思明辨	usmb
 是什么呢	usmn
+是什么意思	usms
 深色模式	usmu
 生死难料	usnl
 势所难免	usnm
@@ -81392,8 +81383,8 @@ U盘	upj
 生死相随	usxs
 生死线上	usxu
 生死相许	usxx
-食色性也	usxy
 生死相依	usxy
+食色性也	usxy
 神色一黯	usya
 生死一搏	usyb
 生死予夺	usyd
@@ -82519,7 +82510,6 @@ U盘	upj
 室外天线	uwtx
 食物特写	uwtx
 世外桃源	uwty
-世外桃园	uwty
 事务	uwu
 身外身法	uwuf
 市委书记	uwuj
@@ -82753,7 +82743,6 @@ U盘	upj
 双向选择	uxxz
 耍心眼儿	uxye
 水性杨花	uxyh
-水性扬花	uxyh
 稍逊一筹	uxyi
 伤心欲绝	uxyj
 升学压力	uxyl
@@ -83078,7 +83067,6 @@ U盘	upj
 事有蹊跷	uyxq
 上一星期	uyxq
 睡眼惺忪	uyxs
-睡眼惺松	uyxs
 商业系统	uyxt
 摔下	uyxw
 商业行为	uyxw
@@ -83977,7 +83965,7 @@ U盘	upj
 值得珍惜	vdvx
 中等专科学校	vdvx
 值得注意	vdvy
-直到我的膝盖中了一箭	vdwj
+装完	vdwj
 赚点外快	vdwk
 值得我们	vdwm
 制度文明	vdwm
@@ -84209,7 +84197,6 @@ U盘	upj
 遮掩	veyj
 折腰	veyk
 震耳欲聋	veyl
-振耳欲聋	veyl
 遮荫	veyn
 褶	veyx
 遮	vez
@@ -84785,7 +84772,6 @@ U盘	upj
 征收	vgub
 这个时代	vgud
 中国少年先锋队	vgud
-中国剩余定理	vgud
 政审	vguf
 争胜	vgug
 这个时候	vguh
@@ -84796,6 +84782,7 @@ U盘	upj
 震古烁今	vguj
 找个时间	vguj
 转过身来	vgul
+中国剩余定理	vgul
 这个是吗	vgum
 正朔	vguo
 这个事情	vguq
@@ -85776,7 +85763,6 @@ U盘	upj
 站	vjl
 蘸料	vjlc
 直截了当	vjld
-直接了当	vjld
 占了	vjle
 展廊	vjlh
 站立	vjli
@@ -85801,6 +85787,7 @@ U盘	upj
 着急忙慌	vjmh
 证件名称	vjmi
 栈	vjmj
+占满	vjmj
 沾满	vjmj
 展卖	vjml
 招军买马	vjmm
@@ -86228,7 +86215,6 @@ U盘	upj
 择	vlff
 斋饭	vlfj
 振聋发聩	vlfk
-震聋发聩	vlfk
 窄幅	vlfu
 战略方针	vlfv
 战略高度	vlgd
@@ -86309,7 +86295,6 @@ U盘	upj
 整理素材	vlsc
 斋堂	vlth
 崭露头角	vltj
-展露头角	vltj
 指了条明路	vltl
 逐鹿天下	vltx
 真龙天子	vltz
@@ -88066,7 +88051,6 @@ U盘	upj
 扺掌而谈	vvet
 折衷方案	vvfa
 辗转反侧	vvfc
-展转反侧	vvfc
 这种方法	vvff
 追风	vvfg
 追访	vvfh
@@ -88418,7 +88402,6 @@ U盘	upj
 抓来	vwll
 张王李赵	vwlv
 真伪莫辨	vwmb
-真伪莫辩	vwmb
 转弯抹角	vwmj
 掌握命运	vwmy
 真伪难辨	vwnb
@@ -89463,6 +89446,7 @@ U盘	upj
 无敌舰队	wdjd
 为的就是	wdje
 温带季风	wdjf
+围道积分	wdjf
 万道金光	wdjg
 五毒俱全	wdjq
 玩的就是心跳	wdjt
@@ -89544,6 +89528,7 @@ U盘	upj
 我的想法	wdxf
 万道霞光	wdxg
 我的膝盖	wdxg
+我的膝盖中了一箭	wdxj
 味道鲜美	wdxm
 无定形碳	wdxt
 为点小事	wdxu
@@ -92731,7 +92716,6 @@ U盘	upj
 为之一震	wvyv
 万众一心	wvyx
 为之一新	wvyx
-宛转悠扬	wvyy
 婉转悠扬	wvyy
 未之有也	wvyy
 闻者足戒	wvzj
@@ -93055,7 +93039,6 @@ U盘	upj
 温馨一刻	wxyk
 卫星云图	wxyt
 文学艺术	wxyu
-文心一言	wxyy
 微信语音	wxyy
 五项原则	wxyz
 无形资产	wxzi
@@ -95510,7 +95493,6 @@ U盘	upj
 屣	xiuv
 洗刷	xiuw
 心驰神往	xiuw
-心弛神往	xiuw
 硒	xiux
 禧	xiux
 豨	xiux
@@ -97291,6 +97273,7 @@ U盘	upj
 喧腾	xrtg
 选题	xrti
 陷入痛苦	xrtk
+选填	xrtm
 喧天	xrtm
 信任投票	xrtp
 宣统	xrts
@@ -97345,6 +97328,7 @@ U盘	upj
 血肉相连	xrxl
 悬心	xrxn
 选修	xrxq
+选秀	xrxq
 玄学	xrxt
 玄虚	xrxu
 笑容消失	xrxu
@@ -97812,6 +97796,7 @@ U盘	upj
 需	xu
 小时	xu
 刑事案件	xuaj
+心生爱慕	xuam
 现实	xub
 心神不安	xuba
 学术不端	xubd
@@ -98827,7 +98812,6 @@ U盘	upj
 信息公开	xxgk
 信息管理	xxgl
 形销骨立	xxgl
-形削骨立	xxgl
 谢谢光临	xxgl
 洗心革面	xxgm
 写过	xxgo
@@ -99501,6 +99485,7 @@ U盘	upj
 血液透析	xytx
 刑庭	xyty
 幸	xyty
+眩晕瘫坐	xytz
 荥	xyu
 下意识的	xyud
 下意识地	xyud
@@ -99510,6 +99495,8 @@ U盘	upj
 校园生活	xyuh
 形式	xyui
 形势	xyui
+行驶	xyui
+行事	xyui
 行善	xyuj
 享誉世界	xyuj
 虚盈实亏	xyuk
@@ -99973,8 +99960,8 @@ U盘	upj
 也不代表	ybdb
 一笔订单	ybdd
 迎宾大道	ybdd
-又得	ybde
 有的	ybde
+又得	ybde
 油灯	ybdg
 优等	ybdg
 一笔带过	ybdg
@@ -100007,6 +99994,7 @@ U盘	upj
 油	ybdy
 预备党员	ybdy
 浟	ybdy
+又得	ybdz
 邮	ybe
 掩鼻而过	ybeg
 言不二价	ybej
@@ -100178,8 +100166,8 @@ U盘	upj
 游龙	ybls
 一包辣条	yblt
 右路	yblu
-一不留神	yblu
 一般来说	yblu
+一不留神	yblu
 忧虑	yblv
 眼波流转	yblv
 也不例外	yblw
@@ -100467,6 +100455,7 @@ U盘	upj
 柚子	ybzi
 游子	ybzi
 悠哉	ybzl
+幼崽	ybzl
 也不怎么	ybzm
 一部作品	ybzp
 游踪	ybzs
@@ -101501,7 +101490,6 @@ U盘	upj
 一个民族	ygmz
 一股脑地	ygnd
 一股脑儿	ygne
-一古脑儿	ygne
 勇敢牛牛	ygnn
 勇敢牛牛，不怕困难	ygnn
 英国女王	ygnw
@@ -104232,7 +104220,6 @@ U盘	upj
 蟫	ynit
 引出	yniu
 阴囊潮湿	yniu
-遇难成祥	ynix
 遇难呈祥	ynix
 蚓	yniy
 银	ynj
@@ -104763,7 +104750,6 @@ U盘	upj
 一抢而空	yqek
 缘浅福薄	yqfb
 意气风发	yqff
-义气风发	yqff
 引起反感	yqfg
 延期付款	yqfk
 逾期付款	yqfk
@@ -106244,6 +106230,7 @@ U盘	upj
 遇剌	yula
 优胜劣败	yulb
 预料	yulc
+语料	yulc
 雨量	yuld
 因势利导	yuld
 娱乐	yule
@@ -106459,12 +106446,12 @@ U盘	upj
 有事烧纸	yuuv
 雨刷	yuuw
 以身涉险	yuux
-屿	yuuy
 馀	yuuy
+嵎	yuuy
 饫	yuuy
 嵛	yuuy
-嵎	yuuy
 延时摄影	yuuy
+屿	yuuy
 竽	yuv
 宇宙	yuvb
 预装	yuvd
@@ -106996,7 +106983,6 @@ U盘	upj
 于我而言	ywey
 疑问副词	ywfc
 义无反顾	ywfg
-义无返顾	ywfg
 亿万富豪	ywfh
 以武犯禁	ywfj
 业务繁忙	ywfm
@@ -107278,8 +107264,8 @@ U盘	upj
 优秀分子	yxfz
 优秀干部	yxgb
 有线广播	yxgb
-运行轨道	yxgd
 硬性规定	yxgd
+运行轨道	yxgd
 有些过分	yxgf
 一些国家	yxgj
 有效功率	yxgl
@@ -107521,9 +107507,9 @@ U盘	upj
 越想越气	yxyq
 硬性要求	yxyq
 有血有肉	yxyr
-影响因素	yxys
 烟消云散	yxys
 欲仙欲死	yxys
+影响因素	yxys
 又香又甜	yxyt
 越陷越深	yxyu
 言行一致	yxyv
@@ -108270,7 +108256,6 @@ U盘	upj
 一字长蛇阵	yziv
 养尊处优	yziy
 纡尊降贵	yzjg
-迂尊降贵	yzjg
 移樽就教	yzjj
 睚眦俱裂	yzjl
 运足力气	yzlq
@@ -109309,6 +109294,7 @@ U盘	upj
 秭	zih
 做出恢复	zihf
 自豪	zihk
+字号	zihk
 紫红	zihs
 自会	zihv
 字汇	zihv
@@ -111719,7 +111705,6 @@ U盘	upj
 总有理由	zyly
 龇牙咧嘴	zylz
 呲牙咧嘴	zylz
-龇牙裂嘴	zylz
 自有妙计	zymj
 自由美利坚	zymj
 醉眼朦胧	zyml
@@ -112223,6 +112208,7 @@ U盘	upj
 袖子	xozi
 修造	xozk
 选修	xrxo
+选秀	xrxo
 星宿	xyxo
 兴修	xyxo
 优秀	ybxo
@@ -112987,12 +112973,10 @@ U盘	upj
 啊对对	add
 矮墩墩	add
 安道尔	ade
-奥地利	adl
 按道理	adl
 暗地里	adl
-奥达曼	adm
+奥地利	adl
 爱迪生	adu
-安钉子	adz
 阿尔法	aef
 爱尔兰	ael
 阿尔泰	aet
@@ -113089,8 +113073,8 @@ U盘	upj
 不安全	baq
 白矮星	bax
 保安族	baz
-并不比	bbb
 不不不	bbb
+并不比	bbb
 别别别	bbb
 帮不帮	bbb
 八宝菜	bbc
@@ -113120,7 +113104,6 @@ U盘	upj
 并不是	bbu
 比不上	bbu
 摆摆手	bbu
-不变式	bbu
 憋不住	bbv
 绷不住	bbv
 保不住	bbv
@@ -113148,8 +113131,8 @@ U盘	upj
 北戴河	bdh
 北大荒	bdh
 憋得慌	bdh
-不动产	bdi
 不对称	bdi
+不动产	bdi
 白帝城	bdi
 不对劲	bdj
 不得了	bdl
@@ -113251,8 +113234,8 @@ U盘	upj
 不回来	bhl
 捕获量	bhl
 巴哈马	bhm
-薄荷脑	bhn
 不好弄	bhn
+薄荷脑	bhn
 保皇派	bhp
 保护区	bhq
 不合群	bhq
@@ -113358,8 +113341,8 @@ U盘	upj
 不利于	bly
 半拉子	blz
 冰溜子	blz
-伯利兹	blz
 保留字	blz
+伯利兹	blz
 布朗族	blz
 不明白	bmb
 白名单	bmd
@@ -113388,8 +113371,8 @@ U盘	upj
 不能用	bny
 保暖衣	bny
 百衲衣	bny
-白娘子	bnz
 不能在	bnz
+白娘子	bnz
 保平安	bpa
 半瓶醋	bpc
 不平等	bpd
@@ -113417,8 +113400,8 @@ U盘	upj
 搬迁户	bqh
 不清楚	bqi
 闭区间	bqj
-比起来	bql
 冰淇淋	bql
+比起来	bql
 并且能	bqn
 比丘尼	bqn
 不求人	bqr
@@ -113429,9 +113412,9 @@ U盘	upj
 不起眼	bqy
 不情愿	bqy
 版权页	bqy
-不人道	brd
-别人的	brd
 不认得	brd
+别人的	brd
+不人道	brd
 不入耳	bre
 白热化	brh
 别人家	brj
@@ -113491,8 +113474,8 @@ U盘	upj
 半脱产	bti
 不推荐	btj
 不痛快	btk
-拜托了	btl
 别提了	btl
+拜托了	btl
 标题栏	btl
 半透明	btm
 拜托你	btn
@@ -113509,8 +113492,8 @@ U盘	upj
 不同意	bty
 不统一	bty
 不是吧	bub
-波士顿	bud
 不舍得	bud
+波士顿	bud
 辨识度	bud
 不舒服	buf
 不适合	buh
@@ -113548,9 +113531,9 @@ U盘	upj
 标准煤	bvm
 表侄女	bvn
 标志牌	bvp
+保质期	bvq
 不正确	bvq
 不值钱	bvq
-保质期	bvq
 不知情	bvq
 不知趣	bvq
 不追求	bvq
@@ -113735,6 +113718,7 @@ U盘	upj
 粗墩墩	cdd
 CD机	cdj
 磁带机	cdj
+菜单栏	cdl
 次大陆	cdl
 草垫子	cdz
 刺儿菜	cec
@@ -113829,6 +113813,7 @@ CD机	cdj
 村委会	cwh
 财务科	cwk
 错误率	cwl
+错误码	cwm
 财务室	cwu
 磁悬浮	cxf
 雌小鬼	cxg
@@ -113887,13 +113872,11 @@ CD机	cdj
 都不能	dbn
 但不能	dbn
 大半年	dbn
-蛋白尿	dbn
 都不怕	dbp
 对不起	dbq
 倒不如	dbr
 倒不是	dbs
 打不死	dbs
-都不算	dbs
 代表团	dbt
 大白天	dbt
 打白条	dbt
@@ -114179,8 +114162,8 @@ CD机	cdj
 第三名	dsm
 第三年	dsn
 打算盘	dsp
-第三种	dsv
 第三者	dsv
+第三种	dsv
 大嫂子	dsz
 大头兵	dtb
 跌停板	dtb
@@ -114194,6 +114177,9 @@ CD机	cdj
 洞庭湖	dth
 大团结	dtj
 到头来	dtl
+地图炮	dtp
+代替品	dtp
+当头炮	dtp
 打头炮	dtp
 大提琴	dtq
 带头人	dtr
@@ -114239,8 +114225,6 @@ CD机	cdj
 地中海	dvh
 大众化	dvh
 打折扣	dvk
-电渣炉	dvl
-呆住了	dvl
 豆制品	dvp
 等着瞧	dvq
 敌占区	dvq
@@ -114251,8 +114235,8 @@ CD机	cdj
 大中型	dvx
 都这样	dvy
 党中央	dvy
-兜着走	dvz
 大制作	dvz
+兜着走	dvz
 德文版	dwb
 第五次	dwc
 等我到	dwd
@@ -114278,8 +114262,8 @@ CD机	cdj
 队伍中	dwv
 单位制	dwv
 大无畏	dww
-等温线	dwx
 等我下	dwx
+等温线	dwx
 动物园	dwy
 动物油	dwy
 单行本	dxb
@@ -114348,8 +114332,8 @@ CD机	cdj
 得益于	dyy
 第一眼	dyy
 第一页	dyy
-多音字	dyz
 的样子	dyz
+多音字	dyz
 电子表	dzb
 大字报	dzb
 大资本	dzb
@@ -114360,8 +114344,8 @@ CD机	cdj
 大杂烩	dzh
 钉子户	dzh
 电子厂	dzi
-打字机	dzj
 对自己	dzj
+打字机	dzj
 丁字裤	dzk
 大字库	dzk
 肚子里	dzl
@@ -114480,8 +114464,8 @@ Excel	eks
 耳咽管	eyg
 二元论	eyl
 二元酸	eys
-鄂豫皖	eyw
 诶呦喂	eyw
+鄂豫皖	eyw
 二义性	eyx
 恶作剧	ezj
 发案率	fal
@@ -114520,10 +114504,10 @@ Excel	eks
 负电荷	fdh
 房地产	fdi
 发电厂	fdi
+复读机	fdj
 发动机	fdj
 发电机	fdj
 放大镜	fdj
-复读机	fdj
 佛得角	fdj
 发达了	fdl
 防盗门	fdm
@@ -114657,7 +114641,6 @@ Excel	eks
 非卖品	fmp
 父母亲	fmq
 发明权	fmq
-房门前	fmq
 发明人	fmr
 飞毛腿	fmt
 分明是	fmu
@@ -114727,8 +114710,8 @@ Excel	eks
 分水岭	ful
 番石榴	ful
 放射性	fux
-纺织部	fvb
 放这吧	fvb
+纺织部	fvb
 分至点	fvd
 分之二	fve
 反政府	fvf
@@ -114786,8 +114769,8 @@ Excel	eks
 放心了	fxl
 返修率	fxl
 方向盘	fxp
-飞行器	fxq
 分析器	fxq
+飞行器	fxq
 负心人	fxr
 法西斯	fxs
 芳香烃	fxt
@@ -114986,8 +114969,11 @@ git	git
 公积金	gjj
 高精尖	gjj
 攻击力	gjl
+工具栏	gjl
+工具链	gjl
 轨迹球	gjq
 工具人	gjr
+工具条	gjt
 工具箱	gjx
 关节炎	gjy
 关键字	gjz
@@ -115072,8 +115058,8 @@ git	git
 鬼敲门	gqm
 钢琴曲	gqq
 共青团	gqt
-过去时	gqu
 高情商	gqu
+过去时	gqu
 观其行	gqx
 高清晰	gqx
 公切线	gqx
@@ -115097,8 +115083,8 @@ git	git
 过堂风	gtf
 刮台风	gtf
 高碳钢	gtg
-个体户	gth
 感叹号	gth
+个体户	gth
 共同处	gti
 钢铁厂	gti
 光通量	gtl
@@ -115172,7 +115158,6 @@ git	git
 供销社	gxu
 关系网	gxw
 感谢信	gxx
-共享下	gxx
 高血压	gxy
 更需要	gxy
 管弦乐	gxy
@@ -115216,8 +115201,8 @@ git	git
 工作日	gzr
 高姿态	gzt
 工作室	gzu
-工作上	gzu
 刽子手	gzu
+工作上	gzu
 工作者	gzv
 高增长	gzv
 工作证	gzv
@@ -115330,13 +115315,13 @@ git	git
 好好儿	hhe
 换行符	hhf
 哈哈哈	hhh
-黑乎乎	hhh
 好好好	hhh
+黑乎乎	hhh
 黑糊糊	hhh
 黑胡椒	hhj
 哈哈镜	hhj
-黄昏恋	hhl
 还好了	hhl
+黄昏恋	hhl
 活化能	hhn
 混合器	hhq
 合伙人	hhr
@@ -115533,8 +115518,8 @@ git	git
 寒暑表	hub
 华盛顿	hud
 后视镜	huj
-换手率	hul
 黄鼠狼	hul
+换手率	hul
 和事佬	hul
 哈士奇	huq
 回收期	huq
@@ -115570,8 +115555,8 @@ git	git
 好习惯	hxg
 虹吸管	hxg
 很喜欢	hxh
-海协会	hxh
 还喜欢	hxh
+海协会	hxh
 候选窗	hxi
 滑翔机	hxj
 很辛苦	hxk
@@ -115643,8 +115628,8 @@ git	git
 差不多	ibd
 成本额	ibe
 吃白饭	ibf
-吃不惯	ibg
 丑八怪	ibg
+吃不惯	ibg
 吃不吃	ibi
 吃不开	ibk
 吃饱了	ibl
@@ -115717,9 +115702,9 @@ git	git
 传家宝	ijb
 冲劲儿	ije
 成就感	ijg
-成交量	ijl
-冲击力	ijl
 长颈鹿	ijl
+冲击力	ijl
+成交量	ijl
 出家人	ijr
 长镜头	ijt
 持久战	ijv
@@ -115781,8 +115766,8 @@ git	git
 成品率	ipl
 出圈儿	iqe
 拆迁户	iqh
-出去了	iql
 充其量	iql
+出去了	iql
 串亲戚	iqq
 重庆人	iqr
 出气筒	iqt
@@ -115824,7 +115809,6 @@ git	git
 吃完饭	iwf
 成文法	iwf
 储物柜	iwg
-唱完歌	iwg
 常委会	iwh
 超外差	iwi
 储物间	iwj
@@ -115851,7 +115835,6 @@ git	git
 储蓄所	ixs
 畅销书	ixu
 超现实	ixu
-出现时	ixu
 初学者	ixv
 持续性	ixx
 穿小鞋	ixx
@@ -115892,6 +115875,7 @@ git	git
 超自然	izr
 创作者	izv
 创造者	izv
+出租屋	izw
 创造性	izx
 沉醉于	izy
 吹奏乐	izy
@@ -115904,8 +115888,8 @@ git	git
 基本法	jbf
 基本功	jbg
 绝不会	jbh
-金不换	jbh
 决不会	jbh
+金不换	jbh
 讲不出	jbi
 肩并肩	jbj
 几百块	jbk
@@ -115918,7 +115902,6 @@ git	git
 聚宝盆	jbp
 经不起	jbq
 记不清	jbq
-就不去	jbq
 接班人	jbr
 绝不是	jbs
 锦标赛	jbs
@@ -115950,11 +115933,12 @@ git	git
 几点了	jdl
 惊呆了	jdl
 经得起	jdq
+接地气	jdq
 进度条	jdt
 绝对是	jdu
-景德镇	jdv
-经得住	jdv
 几点钟	jdv
+经得住	jdv
+景德镇	jdv
 井底蛙	jdw
 阶段性	jdx
 决定性	jdx
@@ -115973,7 +115957,6 @@ git	git
 就是你	jen
 就是他	jet
 就是她	jet
-基尔特	jet
 就是它	jet
 就是说	jeu
 就是这	jev
@@ -116208,8 +116191,8 @@ git	git
 计算机	jsj
 就算了	jsl
 急死了	jsl
-惊悚片	jsp
 绞丝旁	jsp
+惊悚片	jsp
 计算器	jsq
 江苏人	jsr
 计算题	jst
@@ -116251,10 +116234,13 @@ git	git
 就这么	jvm
 精制品	jvp
 截止日	jvr
-晶状体	jvt
 脚趾头	jvt
+晶状体	jvt
 简直是	jvu
 就直说	jvu
+截止至	jvv
+金钟罩	jvv
+救助站	jvv
 居住证	jvv
 建筑物	jvw
 急转弯	jvw
@@ -116309,7 +116295,6 @@ git	git
 检字法	jzf
 节奏感	jzg
 架子鼓	jzg
-就做个	jzg
 架子花	jzh
 架子车	jzi
 剧作家	jzj
@@ -116452,8 +116437,8 @@ git	git
 刻录盘	klp
 昆仑山	klu
 快乐水	klu
-窟窿眼	kly
 看了眼	kly
+窟窿眼	kly
 开幕词	kmc
 孔明灯	kmd
 苦命的	kmd
@@ -116478,7 +116463,6 @@ Keynote	knt
 堪培拉	kpl
 跨平台	kpt
 狂犬病	kqb
-哭去吧	kqb
 看清楚	kqi
 空气锤	kqi
 开区间	kqj
@@ -116639,6 +116623,7 @@ Keynote	knt
 两分半	lfb
 乱纷纷	lff
 卢浮宫	lfg
+立方根	lfg
 浪费了	lfl
 两方面	lfm
 立方米	lfm
@@ -116837,8 +116822,9 @@ Keynote	knt
 罗生门	lum
 了上去	luq
 老实人	lur
-历史学	lux
+流水线	lux
 临时性	lux
+历史学	lux
 劳什子	luz
 两周年	lvn
 笼中鸟	lvn
@@ -117167,15 +117153,12 @@ Keynote	knt
 莫斯科	msk
 马赛克	msk
 穆斯林	msl
-没事了	msl
 忙死了	msl
-马上来	msl
 没什么	msm
 貌似是	msu
 没所谓	msw
 弥赛亚	msy
 摩梭族	msz
-马上做	msz
 满堂彩	mtc
 没听懂	mtd
 满天飞	mtf
@@ -117217,7 +117200,8 @@ Keynote	knt
 没事了	mul
 马上来	mul
 美少女	mun
-名士派	mup
+墨水屏	mup
+猫砂盆	mup
 卖身契	muq
 陌生人	mur
 魔术师	muu
@@ -117246,8 +117230,6 @@ Keynote	knt
 魔怔人	mvr
 没找着	mvv
 没指望	mvw
-毛主席	mvx
-买这些	mvx
 没注意	mvy
 马尾辫	mwb
 没文化	mwh
@@ -117302,10 +117284,10 @@ Keynote	knt
 母夜叉	myi
 没意见	myj
 每一刻	myk
-没有了	myl
 免疫力	myl
 沐浴露	myl
 没眼力	myl
+没有了	myl
 每一秒	mym
 摸一摸	mym
 每一年	myn
@@ -117336,8 +117318,8 @@ Keynote	knt
 弄不懂	nbd
 拿不定	nbd
 拿不动	nbd
-尼泊尔	nbe
 诺贝尔	nbe
+尼泊尔	nbe
 那部分	nbf
 拗不过	nbg
 弄不好	nbh
@@ -117454,7 +117436,6 @@ Keynote	knt
 拿架子	njz
 你看看	nkk
 尼克松	nks
-那可是	nks
 那可是	nku
 尿裤子	nkz
 年龄段	nld
@@ -117578,7 +117559,6 @@ Keynote	knt
 女性化	nxh
 男性化	nxh
 闹笑话	nxh
-那些话	nxh
 纽西兰	nxl
 那些年	nxn
 那些人	nxr
@@ -117605,8 +117585,8 @@ Keynote	knt
 年月日	nyr
 奶油色	nys
 那一天	nyt
-那一套	nyt
 哪一天	nyt
+那一套	nyt
 你也是	nyu
 那也是	nyu
 哪一种	nyv
@@ -117635,6 +117615,7 @@ Office	ofs
 跑不过	pbg
 瀑布汗	pbh
 平板车	pbi
+破壁机	pbj
 漂白剂	pbj
 跑不了	pbl
 怕不怕	pbp
@@ -117661,7 +117642,6 @@ PDF	pdf
 判断句	pdj
 判断力	pdl
 潘多拉	pdl
-跑掉了	pdl
 拍大腿	pdt
 配得上	pdu
 偏导数	pdu
@@ -117687,6 +117667,7 @@ PDF	pdf
 排行榜	phb
 平衡点	phd
 派活儿	phe
+拼好饭	phf
 胖乎乎	phh
 平滑肌	phj
 破坏力	phl
@@ -117777,9 +117758,9 @@ PowerPoint	ppt
 排水量	pul
 盘山路	pul
 拼手气	puq
-平装本	pvb
 配置包	pvb
 配置表	pvb
+平装本	pvb
 PVE	pve
 偏振光	pvg
 破折号	pvh
@@ -117838,8 +117819,8 @@ PVP	pvp
 且不说	qbu
 却不知	qbv
 情报站	qbv
-千百万	qbw
 岂不闻	qbw
+千百万	qbw
 情报学	qbx
 前半夜	qby
 卡脖子	qbz
@@ -117850,8 +117831,8 @@ PVP	pvp
 千岛湖	qdh
 气垫船	qdi
 取得了	qdl
-气动力	qdl
 强多了	qdl
+气动力	qdl
 瞧得起	qdq
 启动器	qdq
 强的松	qds
@@ -117914,8 +117895,8 @@ PVP	pvp
 旗舰店	qjd
 千斤顶	qjd
 丘吉尔	qje
-强奸犯	qjf
 全家福	qjf
+强奸犯	qjf
 穷举法	qjf
 清洁工	qjg
 前几个	qjg
@@ -117935,7 +117916,6 @@ PVP	pvp
 前几天	qjt
 全家桶	qjt
 起居室	qju
-情景时	qju
 全局性	qjx
 请教下	qjx
 取决于	qjy
@@ -117987,6 +117967,7 @@ PVP	pvp
 强迫症	qpv
 起跑线	qpx
 欺骗性	qpx
+跷跷板	qqb
 蛐蛐儿	qqe
 亲切感	qqg
 全球化	qqh
@@ -118164,8 +118145,8 @@ PVP	pvp
 热加工	rjg
 肉夹馍	rjm
 软键盘	rjp
-乳胶漆	rjq
 扔进去	rjq
+乳胶漆	rjq
 日记账	rjv
 日界线	rjx
 软件园	rjy
@@ -118188,8 +118169,8 @@ PVP	pvp
 燃料油	rly
 惹乱子	rlz
 人民币	rmb
-人民党	rmd
 人们的	rmd
+人民党	rmd
 热门货	rmh
 软绵绵	rmm
 软木塞	rms
@@ -118297,13 +118278,13 @@ PVP	pvp
 算不算	sbs
 三胞胎	sbt
 算不上	sbu
+塞不下	sbx
 四不像	sbx
 三八线	sbx
-塞不下	sbx
 腮帮子	sbz
 速测镜	scj
 三次元	scy
-塞擦音	scy
+酸菜鱼	scy
 苏丹国	sdg
 三等奖	sdj
 SD卡	sdk
@@ -118487,8 +118468,8 @@ SD卡	sdk
 扫帚星	svx
 馊主意	svy
 苏维埃	swa
-四五点	swd
 所谓的	swd
+四五点	swd
 死顽固	swg
 散文家	swj
 孙悟空	swk
@@ -118498,8 +118479,8 @@ SD卡	sdk
 四五岁	sws
 四五天	swt
 三五天	swt
-四五十	swu
 三位数	swu
+四五十	swu
 散文诗	swu
 死亡线	swx
 三文鱼	swy
@@ -118571,9 +118552,9 @@ SD卡	sdk
 天不怕	tbp
 听不清	tbq
 特别是	tbs
-疼不疼	tbt
-听不听	tbt
 痛不痛	tbt
+听不听	tbt
+疼不疼	tbt
 特别是	tbu
 谈不上	tbu
 停不下	tbx
@@ -118627,8 +118608,8 @@ SD卡	sdk
 铁公鸡	tgj
 通关节	tgj
 同甘苦	tgk
-太高了	tgl
 太贵了	tgl
+太高了	tgl
 弹钢琴	tgq
 挺过去	tgq
 通古斯	tgs
@@ -118663,8 +118644,8 @@ SD卡	sdk
 太极拳	tjq
 天津人	tjr
 天津卫	tjw
-土家族	tjz
 套接字	tjz
+土家族	tjz
 太恐怖	tkb
 太空步	tkb
 坦克兵	tkb
@@ -118688,7 +118669,6 @@ SD卡	sdk
 推了推	tlt
 舔了舔	tlt
 谈了谈	tlt
-停了停	tlt
 铁路网	tlw
 铁了心	tlx
 陀螺仪	tly
@@ -118704,8 +118684,8 @@ SD卡	sdk
 汤姆森	tms
 投名状	tmv
 同命运	tmy
-糖尿病	tnb
 太牛逼	tnb
+糖尿病	tnb
 太难了	tnl
 太牛了	tnl
 听腻了	tnl
@@ -118790,13 +118770,12 @@ SD卡	sdk
 团支部	tvb
 土政策	tvc
 天知道	tvd
-同质化	tvd
-天主教	tvj
-太直接	tvj
+同质化	tvh
 弹指间	tvj
+天主教	tvj
+通知栏	tvl
 通胀率	tvl
 偷着乐	tvl
-通知栏	tvl
 同志们	tvm
 体制内	tvn
 统治权	tvq
@@ -119012,8 +118991,8 @@ SD卡	sdk
 十九岁	ujs
 神经痛	ujt
 实际上	uju
-试金石	uju
 手机上	uju
+试金石	uju
 石家庄	ujv
 十进制	ujv
 时间线	ujx
@@ -119057,8 +119036,8 @@ SD卡	sdk
 舍利子	ulz
 是没错	umc
 疏密度	umd
-神秘感	umg
 审美观	umg
+神秘感	umg
 沙漠化	umh
 书名号	umh
 双面胶	umj
@@ -119067,8 +119046,8 @@ SD卡	sdk
 睡美人	umr
 神秘人	umr
 水蜜桃	umt
-市面上	umu
 说明书	umu
+市面上	umu
 说没说	umu
 实名制	umv
 双马尾	umw
@@ -119088,8 +119067,8 @@ SD卡	sdk
 水暖工	ung
 水泥厂	uni
 伤脑筋	unj
-神农架	unj
 霎那间	unj
+神农架	unj
 少奶奶	unn
 上哪去	unq
 少年人	unr
@@ -119118,8 +119097,8 @@ SD卡	sdk
 受气包	uqb
 说清楚	uqi
 啥情况	uqk
-失去了	uql
 说起来	uql
+失去了	uql
 沙琪玛	uqm
 双曲面	uqm
 申请人	uqr
@@ -119183,8 +119162,8 @@ SD卡	sdk
 说说看	uuk
 收视率	uul
 少数派	uup
-上上签	uuq
 舒适区	uuq
+上上签	uuq
 事实上	uuu
 顺时针	uuv
 射手座	uuz
@@ -119217,8 +119196,8 @@ SD卡	sdk
 上万个	uwg
 十五号	uwh
 上午好	uwh
-税务局	uwj
 睡午觉	uwj
+税务局	uwj
 食物链	uwl
 耍无赖	uwl
 视网膜	uwm
@@ -119238,15 +119217,15 @@ SD卡	sdk
 啥玩意	uwy
 朔望月	uwy
 上下班	uxb
-双下巴	uxb
 手写板	uxb
+双下巴	uxb
 师兄弟	uxd
 少先队	uxd
 手续费	uxf
 失心疯	uxf
 盛行风	uxf
-摄像管	uxg
 鼠须管	uxg
+摄像管	uxg
 说瞎话	uxh
 食心虫	uxi
 数学家	uxj
@@ -119288,7 +119267,6 @@ SD卡	sdk
 收益率	uyl
 失业率	uyl
 上一年	uyn
-十一年	uyn
 十余年	uyn
 双眼皮	uyp
 试用期	uyq
@@ -119298,8 +119276,8 @@ SD卡	sdk
 示意图	uyt
 收银台	uyt
 实验室	uyu
-说一说	uyu
 试一试	uyu
+说一说	uyu
 说一声	uyu
 摄影师	uyu
 是一种	uyv
@@ -119355,8 +119333,8 @@ SD卡	sdk
 仲裁人	vcr
 政策学	vcx
 中草药	vcy
-中短波	vdb
 这都被	vdb
+中短波	vdb
 致悼词	vdc
 知道的	vdd
 这点儿	vde
@@ -119377,9 +119355,9 @@ SD卡	sdk
 终点站	vdv
 主单位	vdw
 针对性	vdx
+猪队友	vdy
 撞大运	vdy
 折叠椅	vdy
-猪队友	vdy
 中二病	veb
 支付宝	vfb
 脂肪肝	vfg
@@ -119389,7 +119367,6 @@ SD卡	sdk
 直勾勾	vgg
 中国城	vgi
 诸葛亮	vgl
-中国梦	vgm
 这个人	vgr
 整个人	vgr
 撰稿人	vgr
@@ -119397,13 +119374,11 @@ SD卡	sdk
 中国通	vgt
 这个月	vgy
 植根于	vgy
-这个字	vgz
 涨工资	vgz
-政工组	vgz
+这个字	vgz
 指挥官	vhg
 真好看	vhk
 指挥所	vhs
-真会算	vhs
 装糊涂	vht
 这回事	vhu
 指挥员	vhy
@@ -119425,6 +119400,7 @@ SD卡	sdk
 中间人	vjr
 召集人	vjr
 这几天	vjt
+中间态	vjt
 中间体	vjt
 这件事	vju
 浙江省	vju
@@ -119473,22 +119449,21 @@ SD卡	sdk
 照面儿	vme
 找麻烦	vmf
 这么贵	vmg
-芝麻官	vmg
 这么怪	vmg
+芝麻官	vmg
 这么好	vmh
 这么坏	vmh
 专门化	vmh
 这么差	vmi
+这么长	vmi
 种马场	vmi
-贮木场	vmi
-这么丑	vmi
 这么久	vmj
 真没劲	vmj
 这么快	vmk
 这么卡	vmk
-注目礼	vml
 这么懒	vml
 这么溜	vml
+注目礼	vml
 这么慢	vmm
 装门面	vmm
 这么猛	vmm
@@ -119509,7 +119484,6 @@ SD卡	sdk
 这么少	vmu
 证明书	vmu
 这么爽	vmu
-这么长	vmv
 中美洲	vmv
 这么着	vmv
 正面照	vmv
@@ -119519,8 +119493,8 @@ SD卡	sdk
 这么香	vmx
 证明信	vmx
 这么远	vmy
-这么样	vmy
 这么有	vmy
+这么样	vmy
 这么早	vmz
 摘帽子	vmz
 纸尿布	vnb
@@ -119586,14 +119560,15 @@ SD卡	sdk
 主通道	vtd
 主题歌	vtg
 转托管	vtg
-招贴画	vth
 这挺好	vth
+招贴画	vth
 直通车	vti
 状态机	vtj
 整天价	vtj
 整条街	vtj
 这条路	vtl
 状态栏	vtl
+状态码	vtm
 真他妈	vtm
 站台票	vtp
 主题曲	vtq
@@ -119622,6 +119597,7 @@ SD卡	sdk
 政治化	vvh
 着重号	vvh
 主战场	vvi
+榨汁机	vvj
 政治课	vvk
 找找看	vvk
 住宅楼	vvl
@@ -119635,11 +119611,11 @@ SD卡	sdk
 这阵子	vvz
 中文版	vwb
 正误表	vwb
-中纬度	vwd
 爪哇岛	vwd
+中纬度	vwd
 占位符	vwf
-执委会	vwh
 中午好	vwh
+执委会	vwh
 赚外快	vwk
 中文名	vwm
 重武器	vwq
@@ -119663,8 +119639,8 @@ SD卡	sdk
 照相机	vxj
 哲学家	vxj
 执行力	vxl
-主旋律	vxl
 执行率	vxl
+主旋律	vxl
 这些年	vxn
 滞销品	vxp
 中心区	vxq
@@ -119672,8 +119648,8 @@ SD卡	sdk
 这些人	vxr
 知心人	vxr
 这些天	vxt
-中学生	vxu
 直辖市	vxu
+中学生	vxu
 照相纸	vxv
 中小型	vxx
 只需要	vxy
@@ -119712,8 +119688,8 @@ SD卡	sdk
 转一圈	vyq
 竹叶青	vyq
 占有权	vyq
-重元素	vys
 这也算	vys
+重元素	vys
 这意思	vys
 这一天	vyt
 这一套	vyt
@@ -119725,8 +119701,8 @@ SD卡	sdk
 主义者	vyv
 朱元璋	vyv
 正因为	vyw
-中英文	vyw
 只因为	vyw
+中英文	vyw
 重要性	vyx
 睁眼瞎	vyx
 这也行	vyx
@@ -119887,8 +119863,8 @@ SD卡	sdk
 我们家	wmj
 外卖架	wmj
 误码率	wml
-雾蒙蒙	wmm
 未命名	wmm
+雾蒙蒙	wmm
 我们能	wmn
 我貌似	wms
 伪命题	wmt
@@ -119897,8 +119873,8 @@ SD卡	sdk
 无名氏	wmu
 无名指	wmv
 文明戏	wmx
-万美元	wmy
 外卖员	wmy
+万美元	wmy
 我们在	wmz
 万能表	wnb
 窝囊废	wnf
@@ -119909,7 +119885,6 @@ SD卡	sdk
 万能键	wnj
 万年历	wnl
 玩腻了	wnl
-维尼纶	wnl
 窝囊气	wnq
 威尼斯	wns
 维纳斯	wns
@@ -119982,8 +119957,8 @@ Word	wrd
 无外乎	wwh
 未完成	wwi
 玩玩看	wwk
-娃娃脸	wwl
 唯物论	wwl
+娃娃脸	wwl
 玩完了	wwl
 娃娃亲	wwq
 弯弯绕	wwr
@@ -120134,8 +120109,8 @@ Word	wrd
 许多年	xdn
 许多人	xdr
 想当然	xdr
-心电图	xdt
 行得通	xdt
+心电图	xdt
 现代文	xdw
 相对性	xdx
 相当于	xdy
@@ -120163,8 +120138,8 @@ Word	wrd
 消防车	xfi
 悬浮窗	xfi
 兴奋剂	xfj
-西番莲	xfl
 笑翻了	xfl
+西番莲	xfl
 消费品	xfp
 西方人	xfr
 洗发水	xfu
@@ -120261,7 +120236,6 @@ Word	wrd
 洗洁精	xjj
 小九九	xjj
 戏剧家	xjj
-玄简君	xjj
 小金库	xjk
 下结论	xjl
 下脚料	xjl
@@ -120303,10 +120277,12 @@ Word	wrd
 下礼拜	xlb
 性冷淡	xld
 巡逻队	xld
+西里尔	xle
 洗理费	xlf
 修理工	xlg
-心里话	xlh
 小狼毫	xlh
+心里话	xlh
+西兰花	xlh
 修理厂	xli
 行李架	xlj
 小两口	xlk
@@ -120505,11 +120481,11 @@ Word	wrd
 想一想	xyx
 小燕子	xyz
 小姨子	xyz
+现在不	xzb
 心脏病	xzb
 小字报	xzb
-现在不	xzb
-小字典	xzd
 现在的	xzd
+小字典	xzd
 学杂费	xzf
 现在就	xzj
 写字间	xzj
@@ -120531,8 +120507,8 @@ Word	wrd
 选择性	xzx
 现在有	xzy
 写作业	xzy
-喜滋滋	xzz
 现在在	xzz
+喜滋滋	xzz
 阴暗面	yam
 一步步	ybb
 一般般	ybb
@@ -120612,14 +120588,13 @@ Word	wrd
 有点事	ydu
 用得着	ydv
 源地址	ydv
-一党制	ydv
 亚丁湾	ydw
 有点像	ydx
 运动鞋	ydx
 压倒性	ydx
+约等于	ydy
 一定要	ydy
 运动员	ydy
-约等于	ydy
 印度洋	ydy
 一大早	ydz
 一肚子	ydz
@@ -120644,8 +120619,8 @@ Word	wrd
 一分钱	yfq
 要分清	yfq
 玉佛寺	yfs
-乐府诗	yfu
 语法树	yfu
+乐府诗	yfu
 一分钟	yfv
 预防针	yfv
 一封信	yfx
@@ -120759,9 +120734,9 @@ Word	wrd
 又来了	yll
 要来了	yll
 圆溜溜	yll
-月亮门	ylm
-赢了吗	ylm
 跃龙门	ylm
+赢了吗	ylm
+月亮门	ylm
 一两年	yln
 阳历年	yln
 玉兰片	ylp
@@ -120783,9 +120758,9 @@ Word	wrd
 娱乐性	ylx
 依赖性	ylx
 越来越	yly
+愈来愈	yly
 有利于	yly
 有理由	yly
-愈来愈	yly
 原来在	ylz
 一揽子	ylz
 有毛病	ymb
@@ -120817,8 +120792,8 @@ Word	wrd
 严密性	ymx
 有没有	ymy
 圆明园	ymy
-要面子	ymz
 夜猫子	ymz
+要面子	ymz
 亚麻籽	ymz
 一年级	ynj
 云南人	ynr
@@ -120841,13 +120816,13 @@ Word	wrd
 元器件	yqj
 油漆匠	yqj
 眼前亏	yqk
-用起来	yql
 一起来	yql
+用起来	yql
 引起来	yql
 氧气瓶	yqp
 雨凄凄	yqq
-一群人	yqr
 有钱人	yqr
+一群人	yqr
 邀请赛	yqs
 尤其是	yqu
 与其说	yqu
@@ -120884,8 +120859,8 @@ Word	wrd
 研讨会	yth
 一头沉	yti
 一堂课	ytk
-一条路	ytl
 一条龙	ytl
+一条路	ytl
 一天天	ytt
 一条条	ytt
 因特网	ytw
@@ -120973,18 +120948,18 @@ Word	wrd
 一小半	yxb
 也许吧	yxb
 游戏本	yxb
-鱼腥草	yxc
 一小撮	yxc
+鱼腥草	yxc
 一想到	yxd
 一小段	yxd
 压箱底	yxd
 一下儿	yxe
 右下方	yxf
 优选法	yxf
-优先股	yxg
 有效果	yxg
-一席话	yxh
+优先股	yxg
 一小会	yxh
+一席话	yxh
 游戏机	yxj
 优先级	yxj
 右下角	yxj
@@ -120994,8 +120969,8 @@ Word	wrd
 印象里	yxl
 音形码	yxm
 印象派	yxp
-有兴趣	yxq
 有效期	yxq
+有兴趣	yxq
 有些人	yxr
 有心人	yxr
 预选赛	yxs
@@ -121059,8 +121034,8 @@ Word	wrd
 再不济	zbj
 走不开	zbk
 做不了	zbl
-资本论	zbl
 走不了	zbl
+资本论	zbl
 总不能	zbn
 滋补品	zbp
 再不然	zbr
@@ -121213,8 +121188,8 @@ Word	wrd
 怎么着	zmv
 造梦者	zmv
 怎么玩	zmw
-怎么写	zmx
 怎么行	zmx
+怎么写	zmx
 怎么样	zmy
 怎么用	zmy
 怎么做	zmz
@@ -121285,8 +121260,8 @@ Word	wrd
 总指挥	zvh
 子账号	zvh
 造纸厂	zvi
-在这里	zvl
 增长率	zvl
+在这里	zvl
 在这呢	zvn
 在制品	zvp
 自治区	zvq
@@ -121329,9 +121304,9 @@ Word	wrd
 作业本	zyb
 再一次	zyc
 在一次	zyc
+怎样的	zyd
 自由度	zyd
 早一点	zyd
-怎样的	zyd
 字眼儿	zye
 在押犯	zyf
 做一个	zyg
@@ -121356,7 +121331,6 @@ Word	wrd
 做一下	zyx
 自由泳	zyy
 作用域	zyy
-总医院	zyy
 怎样做	zyz
 坐月子	zyz
 纵坐标	zzb
