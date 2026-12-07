@@ -29,6 +29,7 @@ sort: by_weight
 在调	zl;ut dc;yv	203
 两相	ld;ad xd;mo	543
 卡紧	ka;ub jn;sy	35
+小曲	xc;ad qu;aa	37
 转一转	vr;iv yi;aa vr;iv	39
 倒数	dk;rd uu;wl	1010
 省得	xy;ou de;xc	100
@@ -147,6 +148,9 @@ sort: by_weight
 一本	yi;aa bf;aa	5395
 一线	yi;aa xm;sj	183
 一级	yi;aa ji;sj	6576
+大觉	da;ad jt;jb	20
+都试	du;ev ui;yu	16
+长于	ih;pd yu;aa	600
 一级伤残	yi;aa ji;sj uh;rl cj;dj	516
 普通话一级	pu;ob ts;zy hw;yu yi;aa ji;sj	1
 一级字表	yi;aa ji;sj zi;bz bc;fy	32
@@ -203,7 +207,7 @@ sort: by_weight
 炸出来了	va;hv iu;aa ll;am le;aa	583
 香炸	xd;ho va;hv	776
 还上	hr;zb uh;aa	3527
-重重	vs;pa vs;pa	3624
+重重	vs;pa vs;pa	160
 还得了	hr;zb de;xc lc;aa	556
 尽量	jn;id ld;ol	355
 背上	bz;ob uh;aa	5496
@@ -247,29 +251,132 @@ sort: by_weight
 他卡在	ta;ry ka;ub zl;ut	344
 我卡在	wo;pd ka;ub zl;ut	444
 还不还	hr;zb bu;ad hr;zb	331
-忒过瘾	tz;xy go;zc yn;by	80
-忒好吃	tz;xy hk;nz ii;kq	140
-忒好看	tz;xy hk;nz kj;ou	60
-忒好了	tz;xy hk;nz le;aa	130
-忒看的	tz;xy kj;ou de;bu	90
-忒可爱	tz;xy ke;dk ai;vy	110
-忒快了	tz;xy ky;xd le;aa	150
-忒冷了	tz;xy lg;dl le;aa	90
-忒麻烦	tz;xy ma;gl fj;hy	100
-忒慢了	tz;xy mj;xm le;aa	80
-忒美了	tz;xy mz;dy le;aa	90
-忒难看	tz;xy nj;vy kj;ou	90
-忒牛逼	tz;xy nq;pa bi;zf	90
-忒便宜	tz;xy pm;rg yi;bq	70
-忒强了	tz;xy qd;gs le;aa	90
-忒少了	tz;xy uk;xp le;aa	180
-忒甜了	tz;xy tm;ug le;aa	40
+也忒	ye;gg tv;xy	50
+忒厚	tv;xy hb;iz	3
+忒多	tv;xy do;xx	47
+忒大	tv;xy da;ad	44
+忒好	tv;xy hk;nz	25
+忒小	tv;xy xc;ad	6
+忒少	tv;xy uk;xp	9
+忒快	tv;xy ky;xd	13
+忒慢	tv;xy mj;xm	13
+忒热	tv;xy re;hv	3
+忒贵	tv;xy gv;ba	28
+忒长	tv;xy ih;pd	6
+忒高	tv;xy gk;wk	13
+也忒多	ye;gg tv;xy do;xx	50
+也忒好	ye;gg tv;xy hk;nz	50
+也忒贵	ye;gg tv;xy gv;ba	50
+人忒多	rf;pd tv;xy do;xx	50
+你也忒	ni;re ye;gg tv;xy	50
+忒便宜	tv;xy pm;rg yi;bq	374
+忒冷了	tv;xy lg;dl le;aa	284
+忒可爱	tv;xy ke;dk ai;vy	369
+忒吓人	tv;xy xw;kx rf;pd	338
+忒喜欢	tv;xy xi;uk hr;qy	356
 忒喜欢	tz;xy xi;uk hr;qy	110
-忒吓人	tz;xy xw;kx rf;pd	100
-忒小了	tz;xy xc;ad le;aa	150
-忒有才	tz;xy yb;ou cl;ap	100
-忒早了	tz;xy zk;ou le;aa	70
+忒多了	tv;xy do;xx le;aa	25
+忒大了	tv;xy da;ad le;aa	50
+忒好了	tv;xy hk;nz le;aa	391
+忒好吃	tv;xy hk;nz ii;kq	436
+忒好看	tv;xy hk;nz kj;ou	239
+忒小了	tv;xy xc;ad le;aa	6
+忒少了	tv;xy uk;xp le;aa	429
+忒差了	tv;xy ia;yg le;aa	50
+忒强了	tv;xy qd;gs le;aa	6
+忒快了	tv;xy ky;xd le;aa	500
+忒恶心	tv;xy ee;xy xn;dd	50
+忒慢了	tv;xy mj;xm le;aa	472
+忒早了	tv;xy zk;ou le;aa	288
+忒有才	tv;xy yb;ou cl;ap	306
+忒牛逼	tv;xy nq;pa bi;zf	261
+忒甜了	tv;xy tm;ug le;aa	396
+忒看的	tv;xy kj;ou de;bu	90
+忒美了	tv;xy mz;dy le;aa	266
+忒贵了	tv;xy gv;ba le;aa	31
+忒过瘾	tv;xy go;zc yn;by	266
+忒长了	tv;xy ih;pd le;aa	60
+忒长了	tv;xy vh;pd le;aa	297
 忒长了	tz;xy vh;pd le;aa	60
+忒难看	tv;xy nj;vy kj;ou	297
+忒高了	tv;xy gk;wk le;aa	9
+忒麻烦	tv;xy ma;gl fj;hy	346
+忒麻烦	tz;xy ma;gl fj;hy	100
+这也忒	ve;zw ye;gg tv;xy	300
+这也忒	vz;zw ye;gg tz;xy	300
+你忒厉害	ni;re tv;xy li;iw hl;bk	4
+你忒可爱	ni;re tv;xy ke;dk ai;vy	50
+你忒有才	ni;re tv;xy yb;ou cl;ap	50
+忒不听话	tv;xy bu;ad ty;kj hw;yu	5
+忒不喜欢	tv;xy bu;ad xi;uk hr;qy	1
+忒不喜欢	tz;xy bu;ad xi;uk hr;qy	1
+忒不好看	tv;xy bu;ad hk;nz kj;ou	3
+忒不好走	tv;xy bu;ad hk;nz zb;tv	60
+忒不容易	tv;xy bu;ad rs;bg yi;ow	11
+忒不方便	tv;xy bu;ad fh;dg bm;rg	11
+忒不是人	tv;xy bu;ad ui;op rf;pd	32
+忒不给力	tv;xy bu;ad gz;sh li;gp	11
+忒不要脸	tv;xy bu;ad yk;xn lm;oa	14
+忒不讲究	tv;xy bu;ad jd;yj jq;xj	13
+忒不靠谱	tv;xy bu;ad kk;fg pu;yp	24
+忒丑了吧	tv;xy ib;aa le;aa ba;kb	142
+忒他妈的	tv;xy ta;ry ma;nm de;bu	99
+忒会说话	tv;xy hv;ry uo;yd hw;yu	50
+忒便宜了	tv;xy pm;rg yi;bq le;aa	328
+忒冷了吧	tv;xy lg;dl le;aa ba;kb	50
+忒厉害了	tv;xy li;iw hl;bk le;aa	297
+忒厚了吧	tv;xy hb;iz le;aa ba;kb	115
+忒坏了吧	tv;xy hy;tb le;aa ba;kb	43
+忒多了吧	tv;xy do;xx le;aa ba;kb	295
+忒大了吧	tv;xy da;ad le;aa ba;kb	23
+忒好了吧	tv;xy hk;nz le;aa ba;kb	234
+忒宽了吧	tv;xy kr;bj le;aa ba;kb	45
+忒对不起	tv;xy dv;cy bu;ad qi;zj	128
+忒小了吧	tv;xy xc;ad le;aa ba;kb	284
+忒少了吧	tv;xy uk;xp le;aa ba;kb	252
+忒弱了吧	tv;xy ro;gd le;aa ba;kb	45
+忒强了吧	tv;xy qd;gs le;aa ba;kb	4
+忒懒了吧	tv;xy lj;xl le;aa ba;kb	45
+忒折腾人	tv;xy ve;fj tg;mf rf;pd	50
+忒新了吧	tv;xy xn;jq le;aa ba;kb	45
+忒旧了吧	tv;xy jq;ao le;aa ba;kb	45
+忒有意思	tv;xy yb;ou yi;xy si;xt	171
+忒没出息	tv;xy mz;du iu;aa xi;xz	1
+忒没出息	tz;xy mz;du iu;aa xi;xz	1
+忒没意思	tv;xy mz;du yi;xy si;xt	11
+忒浅了吧	tv;xy qm;dj le;aa ba;kb	50
+忒浪漫了	tv;xy lh;dl mj;dm le;aa	130
+忒深了吧	tv;xy uf;dm le;aa ba;kb	4
+忒甜了吧	tv;xy tm;ug le;aa ba;kb	50
+忒白了吧	tv;xy bl;pa le;aa ba;kb	45
+忒短了吧	tv;xy dr;ud le;aa ba;kb	115
+忒矮了吧	tv;xy ai;uw le;aa ba;kb	43
+忒硬了吧	tv;xy yy;ug le;aa ba;kb	2
+忒窄了吧	tv;xy vl;xv le;aa ba;kb	4
+忒红了吧	tv;xy hs;sg le;aa ba;kb	4
+忒绿了吧	tv;xy lv;sl le;aa ba;kb	45
+忒美了吧	tv;xy mz;dy le;aa ba;kb	50
+忒能折腾	tv;xy ng;sb ve;fj tg;mf	50
+忒脏了吧	tv;xy zh;ov le;aa ba;kb	60
+忒苦了吧	tv;xy ku;cg le;aa ba;kb	45
+忒蓝了吧	tv;xy lj;cj le;aa ba;kb	38
+忒薄了吧	tv;xy bk;cc le;aa ba;kb	99
+忒贱了吧	tv;xy jm;bj le;aa ba;kb	4
+忒贵了吧	tv;xy gv;ba le;aa ba;kb	250
+忒软了吧	tv;xy rr;iq le;aa ba;kb	4
+忒轻了吧	tv;xy qy;ig le;aa ba;kb	45
+忒近了吧	tv;xy jn;zj le;aa ba;kb	50
+忒远了吧	tv;xy yr;zy le;aa ba;kb	130
+忒重了吧	tv;xy vs;pa le;aa ba;kb	4
+忒长了吧	tv;xy ih;pd le;aa ba;kb	60
+忒长了吧	tz;xy vh;pd le;aa ba;kb	60
+忒高了吧	tv;xy gk;wk le;aa ba;kb	1
+忒黄了吧	tv;xy hd;cb le;aa ba;kb	60
+忒黑了吧	tv;xy hz;ha le;aa ba;kb	60
+忒黑了点	tv;xy hz;ha le;aa dm;hv	7
+我忒喜欢	wo;pd tv;xy xi;uk hr;qy	99
+我忒无聊	wo;pd tv;xy wu;ag lc;em	4
+陷得忒深	xm;ej de;xc tv;xy uf;dm	45
 没落到	mz;du lo;cl dk;dv	220
 没落地	mo;du lo;cl de;ty	310
 血债血还	xt;pa vl;rz xx;pa hr;zb	71
@@ -279,69 +386,6 @@ sort: by_weight
 卡在哪里	qw;ub zl;ut na;kn li;aa	32
 就卡在那里了	jq;yj qw;ub zl;ut na;el li;aa le;aa	1
 碍着您了	ai;uc vk;yo nn;xn le;aa	4
-忒矮了吧	tz;xy ai;uw le;aa ba;kb	43
-忒白了吧	tz;xy bl;pa le;aa ba;kb	60
-忒薄了吧	tz;xy bk;cc le;aa ba;kb	60
-忒不方便	tz;xy bu;ad fh;wd bm;rg	11
-忒不给力	tz;xy bu;ad gz;sh li;gp	11
-忒不好看	tz;xy bu;ad hk;nz kj;ou	3
-忒不好走	tz;xy bu;ad hk;nz zb;tv	60
-忒不讲究	tz;xy bu;ad jd;yj jq;xj	13
-忒不靠谱	tz;xy bu;ad kk;fg pu;yp	24
-忒不容易	tz;xy bu;ad rs;bg yi;ow	11
-忒不是人	tz;xy bu;ad ui;op rf;pd	32
-忒不听话	tz;xy bu;ad ty;kj hw;yu	5
-忒不喜欢	tz;xy bu;ad xi;uk hr;qy	1
-忒不要脸	tz;xy bu;ad yk;xn lm;oa	14
-忒丑了吧	tz;xy ib;aa le;aa ba;kb	142
-忒长了吧	tz;xy ih;pd le;aa ba;kb	60
-忒大了吧	tz;xy da;ad le;aa ba;kb	23
-忒短了吧	tz;xy dr;ud le;aa ba;kb	115
-忒对不起	tz;xy dv;cy bu;ad qi;zj	128
-忒多了吧	tz;xy do;xx le;aa ba;kb	295
-忒高了吧	tz;xy gk;wk le;aa ba;kb	1
-忒贵了吧	tz;xy gv;ba le;aa ba;kb	250
-忒好了吧	tz;xy hk;nz le;aa ba;kb	60
-忒黑了吧	tz;xy hz;ha le;aa ba;kb	60
-忒黑了点	tz;xy hz;ha le;aa dm;hv	7
-忒红了吧	tz;xy hs;sg le;aa ba;kb	60
-忒厚了吧	tz;xy hb;iz le;aa ba;kb	115
-忒坏了吧	tz;xy hy;tb le;aa ba;kb	43
-忒黄了吧	tz;xy hd;cb le;aa ba;kb	60
-忒贱了吧	tz;xy jm;bj le;aa ba;kb	60
-忒近了吧	tz;xy jn;zj le;aa ba;kb	41
-忒旧了吧	tz;xy jq;ao le;aa ba;kb	60
-忒苦了吧	tz;xy ku;cg le;aa ba;kb	60
-忒宽了吧	tz;xy kr;bj le;aa ba;kb	60
-忒懒了吧	tz;xy lj;xl le;aa ba;kb	60
-忒蓝了吧	tz;xy lj;cj le;aa ba;kb	60
-忒浪漫了	tz;xy lh;dl mj;dm le;aa	10
-忒冷了吧	tz;xy lg;dl le;aa ba;kb	60
-忒厉害了	tz;xy li;iw hl;bk le;aa	18
-忒绿了吧	tz;xy lv;sl le;aa ba;kb	60
-忒没出息	tz;xy mz;du iu;aa xi;xz	1
-忒美了吧	tz;xy mz;dy le;aa ba;kb	60
-忒没意思	tz;xy mz;du yi;xy si;xt	11
-忒木勒哥	tz;xy mu;ad le;lg ge;kd	6
-忒便宜了	tz;xy pm;rg yi;bq le;aa	64
-忒浅了吧	tz;xy qm;dj le;aa ba;kb	60
-忒强了吧	tz;xy qd;gs le;aa ba;kb	60
-忒轻了吧	tz;xy qy;ig le;aa ba;kb	60
-忒软了吧	tz;xy rr;iq le;aa ba;kb	60
-忒弱了吧	tz;xy ro;gd le;aa ba;kb	60
-忒少了吧	tz;xy uk;xp le;aa ba;kb	60
-忒深了吧	tz;xy uf;dm le;aa ba;kb	60
-忒他妈的	tz;xy ta;ry ma;nm de;bu	5
-忒甜了吧	tz;xy tm;ug le;aa ba;kb	60
-忒小了吧	tz;xy xc;ad le;aa ba;kb	60
-忒新了吧	tz;xy xn;jq le;aa ba;kb	60
-忒硬了吧	tz;xy yy;ug le;aa ba;kb	2
-忒有意思	tz;xy yb;ou yi;xy si;xt	12
-忒远了吧	tz;xy yr;zy le;aa ba;kb	60
-忒脏了吧	tz;xy zh;ov le;aa ba;kb	60
-忒窄了吧	tz;xy vl;xv le;aa ba;kb	60
-忒长了吧	tz;xy vh;pd le;aa ba;kb	60
-忒重了吧	tz;xy vs;pa le;aa ba;kb	60
 没收	mz;du ub;wj	236
 暴晒	pu;ou ul;ox	234
 大王	dl;ad wh;aa	226
@@ -393,7 +437,7 @@ sort: by_weight
 调回	tc;yv hv;kk	381
 掉色	dc;fv se;db	550
 掉色	dc;fv ul;db	550
-大方	da;ad fh;wd	469
+大方	da;ad fh;dg	469
 落魄	lo;cl to;gb	3091
 落魄	lo;cl bo;gb	984
 沉甸甸	if;dj dm;gt dm;gt	1147
@@ -702,7 +746,7 @@ sort: by_weight
 这儿	vz;zw er;pg	650
 这番	vz;zw fj;tm	540
 这饭	vz;zw fj;uf	430
-这方	vz;zw fh;wd	440
+这方	vz;zw fh;dg	440
 这房	vz;zw fh;hf	330
 这份	vz;zw ff;rf	730
 这粉	vz;zw ff;mf	300
@@ -1459,7 +1503,7 @@ sort: by_weight
 这等人	vz;zw dg;vs rf;pd	250
 这等事	vz;zw dg;vs ui;aa	320
 这等于	vz;zw dg;vs yu;aa	440
-这地方	vz;zw di;ty fh;wd	590
+这地方	vz;zw di;ty fh;dg	590
 这的确	vz;zw di;bu qt;uj	510
 这地铁	vz;zw di;ty tx;ju	230
 这地图	vz;zw di;ty tu;kd	300
@@ -1510,8 +1554,8 @@ sort: by_weight
 这番话	vz;zw fj;tm hw;yu	500
 这翻译	vz;zw fj;yf yi;yf	370
 这反映	vz;zw fj;py yy;oy	370
-这方法	vz;zw fh;wd fa;dq	470
-这方面	vz;zw fh;wd mm;aa	670
+这方法	vz;zw fh;dg fa;dq	470
+这方面	vz;zw fh;dg mm;aa	670
 这房子	vz;zw fh;hf zi;aa	490
 这份爱	vz;zw ff;rf ai;vy	470
 这份表	vz;zw ff;rf bc;fy	240
@@ -2306,7 +2350,6 @@ sort: by_weight
 这也是	vz;zw ye;gg ui;op	800
 这也算	vz;zw ye;gg sr;vc	530
 这也太	vz;zw ye;gg tl;dd	510
-这也忒	vz;zw ye;gg te;xy	300
 这也行	vz;zw ye;gg xy;xi	360
 这也许	vz;zw ye;gg xu;yw	540
 这也要	vz;zw ye;gg yk;xn	390
@@ -2343,7 +2386,7 @@ sort: by_weight
 这一堆	vz;zw yi;aa dv;tv	410
 这一发	vz;zw yi;aa fa;ay	280
 这一番	vz;zw yi;aa fj;tm	420
-这一方	vz;zw yi;aa fh;wd	420
+这一方	vz;zw yi;aa fh;dg	420
 这一份	vz;zw yi;aa ff;rf	500
 这一分	vz;zw yi;aa ff;bd	350
 这衣服	vz;zw yi;dd fu;oy	440
@@ -4032,7 +4075,7 @@ sort: by_weight
 谁的车身	uz;yv de;bu ie;aa uf;pp	1
 谁的初吻	uz;yv de;bu iu;yd wf;kw	1
 谁的蛋糕	uz;yv de;bu dj;ip gk;mg	25
-谁的地方	uz;yv de;bu di;ty fh;wd	1
+谁的地方	uz;yv de;bu di;ty fh;dg	1
 谁的电话	uz;yv de;bu dm;ag hw;yu	34
 谁的电脑	uz;yv de;bu dm;ag nk;ox	1
 谁的儿子	uz;yv de;bu er;pg zi;aa	33
@@ -4389,346 +4432,3 @@ sort: by_weight
 装给谁看	vd;yv gz;sh uz;yv kj;ou	1
 准不准谁	vp;dv bu;ad vp;dv uz;yv	1
 略长一些	lt;tg vh;pd yi;aa xx;ec	372
-为一名	wz;dd yi;aa my;xk	1956
-两个八	ld;ad ge;ra ba;pd	736
-两个白	ld;ad ge;ra bl;pa	781
-两个百	ld;ad ge;ra bl;ab	751
-两个貝	ld;ad ge;ra bz;ob	1
-两个比	ld;ad ge;ra bi;bb	948
-两个匕	ld;ad ge;ra bi;pg	918
-两个秉	ld;ad ge;ra by;pd	574
-两个不	ld;ad ge;ra bu;ad	1420
-两个倉	ld;ad ge;ra ch;rk	1
-两个昌	ld;ad ge;ra ih;oo	29
-两个巢	ld;ad ge;ra ik;ig	1
-两个屮	ld;ad ge;ra ie;aa	934
-两个車	ld;ad ge;ra ie;aa	904
-两个臣	ld;ad ge;ra if;aa	1
-两个齒	ld;ad ge;ra ii;vk	1
-两个虫	ld;ad ge;ra is;ad	1
-两个巛	ld;ad ge;ra ir;aa	457
-两个串	ld;ad ge;ra ir;aa	427
-两个朿	ld;ad ge;ra ci;ad	1446
-两个大	ld;ad ge;ra da;ad	1455
-两个歹	ld;ad ge;ra dl;ad	1
-两个呆	ld;ad ge;ra dl;km	1
-两个東	ld;ad ge;ra ds;ad	686
-两个二	ld;ad ge;ra er;aa	758
-两个而	ld;ad ge;ra er;aa	728
-两个耳	ld;ad ge;ra er;aa	698
-两个凡	ld;ad ge;ra fj;jd	1
-两个飞	ld;ad ge;ra fz;yd	1
-两个風	ld;ad ge;ra fg;ji	740
-两个夫	ld;ad ge;ra fu;ad	1
-两个巿	ld;ad ge;ra fu;aa	1
-两个畐	ld;ad ge;ra fu;at	1
-两个干	ld;ad ge;ra gj;aa	668
-两个戈	ld;ad ge;ra ge;ad	1
-两个弓	ld;ad ge;ra gs;vg	1
-两个古	ld;ad ge;ra gu;uk	1
-两个瓜	ld;ad ge;ra gw;pd	416
-两个果	ld;ad ge;ra go;tm	754
-两个𢎘	ld;ad ge;ra hj;gg	1
-两个禾	ld;ad ge;ra he;pd	1
-两个户	ld;ad ge;ra hu;dp	1
-两个虎	ld;ad ge;ra hu;hj	1
-两个火	ld;ad ge;ra ho;dd	736
-两个彐	ld;ad ge;ra ji;aa	601
-两个吉	ld;ad ge;ra ji;ku	571
-两个几	ld;ad ge;ra ji;py	541
-两个旡	ld;ad ge;ra ji;ag	511
-两个見	ld;ad ge;ra jm;oe	164
-两个卪	ld;ad ge;ra jx;ed	898
-两个巾	ld;ad ge;ra jn;aa	781
-两个金	ld;ad ge;ra jn;ra	751
-两个斤	ld;ad ge;ra jn;pa	721
-两个井	ld;ad ge;ra jy;aa	1
-两个竟	ld;ad ge;ra jy;le	1
-两个竞	ld;ad ge;ra jy;lx	1
-两个九	ld;ad ge;ra jq;py	1
-两个句	ld;ad ge;ra ju;gk	498
-两个口	ld;ad ge;ra kb;aa	840
-两个来	ld;ad ge;ra ll;am	894
-两个來	ld;ad ge;ra ll;ad	864
-两个老	ld;ad ge;ra lk;lb	1168
-两个力	ld;ad ge;ra li;gp	660
-两个立	ld;ad ge;ra li;da	630
-两个隶	ld;ad ge;ra li;ad	600
-两个龍	ld;ad ge;ra ls;lg	1
-两个龙	ld;ad ge;ra ls;ad	1
-两个马	ld;ad ge;ra ma;aa	435
-两个馬	ld;ad ge;ra ma;ah	405
-两个毛	ld;ad ge;ra mk;pg	1
-两个米	ld;ad ge;ra mi;dd	560
-两个面	ld;ad ge;ra mm;aa	907
-两个明	ld;ad ge;ra my;oo	1
-两个牟	ld;ad ge;ra mb;sn	1
-两个母	ld;ad ge;ra mu;vd	1
-两个木	ld;ad ge;ra mu;ad	1
-两个目	ld;ad ge;ra mu;aa	1
-两个男	ld;ad ge;ra nj;tl	1334
-两个𡥦	ld;ad ge;ra ni;zz	691
-两个廿	ld;ad ge;ra nm;aa	1110
-两个卄	ld;ad ge;ra nm;aa	1080
-两个鸟	ld;ad ge;ra nc;pa	1
-两个牛	ld;ad ge;ra nq;pa	650
-两个女	ld;ad ge;ra nv;aa	1542
-两个𠂢	ld;ad ge;ra pl;pp	696
-两个片	ld;ad ge;ra pm;pa	1
-两个启	ld;ad ge;ra qi;hk	502
-两个桼	ld;ad ge;ra qi;mu	472
-两个奇	ld;ad ge;ra qi;dk	442
-两个乞	ld;ad ge;ra qi;ry	412
-两个欠	ld;ad ge;ra qm;dr	606
-两个僉	ld;ad ge;ra qm;rc	576
-两个區	ld;ad ge;ra qu;kp	979
-两个犬	ld;ad ge;ra qr;dd	660
-两个夋	ld;ad ge;ra qp;sw	817
-两个人	ld;ad ge;ra rf;pd	52094
-两个日	ld;ad ge;ra ri;aa	817
-两个入	ld;ad ge;ra ru;pd	1
-两个卅	ld;ad ge;ra sa;aa	1
-两个山	ld;ad ge;ra uj;aa	655
-两个善	ld;ad ge;ra uj;kq	625
-两个舌	ld;ad ge;ra ue;kq	1
-两个申	ld;ad ge;ra uf;aa	583
-两个生	ld;ad ge;ra ug;na	202
-两个尸	ld;ad ge;ra ui;ap	804
-两个石	ld;ad ge;ra ui;kp	774
-两个示	ld;ad ge;ra ui;ex	744
-两个豕	ld;ad ge;ra ui;ad	714
-两个手	ld;ad ge;ra ub;pa	1074
-两个束	ld;ad ge;ra uu;ad	1200
-两个水	ld;ad ge;ra uv;ad	826
-两个厶	ld;ad ge;ra si;ad	718
-两个田	ld;ad ge;ra tm;aa	840
-两个天	ld;ad ge;ra tm;ad	810
-两个土	ld;ad ge;ra tu;aa	844
-两个罒	ld;ad ge;ra wh;aa	727
-两个王	ld;ad ge;ra wh;aa	697
-两个兀	ld;ad ge;ra wu;ae	812
-两个㐅	ld;ad ge;ra wu;pd	782
-两个夕	ld;ad ge;ra xi;pd	1
-两个习	ld;ad ge;ra xi;ga	1
-两个昔	ld;ad ge;ra xi;co	1
-两个喜	ld;ad ge;ra xi;uk	1
-两个㔾	ld;ad ge;ra xm;gg	682
-两个先	ld;ad ge;ra xm;ne	652
-两个香	ld;ad ge;ra xd;ho	466
-两个享	ld;ad ge;ra xd;wz	436
-两个心	ld;ad ge;ra xn;dd	740
-两个辛	ld;ad ge;ra xn;lu	710
-两个兄	ld;ad ge;ra xs;ke	1
-两个玄	ld;ad ge;ra xr;wy	547
-两个牙	ld;ad ge;ra ya;ap	534
-两个言	ld;ad ge;ra yj;wk	812
-两个炎	ld;ad ge;ra yj;hh	782
-两个羊	ld;ad ge;ra yh;da	758
-两个幺	ld;ad ge;ra yk;ad	1
-两个堯	ld;ad ge;ra yk;tw	1
-两个一	ld;ad ge;ra yi;aa	350
-两个乂	ld;ad ge;ra yi;pd	320
-两个乙	ld;ad ge;ra yi;aa	290
-两个亦	ld;ad ge;ra yi;wb	260
-两个易	ld;ad ge;ra yi;ow	230
-两个㣇	ld;ad ge;ra yi;jp	200
-两个邑	ld;ad ge;ra yi;kb	170
-两个音	ld;ad ge;ra yn;lo	902
-两个尹	ld;ad ge;ra yn;ap	872
-两个永	ld;ad ge;ra ys;dd	1
-两个又	ld;ad ge;ra yb;vd	673
-两个魚	ld;ad ge;ra yu;dh	601
-两个余	ld;ad ge;ra yu;rb	571
-两个予	ld;ad ge;ra yu;sa	541
-两个禺	ld;ad ge;ra yu;ad	511
-两个曰	ld;ad ge;ra yt;aa	18817
-两个真	ld;ad ge;ra vf;uj	808
-两个止	ld;ad ge;ra vi;aa	709
-两个支	ld;ad ge;ra vi;uy	679
-两个隻	ld;ad ge;ra vi;vy	649
-两个至	ld;ad ge;ra vi;tv	619
-两个隹	ld;ad ge;ra vv;pa	1
-两个子	ld;ad ge;ra zi;aa	12734
-两个走	ld;ad ge;ra zb;tv	632
-两个足	ld;ad ge;ra zu;kv	920
-两个左	ld;ad ge;ra zo;ug	1
-买了布	ml;at le;aa bu;ju	552
-那是蝉	na;el ui;op ij;id	1
-跑了兔	pk;zb le;aa tu;dd	1
-青葡萄	qy;of pu;cp tk;ct	462
-认真学	rf;yr vf;uj xt;zb	1684
-如雾里	ru;nk wu;yw li;aa	1
-软舌头	rr;iq ue;kq tb;dd	1
-三个白	sj;aa ge;ra bl;pa	592
-三个百	sj;aa ge;ra bl;ab	562
-三个宝	sj;aa ge;ra bk;by	718
-三个贝	sj;aa ge;ra bz;ad	1
-三个屮	sj;aa ge;ra ie;aa	704
-三个車	sj;aa ge;ra ie;aa	674
-三个虫	sj;aa ge;ra is;ad	1
-三个䖝	sj;aa ge;ra is;pi	1
-三个朿	sj;aa ge;ra ci;ad	453
-三个大	sj;aa ge;ra da;ad	1177
-三个刀	sj;aa ge;ra dk;gp	1
-三个動	sj;aa ge;ra ds;lv	570
-三个斗	sj;aa ge;ra db;du	1020
-三个耳	sj;aa ge;ra er;aa	556
-三个方	sj;aa ge;ra fh;wd	1
-三个飛	sj;aa ge;ra fz;ff	1
-三个風	sj;aa ge;ra fg;ji	1
-三个盖	sj;aa ge;ra gl;my	1
-三个个	sj;aa ge;ra ge;ra	628
-三个弓	sj;aa ge;ra gs;vg	376
-三个瓜	sj;aa ge;ra gw;pd	1
-三个光	sj;aa ge;ra gd;ea	1
-三个果	sj;aa ge;ra go;tm	1
-三个寒	sj;aa ge;ra hj;bd	1
-三个户	sj;aa ge;ra hu;dp	416
-三个火	sj;aa ge;ra ho;dd	1
-三个吉	sj;aa ge;ra ji;ku	1
-三个甲	sj;aa ge;ra jw;aa	624
-三个加	sj;aa ge;ra jw;lk	594
-三个介	sj;aa ge;ra jx;ra	1
-三个金	sj;aa ge;ra jn;ra	646
-三个九	sj;aa ge;ra jq;py	1
-三个可	sj;aa ge;ra ke;dk	912
-三个客	sj;aa ge;ra ke;bg	882
-三个空	sj;aa ge;ra ks;xg	650
-三个口	sj;aa ge;ra kb;aa	664
-三个老	sj;aa ge;ra lk;lb	835
-三个了	sj;aa ge;ra le;aa	786
-三个雷	sj;aa ge;ra lz;yt	0
-三个立	sj;aa ge;ra li;da	0
-三个林	sj;aa ge;ra ln;mm	1
-三个龍	sj;aa ge;ra ls;lg	1
-三个鹿	sj;aa ge;ra lu;gb	588
-三个圥	sj;aa ge;ra lu;te	558
-三个马	sj;aa ge;ra ma;aa	538
-三个亇	sj;aa ge;ra ma;da	508
-三个毛	sj;aa ge;ra mk;pg	1
-三个門	sj;aa ge;ra mf;aa	673
-三个米	sj;aa ge;ra mi;dd	1
-三个面	sj;aa ge;ra mm;aa	704
-三个木	sj;aa ge;ra mu;ad	1
-三个目	sj;aa ge;ra mu;aa	1
-三个男	sj;aa ge;ra nj;tl	1051
-三个鳥	sj;aa ge;ra nc;ph	1
-三个鸟	sj;aa ge;ra nc;pa	1
-三个㖖	sj;aa ge;ra nx;kx	1
-三个牛	sj;aa ge;ra nq;pa	1
-三个女	sj;aa ge;ra nv;aa	1244
-三个丿	sj;aa ge;ra px;px	1
-三个七	sj;aa ge;ra qi;ag	1
-三个企	sj;aa ge;ra qi;rv	1
-三个欠	sj;aa ge;ra qm;dr	1
-三个千	sj;aa ge;ra qm;pa	1
-三个羗	sj;aa ge;ra qd;qs	1
-三个秦	sj;aa ge;ra qn;hf	1
-三个去	sj;aa ge;ra qu;ts	902
-三个泉	sj;aa ge;ra qr;ub	458
-三个犬	sj;aa ge;ra qr;dd	428
-三个全	sj;aa ge;ra qr;rw	398
-三个𡿨	sj;aa ge;ra qr;aa	368
-三个人	sj;aa ge;ra rf;pd	13095
-三个日	sj;aa ge;ra ri;aa	601
-三个若	sj;aa ge;ra ro;cy	1
-三个山	sj;aa ge;ra uj;aa	466
-三个少	sj;aa ge;ra uk;xp	1
-三个舌	sj;aa ge;ra ue;kq	1
-三个舍	sj;aa ge;ra ue;ru	1
-三个申	sj;aa ge;ra uf;aa	1
-三个生	sj;aa ge;ra ug;na	76
-三个市	sj;aa ge;ra ui;wj	568
-三个十	sj;aa ge;ra ui;aa	538
-三个士	sj;aa ge;ra ui;aa	508
-三个石	sj;aa ge;ra ui;kp	478
-三个手	sj;aa ge;ra ub;pa	1
-三个束	sj;aa ge;ra uu;ad	948
-三个水	sj;aa ge;ra uv;ad	1
-三个朔	sj;aa ge;ra uo;on	1
-三个厶	sj;aa ge;ra si;ad	606
-三个太	sj;aa ge;ra tl;dd	1
-三个田	sj;aa ge;ra tm;aa	290
-三个天	sj;aa ge;ra tm;ad	260
-三个𠧪	sj;aa ge;ra tc;br	1
-三个土	sj;aa ge;ra tu;aa	1
-三个兔	sj;aa ge;ra tu;dd	1
-三个妥	sj;aa ge;ra to;vn	1
-三个罒	sj;aa ge;ra wh;aa	601
-三个文	sj;aa ge;ra wf;wi	1
-三个夏	sj;aa ge;ra xw;wz	1
-三个㔾	sj;aa ge;ra xm;gg	1
-三个県	sj;aa ge;ra xm;ox	1
-三个香	sj;aa ge;ra xd;ho	380
-三个心	sj;aa ge;ra xn;dd	799
-三个興	sj;aa ge;ra xy;ba	1
-三个言	sj;aa ge;ra yj;wk	457
-三个羊	sj;aa ge;ra yh;da	1
-三个頁	sj;aa ge;ra ye;ab	1
-三个也	sj;aa ge;ra ye;gg	1
-三个宜	sj;aa ge;ra yi;bq	48
-三个因	sj;aa ge;ra yn;kd	1
-三个用	sj;aa ge;ra ys;kf	1
-三个又	sj;aa ge;ra yb;vd	1
-三个魚	sj;aa ge;ra yu;dh	1
-三个玉	sj;aa ge;ra yu;wd	1
-三个原	sj;aa ge;ra yr;ix	606
-三个厡	sj;aa ge;ra yr;iq	576
-三个雲	sj;aa ge;ra yp;yy	1
-三个爪	sj;aa ge;ra vk;pd	1
-三个止	sj;aa ge;ra vi;aa	664
-三个直	sj;aa ge;ra vi;uq	634
-三个𠙽	sj;aa ge;ra vi;ku	604
-三个𦉼	sj;aa ge;ra vi;sd	574
-四个曰	si;aa ge;ra yt;aa	4614
-四个日	si;aa ge;ra ri;aa	1
-三个𣥚	sj;aa ge;ra vi;vy	544
-三个至	sj;aa ge;ra vi;tv	514
-三个丶	sj;aa ge;ra vu;dd	1105
-三个竹	sj;aa ge;ra vu;gg	1075
-三个隹	sj;aa ge;ra vv;pa	1
-三个子	sj;aa ge;ra zi;aa	5659
-三个足	sj;aa ge;ra zu;kv	799
-十和四	ui;aa he;hk si;aa	1
-十是十	ui;aa ui;op ui;aa	569
-史肖石	ui;ki xc;xo ui;kp	406
-石小四	ui;kp xc;ad si;aa	1
-手指头	ub;pa vi;fv tb;dd	2309
-四个匕	si;aa ge;ra bi;pg	1
-四个屮	si;aa ge;ra ie;aa	715
-四个車	si;aa ge;ra ie;aa	745
-四个春	si;aa ge;ra ip;of	1
-四个朿	si;aa ge;ra ci;ad	637
-四个風	si;aa ge;ra fg;ji	1
-四个工	si;aa ge;ra gs;aa	1
-四个果	si;aa ge;ra go;tm	1
-四个火	si;aa ge;ra ho;dd	1
-四个甲	si;aa ge;ra jw;aa	1
-四个金	si;aa ge;ra jn;ra	1
-四个口	si;aa ge;ra kb;aa	583
-四个困	si;aa ge;ra kp;km	1
-四个老	si;aa ge;ra lk;lb	1
-四个雷	si;aa ge;ra lz;yt	0
-四个林	si;aa ge;ra ln;mm	1
-四个龍	si;aa ge;ra ls;lg	1
-四个門	si;aa ge;ra mf;aa	588
-四个牛	si;aa ge;ra nq;pa	1
-四个且	si;aa ge;ra qx;aa	1
-四个囚	si;aa ge;ra qq;kr	610
-四个泉	si;aa ge;ra qr;ub	1082
-四个石	si;aa ge;ra ui;kp	520
-四个水	si;aa ge;ra uv;ad	1
-四个厶	si;aa ge;ra si;ad	552
-四个天	si;aa ge;ra tm;ad	1
-四个田	si;aa ge;ra tm;aa	1
-四个土	si;aa ge;ra tu;aa	1
-四个先	si;aa ge;ra xm;ne	1
-四个小	si;aa ge;ra xc;ad	1280
-四个興	si;aa ge;ra xy;ba	1
-四个言	si;aa ge;ra yj;wk	1
-四个乂	si;aa ge;ra yi;pd	73
-四个又	si;aa ge;ra yb;vd	628
-四个魚	si;aa ge;ra yu;dh	1
-四个月	si;aa ge;ra yt;pa	4584
-四个雲	si;aa ge;ra yp;yy	1
-四个竹	si;aa ge;ra vu;gg	894

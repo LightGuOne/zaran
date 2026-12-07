@@ -198,6 +198,7 @@ sort: by_weight
 赤松	ii;tb ss;mg	91
 蚩尤	ii;iu yb;ad	119
 种谔	is;hv ee;ye	11
+重耳	is;pa er;aa	353
 崇祯	is;uz vf;uv	907
 楚王	iu;mp wh;aa	178
 川普	ir;pa pu;ob	4883
@@ -375,7 +376,7 @@ sort: by_weight
 杜旟	du;mt yu;fy	1
 杜挚	du;mt vi;uv	23
 杜周	du;mt vb;kt	43
-端方	dr;le fh;wd	122
+端方	dr;le fh;dg	122
 段誉	dr;ud yu;yx	2587
 段玉	dr;ud yu;wd	732
 敦颐	dp;wx yi;yi	9
@@ -411,7 +412,7 @@ sort: by_weight
 范云	fj;ce yp;es	380
 范增	fj;ce zg;tc	1011
 范曾	fj;ce zg;ob	960
-方腊	fh;wd la;ox	441
+方腊	fh;dg la;ox	441
 房龙	fh;hf ls;ad	94
 放翁	fh;wf wg;yg	57
 放勋	fh;wf xp;ly	184
@@ -929,6 +930,7 @@ sort: by_weight
 李昂	li;mz ah;oe	361
 李敖	li;mz ao;wd	467
 李白	li;mz bl;pa	5570
+李昪	li;mz bm;ob	34
 李闯	li;mz id;mm	1031
 厉兑	li;iw dv;bx	290
 厉鹗	li;iw ee;ne	19
@@ -2088,6 +2090,7 @@ sort: by_weight
 薛逢	xt;cx fg;zf	81
 薛刚	xt;cx gh;dg	16
 薛稷	xt;cx ji;hw	25
+薛健	xt;cx jm;rj	34
 薛举	xt;cx ju;df	579
 薛据	xt;cx ju;fj	64
 雪莱	xt;yx ll;cl	549
@@ -2501,7 +2504,6 @@ sort: by_weight
 治平	vi;dt py;aa	301
 仲达	vs;rv da;zd	170
 中丁	vs;aa dy;aa	673
-重耳	vs;pa er;aa	353
 钟华	vs;jv hw;uh	134
 仲景	vs;rv jy;oj	190
 仲康	vs;rv kh;gl	44
@@ -2824,7 +2826,7 @@ sort: by_weight
 白春礼	bl;pa ip;of li;ug	35
 白大拿	bl;pa da;ad na;uh	113
 拜尔斯	bl;uf er;dx si;jq	110
-白方礼	bl;pa fh;wd li;ug	399
+白方礼	bl;pa fh;dg li;ug	399
 白凤凰	bl;pa fg;jy hd;jh	342
 柏格森	bl;mb ge;mg sf;ml	572
 白公胜	bl;pa gs;sb ug;ou	19
@@ -3352,7 +3354,7 @@ sort: by_weight
 超日王	ik;zv ri;aa wh;aa	9
 晁说之	ik;ov uo;yd vi;dd	297
 晁天王	ik;ov tm;ad wh;aa	270
-巢元方	ik;ig yr;aw fh;wd	13
+巢元方	ik;ig yr;aw fh;dg	13
 晁元礼	ik;ov yr;aw li;ug	76
 车尔尼	ie;aa er;dx ni;ub	870
 车范根	ie;aa fj;ce gf;mg	126
@@ -3424,7 +3426,6 @@ sort: by_weight
 陈庆炎	if;ed qy;gd yj;hh	621
 陈庆之	if;ed qy;gd vi;dd	392
 沉佺期	if;dj qr;rq qi;oq	50
-陈省身	if;ed ug;ou uf;pp	720
 陈世美	if;ed ui;ca mz;dy	116
 陈时中	if;ed ui;oc vs;aa	524
 陈叔宝	if;ed uu;yx bk;by	119
@@ -3441,6 +3442,7 @@ sort: by_weight
 陈小千	if;ed xc;ad qm;pa	2631
 陈晓卿	if;ed xc;oy qy;mg	392
 陈孝正	if;ed xc;zl vg;av	1470
+陈省身	if;ed xy;ou uf;pp	720
 陈幸同	if;ed xy;tu ts;kk	10
 陈戌源	if;ed xu;ga yr;dy	860
 陈宣帝	if;ed xr;bg di;jb	28
@@ -3508,7 +3510,7 @@ sort: by_weight
 池宇峰	ii;dy yu;by fg;uf	22
 池忠国	ii;dy vs;xv go;ky	66
 迟子建	ii;zi zi;aa jm;zy	138
-冲方丁	is;dv fh;wd dy;aa	35
+冲方丁	is;dv fh;dg dy;aa	35
 重光葵	is;pa gd;ea kv;cg	495
 崇黑虎	is;uz hz;ha hu;hj	315
 崇侯虎	is;uz hb;ru hu;hj	423
@@ -3823,7 +3825,7 @@ sort: by_weight
 邓尼茨	dg;ey ni;ub ci;cc	41
 邓尼金	dg;ey ni;ub jn;ra	38
 邓普顿	dg;ey pu;ob dp;yt	126
-邓朴方	dg;ey pu;mb fh;wd	477
+邓朴方	dg;ey pu;mb fh;dg	477
 邓普斯	dg;ey pu;ob si;jq	22
 邓普西	dg;ey pu;ob xi;aa	35
 邓普希	dg;ey pu;ob xi;ib	29
@@ -3911,7 +3913,7 @@ sort: by_weight
 蒂尔尼	di;cd er;dx ni;ub	170
 狄尔斯	di;qh er;dx si;jq	270
 狄尔泰	di;qh er;dx tl;uf	125
-翟方进	di;yv fh;wd jn;zj	327
+翟方进	di;yv fh;dg jn;zj	327
 迪戈里	di;zy ge;ad li;aa	572
 狄更生	di;qh gg;ad ug;na	518
 狄更斯	di;qh gg;ad si;jq	1115
@@ -4020,10 +4022,10 @@ sort: by_weight
 董登新	ds;cv dg;dd xn;jq	16
 董冬冬	ds;cv ds;wd ds;wd	436
 董鄂妃	ds;cv ee;ee fz;nj	69
-东方朔	ds;ad fh;wd uo;on	185
+东方朔	ds;ad fh;dg uo;on	185
 董芳霄	ds;cv fh;cf xc;yx	160
-东方曜	ds;ad fh;wd yk;od	382
-东方玉	ds;ad fh;wd yu;wd	334
+东方曜	ds;ad fh;dg yk;od	382
+东方玉	ds;ad fh;dg yu;wd	334
 董芳卓	ds;cv fh;cf vo;uo	256
 董凤霞	ds;cv fg;jy xw;yj	50
 董福祥	ds;cv fu;uf xd;uy	19
@@ -4459,72 +4461,72 @@ sort: by_weight
 樊宗师	fj;dm zs;bu ui;ab	252
 范宗尹	fj;ce zs;bu yn;ap	320
 范祖禹	fj;ce zu;uq yu;pd	63
-方滨兴	fh;wd bn;db xy;ba	518
-方伯谦	fh;wd bo;rb qm;yj	9
-方从义	fh;wd cs;rr yi;id	225
-方从哲	fh;wd cs;rr ve;kv	91
-方大同	fh;wd da;ad ts;kk	713
-方岱宁	fh;wd dl;ud ny;bd	25
-方地山	fh;wd di;ty uj;aa	288
-方东美	fh;wd ds;ad mz;dy	464
-方东树	fh;wd ds;ad uu;md	22
+方滨兴	fh;dg bn;db xy;ba	518
+方伯谦	fh;dg bo;rb qm;yj	9
+方从义	fh;dg cs;rr yi;id	225
+方从哲	fh;dg cs;rr ve;kv	91
+方大同	fh;dg da;ad ts;kk	713
+方岱宁	fh;dg dl;ud ny;bd	25
+方地山	fh;dg di;ty uj;aa	288
+方东美	fh;dg ds;ad mz;dy	464
+方东树	fh;dg ds;ad uu;md	22
 房峰辉	fh;hf fg;uf hv;gj	513
 防风氏	fh;ef fg;ji ui;pg	400
-方观承	fh;wd gr;jy ig;ad	297
-方国瑜	fh;wd go;ky yu;wy	441
-方国珍	fh;wd go;ky vf;wp	119
-方汉奇	fh;wd hj;dy qi;dk	356
-方皓玟	fh;wd hk;bg wf;ww	549
-方洪波	fh;wd hs;dg bo;dp	94
-方鸿渐	fh;wd hs;nj jm;dv	1840
-方宏进	fh;wd hs;bh jn;zj	351
-方济各	fh;wd ji;dq ge;wk	873
-方季惟	fh;wd ji;hz wz;xv	9
-方家栏	fh;wd jw;bu lj;ml	270
-方介堪	fh;wd jx;ra kj;tu	288
-方锦龙	fh;wd jn;jb ls;ad	25
-方君瑛	fh;wd jp;ky yy;wy	387
-方兰生	fh;wd lj;qe ug;na	16
-方力钧	fh;wd li;gp jp;jy	25
-方力申	fh;wd li;gp uf;aa	6
-方励之	fh;wd li;ll vi;dd	504
-方令孺	fh;wd ly;rs ru;zx	248
-方敏雅	fh;wd mn;wm ya;vy	3
-方敏仪	fh;wd mn;wm yi;ry	236
-方青子	fh;wd qy;of zi;aa	284
-方容国	fh;wd rs;bg go;ky	387
-方三文	fh;wd sj;aa wf;wi	464
-方声洞	fh;wd ug;um ds;dt	400
-方时赫	fh;wd ui;oc he;ii	274
-方是民	fh;wd ui;op mn;ag	35
-方诗铭	fh;wd ui;ys my;jm	468
-方世玉	fh;wd ui;ca yu;wd	264
-方世忠	fh;wd ui;ca vs;xv	62
+方观承	fh;dg gr;jy ig;ad	297
+方国瑜	fh;dg go;ky yu;wy	441
+方国珍	fh;dg go;ky vf;wp	119
+方汉奇	fh;dg hj;dy qi;dk	356
+方皓玟	fh;dg hk;bg wf;ww	549
+方洪波	fh;dg hs;dg bo;dp	94
+方鸿渐	fh;dg hs;nj jm;dv	1840
+方宏进	fh;dg hs;bh jn;zj	351
+方济各	fh;dg ji;dq ge;wk	873
+方季惟	fh;dg ji;hz wz;xv	9
+方家栏	fh;dg jw;bu lj;ml	270
+方介堪	fh;dg jx;ra kj;tu	288
+方锦龙	fh;dg jn;jb ls;ad	25
+方君瑛	fh;dg jp;ky yy;wy	387
+方兰生	fh;dg lj;qe ug;na	16
+方力钧	fh;dg li;gp jp;jy	25
+方力申	fh;dg li;gp uf;aa	6
+方励之	fh;dg li;ll vi;dd	504
+方令孺	fh;dg ly;rs ru;zx	248
+方敏雅	fh;dg mn;wm ya;vy	3
+方敏仪	fh;dg mn;wm yi;ry	236
+方青子	fh;dg qy;of zi;aa	284
+方容国	fh;dg rs;bg go;ky	387
+方三文	fh;dg sj;aa wf;wi	464
+方声洞	fh;dg ug;um ds;dt	400
+方时赫	fh;dg ui;oc he;ii	274
+方是民	fh;dg ui;op mn;ag	35
+方诗铭	fh;dg ui;ys my;jm	468
+方世玉	fh;dg ui;ca yu;wd	264
+方世忠	fh;dg ui;ca vs;xv	62
 房思瑜	fh;hf si;xt yu;wy	346
-方素珍	fh;wd su;sf vf;wp	3
-方唐镜	fh;wd th;gk jy;jj	22
-方文琳	fh;wd wf;wi ln;wl	13
-方文山	fh;wd wf;wi uj;aa	3140
-方献夫	fh;wd xm;qn fu;ad	351
-方先觉	fh;wd xm;ne jt;jb	22
-方孝孺	fh;wd xc;zl ru;zx	257
-方孝儒	fh;wd xc;zl ru;rx	231
-方信孺	fh;wd xn;ry ru;zx	261
-方兴东	fh;wd xy;ba ds;ad	82
-方星海	fh;wd xy;ou hl;dm	464
+方素珍	fh;dg su;sf vf;wp	3
+方唐镜	fh;dg th;gk jy;jj	22
+方文琳	fh;dg wf;wi ln;wl	13
+方文山	fh;dg wf;wi uj;aa	3140
+方献夫	fh;dg xm;qn fu;ad	351
+方先觉	fh;dg xm;ne jt;jb	22
+方孝孺	fh;dg xc;zl ru;zx	257
+方孝儒	fh;dg xc;zl ru;rx	231
+方信孺	fh;dg xn;ry ru;zx	261
+方兴东	fh;dg xy;ba ds;ad	82
+方星海	fh;dg xy;ou hl;dm	464
 房玄龄	fh;hf xr;wy ly;il	506
 房彦谦	fh;hf yj;ip qm;yj	252
-方药中	fh;wd yk;cy vs;aa	3
-方液仙	fh;wd ye;dy xm;ru	369
+方药中	fh;dg yk;cy vs;aa	3
+方液仙	fh;dg ye;dy xm;ru	369
 房遗爱	fh;hf yi;zg ai;vy	60
-方逸华	fh;wd yi;zt hw;uh	50
-方以智	fh;wd yi;rd vi;ov	60
-方玉润	fh;wd yu;wd rp;dr	63
-方增先	fh;wd zg;tc xm;ne	13
-方振武	fh;wd vf;fi wu;vy	16
-方志敏	fh;wd vi;xu mn;wm	63
-方仲永	fh;wd vs;rv ys;dd	72
-方舟子	fh;wd vb;pd zi;aa	4798
+方逸华	fh;dg yi;zt hw;uh	50
+方以智	fh;dg yi;rd vi;ov	60
+方玉润	fh;dg yu;wd rp;dr	63
+方增先	fh;dg zg;tc xm;ne	13
+方振武	fh;dg vf;fi wu;vy	16
+方志敏	fh;dg vi;xu mn;wm	63
+方仲永	fh;dg vs;rv ys;dd	72
+方舟子	fh;dg vb;pd zi;aa	4798
 费伯雄	fz;bf bo;rb xs;vh	19
 费丹旭	fz;bf dj;pd xu;oj	288
 菲德尔	fz;cf de;xx er;dx	35
@@ -4731,7 +4733,7 @@ sort: by_weight
 傅振伦	fu;rc vf;fi lp;rl	225
 傅政华	fu;rc vg;wv hw;uh	9
 傅正义	fu;rc vg;av yi;id	266
-付志方	fu;rc vi;xu fh;wd	378
+付志方	fu;rc vi;xu fh;dg	378
 福芝芳	fu;uf vi;cv fh;cf	266
 付忠伟	fu;rc vs;xv wz;rw	202
 傅钟文	fu;rc vs;jv wf;wi	207
@@ -5155,7 +5157,7 @@ sort: by_weight
 古德诺	gu;uk de;xx no;yr	490
 骨咄禄	gu;go do;ki lu;ul	446
 古尔德	gu;uk er;dx de;xx	980
-顾方舟	gu;ye fh;wd vb;pd	44
+顾方舟	gu;ye fh;dg vb;pd	44
 顾非熊	gu;ye fz;aa xs;hn	202
 古耕虞	gu;uk gg;lj yu;hw	328
 古谷实	gu;uk gu;bk ui;bt	60
@@ -5596,7 +5598,7 @@ sort: by_weight
 贺天健	he;bj tm;ad jm;rj	16
 何铁手	he;rk tx;ju ub;pa	16
 赫维茨	he;ii wz;sv ci;cc	297
-贺卫方	he;bj wz;ga fh;wd	65
+贺卫方	he;bj wz;ga fh;dg	65
 赫维留	he;ii wz;sv lq;td	508
 何文秀	he;rk wf;wi xq;hn	6
 何仙姑	he;rk xm;ru gu;ng	13
@@ -5760,7 +5762,7 @@ sort: by_weight
 侯安都	hb;ru an;bn db;ev	52
 侯朝宗	hb;ru ik;ou zs;bu	333
 侯峒曾	hb;ru ds;ut cg;ob	306
-侯方域	hb;ru fh;wd yu;th	19
+侯方域	hb;ru fh;dg yu;th	19
 侯汉廷	hb;ru hj;dy ty;zr	9
 侯鸿亮	hb;ru hs;nj ld;wj	78
 侯建芳	hb;ru jm;zy fh;cf	13
@@ -6534,6 +6536,7 @@ sort: by_weight
 纪伯伦	ji;sj bo;rb lp;rl	236
 吉布斯	ji;ku bu;ju si;jq	188
 冀朝鼎	ji;bg ik;ou dy;oa	28
+姬重耳	ji;ni is;pa er;aa	279
 及川彻	ji;nd ir;pa ie;xq	57
 季德胜	ji;hz de;xx ug;ou	3
 纪登奎	ji;sj dg;dd kv;dg	626
@@ -6590,7 +6593,6 @@ sort: by_weight
 纪云禾	ji;sj yp;es he;pd	72
 季振宜	ji;hz vf;fi yi;bq	3
 季芝昌	ji;hz vi;cv ih;oo	4
-姬重耳	ji;ni vs;pa er;aa	279
 吉中孚	ji;ku vs;aa fu;vz	189
 嵇中散	ji;hu vs;aa sj;wo	414
 蓟子训	ji;cd zi;aa xp;yi	284
@@ -6808,8 +6810,8 @@ sort: by_weight
 姜帝圭	jd;ny di;jb gv;tt	518
 蒋鼎文	jd;cj dy;oa wf;wi	63
 江冬秀	jd;dg ds;wd xq;hn	508
-蒋方良	jd;cj fh;wd ld;dg	3
-蒋方舟	jd;cj fh;wd vb;pd	964
+蒋方良	jd;cj fh;dg ld;dg	3
+蒋方舟	jd;cj fh;dg vb;pd	964
 江枫眠	jd;dg fg;mf mm;om	312
 江港生	jd;dg gh;dx ug;na	324
 蒋高明	jd;cj gk;wk my;oo	356
@@ -7172,7 +7174,7 @@ sort: by_weight
 景耀月	jy;oj yk;gd yt;pa	382
 镜音铃	jy;jj yn;lo ly;jl	549
 井岳秀	jy;aa yt;uq xq;hn	436
-九方皋	jq;py fh;wd gk;bu	374
+九方皋	jq;py fh;dg gk;bu	374
 酒剑仙	jq;dy jm;da xm;ru	154
 酒井隆	jq;dy jy;aa ls;eu	414
 玖兰枢	jq;wj lj;qe uu;mq	315
@@ -7775,7 +7777,7 @@ sort: by_weight
 梁德裕	ld;md de;xx yu;yg	45
 梁定邦	ld;md dy;bp bh;ef	400
 梁鼎芬	ld;md dy;oa ff;cf	459
-梁方仲	ld;md fh;wd vs;rv	356
+梁方仲	ld;md fh;dg vs;rv	356
 梁凤仪	ld;md fg;jy yi;ry	436
 梁光烈	ld;md gd;ea lx;hl	6
 梁国雄	ld;md go;ky xs;vh	742
@@ -10193,7 +10195,7 @@ sort: by_weight
 麹智盛	qu;mj vi;ov ug;mi	52
 全琫准	qr;rw bg;wf vp;dv	364
 权丙铉	qr;my by;an xr;jx	288
-泉此方	qr;ub ci;vb fh;wd	16
+泉此方	qr;ub ci;vb fh;dg	16
 权德舆	qr;my de;xx yu;ba	423
 全斗焕	qr;rw db;du hr;hh	240
 全汉升	qr;rw hj;dy ug;pc	19
@@ -10397,7 +10399,7 @@ sort: by_weight
 僧贯休	sg;rc gr;bm xq;rm	212
 僧皎然	sg;rc jc;bj rj;hq	279
 僧齐己	sg;rc qi;wa ji;ag	162
-僧一行	sg;rc yi;aa hh;xi	518
+僧一行	sg;rc yi;aa xy;xi	518
 沙博理	ua;du bo;uc li;wl	9
 沙钵略	ua;du bo;jb lt;tg	531
 沙达特	ua;du da;zd te;ns	423
@@ -10531,7 +10533,7 @@ sort: by_weight
 沈德符	uf;dg de;xx fu;vf	25
 神斗士	uf;uu db;du ui;aa	9
 沈端节	uf;dg dr;le jx;ce	99
-申方剑	uf;aa fh;wd jm;da	53
+申方剑	uf;aa fh;dg jm;da	53
 慎夫人	uf;xv fu;ad rf;pd	353
 神甘宁	uf;uu gj;ca ny;bd	436
 申公豹	uf;aa gs;sb bk;vu	182
@@ -11064,7 +11066,7 @@ sort: by_weight
 速不台	su;zu bu;ad tl;sk	119
 苏打绿	su;cb da;fd lv;sl	976
 苏迪曼	su;cb di;zy mj;oy	711
-苏定方	su;cb dy;bp fh;wd	750
+苏定方	su;cb dy;bp fh;dg	750
 苏东坡	su;cb ds;ad po;tp	5131
 粟国雄	su;mx go;ky xs;vh	76
 苏哈托	su;cb ha;kh to;fq	53
@@ -11264,7 +11266,7 @@ sort: by_weight
 谭德塞	tj;yt de;xx sl;tb	31
 谭德赛	tj;yt de;xx sl;bb	28
 谭恩德	tj;yt en;xy de;xx	24
-谭方平	tj;yt fh;wd py;aa	45
+谭方平	tj;yt fh;dg py;aa	45
 谭甫仁	tj;yt fu;ad rf;re	356
 坦甘加	tj;td gj;ca jw;lk	38
 谭赣明	tj;yt gj;vg my;oo	130
@@ -11678,7 +11680,7 @@ sort: by_weight
 田蕴章	tm;aa yp;cm vh;lz	129
 天璋院	tm;ad vh;wv yr;ew	405
 田壮壮	tm;aa vd;up vd;up	436
-田子方	tm;aa zi;aa fh;wd	119
+田子方	tm;aa zi;aa fh;dg	119
 天祚帝	tm;ad zo;uv di;jb	129
 铁公爵	tx;ju gs;sb jt;vc	13
 铁拐李	tx;ju gy;fl li;mz	63
@@ -12371,7 +12373,7 @@ sort: by_weight
 温祚王	wf;dm zo;uv wh;aa	364
 翁承赞	wg;yg ig;ad zj;bx	194
 翁独健	wg;yg du;qi jm;rj	324
-翁方纲	wg;yg fh;wd gh;sg	35
+翁方纲	wg;yg fh;dg gh;sg	35
 翁格尔	wg;yg ge;mg er;dx	342
 翁归靡	wg;yg gv;ax mi;fm	374
 翁国亮	wg;yg go;ky ld;wj	292
@@ -12882,7 +12884,7 @@ sort: by_weight
 小白龙	xc;ad bl;pa ls;ad	1033
 萧百佑	xc;cs bl;ab yb;ry	310
 小伴龙	xc;ad bj;rb ls;ad	324
-小保方	xc;ad bk;rd fh;wd	576
+小保方	xc;ad bk;rd fh;dg	576
 萧宝卷	xc;cs bk;by jr;ef	22
 萧宝融	xc;cs bk;by rs;ig	428
 萧宝玄	xc;cs bk;by xr;wy	315
@@ -12916,7 +12918,7 @@ sort: by_weight
 萧东楼	xc;cs ds;ad lb;ml	396
 小东邪	xc;ad ds;ad xx;ey	35
 肖尔茨	xc;xo er;dx ci;cc	360
-萧方智	xc;cs fh;wd vi;ov	3
+萧方智	xc;cs fh;dg vi;ov	3
 萧奉先	xc;cs fg;ff xm;ne	140
 萧佛成	xc;cs fo;rf ig;gg	342
 肖复兴	xc;xo fu;wo xy;ba	361
@@ -13316,6 +13318,7 @@ sort: by_weight
 邢元敏	xy;ek yr;aw mn;wm	310
 邢云路	xy;ek yp;es lu;zg	129
 邢肇棠	xy;ek vk;yw th;mk	351
+行者孙	xy;xi ve;ol sp;zx	12
 邢质斌	xy;ek vi;bu bn;ww	6
 熊彼特	xs;hn bi;xp te;ns	433
 熊秉坤	xs;hn by;pd kp;tu	9
@@ -13701,7 +13704,7 @@ sort: by_weight
 杨得志	yh;my de;xc vi;xu	104
 杨登魁	yh;my dg;dd kv;gd	490
 阳顶天	yh;eo dy;yd tm;ad	666
-杨方旭	yh;my fh;wd xu;oj	10
+杨方旭	yh;my fh;dg xu;oj	10
 杨复光	yh;my fu;wo gd;ea	356
 杨福家	yh;my fu;uf jw;bu	35
 杨公卿	yh;my gs;sb qy;mg	648
@@ -13937,7 +13940,7 @@ sort: by_weight
 叶尔钦	ye;ku er;dx qn;jq	446
 叶尔辛	ye;ku er;dx xn;lu	374
 叶法善	ye;ku fa;dq uj;kq	338
-叶方舟	ye;ku fh;wd vb;pd	3
+叶方舟	ye;ku fh;dg vb;pd	3
 耶弗他	ye;ee fu;aa ta;ry	9
 叶根友	ye;ku gf;mg yb;yu	91
 叶公超	ye;ku gs;sb ik;zv	28
@@ -14553,7 +14556,7 @@ sort: by_weight
 俞扬和	yu;rd yh;fy he;hk	84
 玉阳君	yu;wd yh;eo jp;ky	500
 于垚辰	yu;aa yk;tt if;iy	35
-于一方	yu;aa yi;aa fh;wd	711
+于一方	yu;aa yi;aa fh;dg	711
 羽衣狐	yu;xx yi;dd hu;qg	441
 喻宜萱	yu;ky yi;bq xr;cx	292
 余莺儿	yu;rb yy;cn er;pg	57
@@ -15637,6 +15640,7 @@ sort: by_weight
 颛顼帝	vr;ye xu;wy di;jb	549
 庄辰超	vd;gt if;iy ik;zv	16
 庄承篯	vd;gt ig;ad jm;vq	194
+庄重文	vd;gt is;pa wf;wi	414
 庄大田	vd;gt da;ad tm;aa	418
 庄逢甘	vd;gt fg;zf gj;ca	333
 庄国荣	vd;gt go;ky rs;cm	387
@@ -15666,7 +15670,6 @@ sort: by_weight
 庄蕴宽	vd;gt yp;cm kr;bj	346
 庄之蝶	vd;gt vi;dd dx;im	3
 庄智渊	vd;gt vi;ov yr;da	9
-庄重文	vd;gt vs;pa wf;wi	414
 庄祖宜	vd;gt zu;uq yi;bq	28
 卓秉恬	vo;uo by;pd tm;xu	288
 卓伯源	vo;uo bo;rb yr;dy	418
@@ -15860,7 +15863,7 @@ sort: by_weight
 埃尔米特	ai;tu er;dx mi;dd te;ns	621
 爱尔维修	ai;vy er;dx wz;sv xq;rp	9
 埃赫那吞	ai;tu he;ii na;el tp;kt	410
-爱花何方	ai;vy hw;ch he;rk fh;wd	4
+爱花何方	ai;vy hw;ch he;rk fh;dg	4
 爱祸女戎	ai;vy ho;ug nv;aa rs;gu	117
 埃吉斯托	ai;tu ji;ku si;jq to;fq	144
 埃及艳后	ai;tu ji;nd yj;fs hb;pk	392
@@ -16050,7 +16053,6 @@ sort: by_weight
 八宝备仁	ba;pd bk;by bz;wt rf;re	13
 巴比布朗	ba;ag bi;bb bu;ju lh;ol	320
 巴宾斯基	ba;ag bn;bb si;jq ji;tq	306
-八重神子	ba;pd is;pa uf;uu zi;aa	19
 八大山人	ba;pd da;ad uj;aa rf;pd	283
 巴蒂斯特	ba;ag di;cd si;jq te;ns	44
 巴蒂斯通	ba;ag di;cd si;jq ts;zy	230
@@ -16106,6 +16108,7 @@ sort: by_weight
 八月长安	ba;pd yt;pa ih;pd an;bn	210
 巴泽利茨	ba;ag ze;df li;hd ci;cc	180
 八指头陀	ba;pd vi;fv tb;dd to;et	292
+八重神子	ba;pd vs;pa uf;uu zi;aa	19
 百百麻子	bl;ab bl;ab ma;gl zi;aa	266
 白坂美杏	bl;pa bj;tf mz;dy xy;mk	45
 白邦瑞道	bl;pa bh;ef rv;we dk;zu	76
@@ -16326,7 +16329,7 @@ sort: by_weight
 贝肯鲍尔	bz;ad kf;ov bk;yb er;dx	1275
 贝肯坎普	bz;ad kf;ov kj;tq pu;ob	130
 贝拉尔迪	bz;ad la;fl er;dx di;zy	378
-贝拉方特	bz;ad la;fl fh;wd te;ns	288
+贝拉方特	bz;ad la;fl fh;dg te;ns	288
 贝拉三世	bz;ad la;fl sj;aa ui;ca	400
 贝拉一世	bz;ad la;fl yi;aa ui;ca	540
 北濑佳范	bz;ag ll;dl jw;rg fj;ce	436
@@ -16840,7 +16843,7 @@ sort: by_weight
 朝鲜成宗	ik;ou xm;yy ig;gg zs;bu	414
 朝鲜世宗	ik;ou xm;yy ui;ca zs;bu	531
 朝鲜世祖	ik;ou xm;yy ui;ca zu;uq	432
-陈方安生	if;ed fh;wd an;bn ug;na	31
+陈方安生	if;ed fh;dg an;bn ug;na	31
 陈冯富珍	if;ed fg;dm fu;bf vf;wp	594
 陈赓大将	if;ed gg;bg da;ad jd;jc	490
 陈宫公台	if;ed gs;bl gs;sb tl;sk	171
@@ -17115,10 +17118,10 @@ sort: by_weight
 东北雨姐	ds;ad bz;ag yu;ad jx;nq	45
 东伯雪鹰	ds;ad bo;rb xt;yx yy;gn	171
 董鄂皇后	ds;cv ee;ee hd;bw hb;pk	212
-东方曼倩	ds;ad fh;wd mj;oy qm;rq	4
-东方铁心	ds;ad fh;wd tx;ju xn;dd	117
-东方彧卿	ds;ad fh;wd yu;ph qy;mg	6
-东方仗助	ds;ad fh;wd vh;rv vu;lq	13
+东方曼倩	ds;ad fh;dg mj;oy qm;rq	4
+东方铁心	ds;ad fh;dg tx;ju xn;dd	117
+东方彧卿	ds;ad fh;dg yu;ph qy;mg	6
+东方仗助	ds;ad fh;dg vh;rv vu;lq	13
 东海王越	ds;ad hl;dm wh;aa yt;zy	351
 东汉安帝	ds;ad hj;dy an;bn di;jb	297
 东汉明帝	ds;ad hj;dy my;oo di;jb	454
@@ -17532,9 +17535,9 @@ sort: by_weight
 宫下荣治	gs;bl xw;ab rs;cm vi;dt	324
 宫泽喜一	gs;bl ze;df xi;uk yi;aa	495
 宫泽贤治	gs;bl ze;df xm;by vi;dt	392
+公子重耳	gs;sb zi;aa is;pa er;aa	500
 公子扶苏	gs;sb zi;aa fu;ff su;cb	549
 公子小白	gs;sb zi;aa xc;ad bl;pa	104
-公子重耳	gs;sb zi;aa vs;pa er;aa	500
 钩弋夫人	gb;jg yi;ad fu;ad rf;pd	179
 古比雪夫	gu;uk bi;bb xt;yx fu;ad	35
 古代关羽	gu;uk dl;ry gr;qd yu;xx	50
@@ -17548,7 +17551,7 @@ sort: by_weight
 古馆春一	gu;uk gr;ug ip;of yi;aa	88
 古馆宽治	gu;uk gr;ug kr;bj vi;dt	220
 古贺峰一	gu;uk he;bj fg;uf yi;aa	351
-古河公方	gu;uk he;dk gs;sb fh;wd	558
+古河公方	gu;uk he;dk gs;sb fh;dg	558
 古河秋生	gu;uk he;dk qq;hh ug;na	144
 古见同学	gu;uk jm;ag ts;kk xt;zb	364
 古拉耶夫	gu;uk la;fl ye;ee fu;ad	936
@@ -18186,7 +18189,7 @@ sort: by_weight
 今川义元	jn;ra ir;pa yi;id yr;aw	78
 今川义忠	jn;ra ir;pa yi;id vs;xv	238
 今川贞世	jn;ra ir;pa vf;bb ui;ca	252
-晋侯重耳	jn;oy hb;ru vs;pa er;aa	76
+晋侯重耳	jn;oy hb;ru is;pa er;aa	76
 金花婆婆	jn;ra hw;ch po;nb po;nb	88
 金花张帅	jn;ra hw;ch vh;gi uy;aj	248
 金甲战士	jn;ra jw;aa vj;gv ui;aa	310
@@ -18379,6 +18382,7 @@ sort: by_weight
 开漳圣王	kl;ac vh;dv ug;ty wh;aa	19
 坎比亚索	kj;tq bi;bb ya;ay so;sb	116
 坎帕内拉	kj;tq pa;jb nz;ad la;fl	234
+看杀卫玠	kj;ou ua;mi wz;ga jx;wj	6
 坎特雷尔	kj;tq te;ns lz;yt er;dx	266
 坎特威尔	kj;tq te;ns wz;gn er;dx	320
 康定斯基	kh;gl dy;bp si;jq ji;tq	663
@@ -18506,7 +18510,7 @@ sort: by_weight
 堀尾忠晴	ku;tq wz;um vs;xv qy;oq	202
 堀越二郎	ku;tq yt;zy er;aa lh;el	236
 堀越耕平	ku;tq yt;zy gg;lj py;aa	75
-堀越公方	ku;tq yt;zy gs;sb fh;wd	400
+堀越公方	ku;tq yt;zy gs;sb fh;dg	400
 库兹韦尔	ku;gi zi;qy wz;aa er;dx	562
 夸雷斯马	kw;dk lz;yt si;jq ma;aa	104
 夸梅布朗	kw;dk mz;mm bu;ju lh;ol	432
@@ -18954,7 +18958,7 @@ sort: by_weight
 吕迪格尔	lv;kk di;zy ge;mg er;dx	171
 吕蒙子明	lv;kk mg;cm zi;aa my;oo	230
 绿魔先生	lv;sl mo;gm xm;ne ug;na	50
-闾丘方远	lv;ml qq;pa fh;wd yr;zy	202
+闾丘方远	lv;ml qq;pa fh;dg yr;zy	202
 闾丘露薇	lv;ml qq;pa lu;yl wz;cw	630
 闾丘孝终	lv;ml qq;pa xc;zl vs;sd	117
 吕西阿斯	lv;kk xi;aa aa;ek si;jq	364
@@ -19452,7 +19456,7 @@ sort: by_weight
 奈须国广	nl;du xu;py go;ky gd;dp	52
 奈须蘑菇	nl;du xu;py mo;cm gu;cg	558
 南丁格尔	nj;ua dy;aa ge;mg er;dx	261
-南方熊楠	nj;ua fh;wd xs;hn nj;mn	288
+南方熊楠	nj;ua fh;dg xs;hn nj;mn	288
 南宫长万	nj;ua gs;bl ih;pd wj;ag	423
 南公怀瑾	nj;ua gs;sb hy;xb jn;wj	351
 南郭先生	nj;ua go;ex xm;ne ug;na	110
@@ -19927,7 +19931,7 @@ sort: by_weight
 忍足谦也	rf;xr zu;kv qm;yj ye;gg	284
 忍足侑士	rf;xr zu;kv yb;ry ui;aa	16
 日丹诺夫	ri;aa dj;pd no;yr fu;ad	52
-日尔方丹	ri;aa er;dx fh;wd dj;pd	162
+日尔方丹	ri;aa er;dx fh;dg dj;pd	162
 日向日足	ri;aa xd;pk ri;aa zu;kv	63
 日向翔阳	ri;aa xd;pk xd;yy yh;eo	44
 日野富子	ri;aa ye;ly fu;bf zi;aa	356
@@ -20182,7 +20186,7 @@ sort: by_weight
 圣伯纳德	ug;ty bo;rb na;sn de;xx	464
 圣丹尼斯	ug;ty dj;pd ni;ub si;jq	446
 圣德太子	ug;ty de;xx tl;dd zi;aa	60
-圣方济各	ug;ty fh;wd ji;dq ge;wk	806
+圣方济各	ug;ty fh;dg ji;dq ge;wk	806
 圣菲利普	ug;ty fz;cf li;hd pu;ob	446
 圣福若瑟	ug;ty fu;uf ro;cy se;wb	220
 圣克莱尔	ug;ty ke;eg ll;cl er;dx	770
@@ -20476,7 +20480,7 @@ sort: by_weight
 松本清长	ss;mg bf;aa qy;dq ih;pd	243
 松本清张	ss;mg bf;aa qy;dq vh;gi	625
 宋代苏轼	ss;bm dl;ry su;cb ui;iu	472
-松方正义	ss;mg fh;wd vg;av yi;id	14
+松方正义	ss;mg fh;dg vg;av yi;id	14
 松宫亲王	ss;mg gs;bl qn;lm wh;aa	76
 宋后废帝	ss;bm hb;pk fz;gf di;jb	446
 宋欧阳修	ss;bm ou;qq yh;eo xq;rp	513
@@ -20549,7 +20553,6 @@ sort: by_weight
 索南嘉措	so;sb nj;ua jw;uj co;fx	428
 索斯盖特	so;sb si;jq gl;my te;ns	110
 索特萨斯	so;sb te;ns sa;ci si;jq	288
-所以商鞅	so;hj yi;rd uh;wk yh;gy	189
 挞拔玉儿	ta;fd ba;fb yu;wd er;pg	153
 塔尔博特	ta;td er;dx bo;uc te;ns	9
 塔尔蒂尼	ta;td er;dx di;cd ni;ub	256
@@ -20755,7 +20758,7 @@ sort: by_weight
 图尔古特	tu;kd er;dx gu;uk te;ns	436
 秃发乌孤	tu;hj fa;ay wu;pa gu;zg	3
 秃发务丸	tu;hj fa;ay wu;wl wj;jd	144
-土方岁三	tu;aa fh;wd sv;ux sj;aa	53
+土方岁三	tu;aa fh;dg sv;ux sj;aa	53
 土肥实平	tu;aa fz;ob ui;bt py;aa	230
 屠格涅夫	tu;uv ge;mg nx;dn fu;ad	603
 图根哈特	tu;kd gf;mg ha;kh te;ns	364
@@ -21073,7 +21076,7 @@ sort: by_weight
 武陵仙君	wu;vy ly;el xm;ru jp;ky	117
 五柳先生	wu;aa lq;mm xm;ne ug;na	38
 兀鲁斯汗	wu;ae lu;yo si;jq hj;dg	207
-雾满拦江	wu;yw mj;dl lj;fl jd;dg	544
+雾满拦江	wu;yw mj;dl lj;fl jd;dg	44
 乌曼斯基	wu;pa mj;oy si;jq ji;tq	207
 乌姆蒂蒂	wu;pa mu;nm di;cd di;cd	160
 乌姆里奇	wu;pa mu;nm li;aa qi;dk	35
@@ -21408,7 +21411,7 @@ sort: by_weight
 新城毅彦	xn;jq ig;ti yi;uu yj;ip	256
 新出智明	xn;jq iu;aa vi;ov my;oo	207
 辛德贝格	xn;lu de;xx bz;ad ge;mg	306
-新方世玉	xn;jq fh;wd ui;ca yu;wd	230
+新方世玉	xn;jq fh;dg ui;ca yu;wd	230
 新房昭之	xn;jq fh;hf vk;ov vi;dd	565
 新丰公主	xn;jq fg;aa gs;sb vu;dw	274
 新谷弘实	xn;jq gu;bk hs;gs ui;bt	144
@@ -21623,7 +21626,7 @@ sort: by_weight
 阳明先生	yh;eo my;oo xm;ne ug;na	729
 扬纳基斯	yh;fy na;sn ji;tq si;jq	279
 杨岐禅师	yh;my qi;uv ij;ud ui;ab	162
-杨岐方会	yh;my qi;uv fh;wd hv;ry	279
+杨岐方会	yh;my qi;uv fh;dg hv;ry	279
 杨萧慧仪	yh;my xc;cs hv;xh yi;ry	220
 药上菩萨	yk;cy uh;aa pu;ck sa;ci	266
 药师如来	yk;cy ui;ab ru;nk ll;am	13
@@ -21811,11 +21814,10 @@ sort: by_weight
 伊凡雷帝	yi;ry fj;jd lz;yt di;jb	119
 伊凡三世	yi;ry fj;jd sj;aa ui;ca	531
 伊凡四世	yi;ry fj;jd si;aa ui;ca	580
-一方通行	yi;aa fh;wd ts;zy xy;xi	1843
+一方通行	yi;aa fh;dg ts;zy xy;xi	1843
 义丰公主	yi;id fg;aa gs;sb vu;dw	171
 乙弗皇后	yi;aa fu;aa hd;bw hb;pk	306
 衣更真绪	yi;dd gg;ad vf;uj xu;sv	130
-一行禅师	yi;aa hh;xi ij;ud ui;ab	580
 亦黑迷失	yi;wb hz;ha mi;zm ui;pf	243
 怡红公子	yi;xt hs;sg gs;sb zi;aa	351
 乙姬王妃	yi;aa ji;ni wh;aa fz;nj	360
@@ -21870,6 +21872,7 @@ sort: by_weight
 以习近平	yi;rd xi;ga jn;zj py;aa	954
 怡贤亲王	yi;xt xm;by qn;lm wh;aa	378
 义湘大师	yi;id xd;dx da;ad ui;ab	130
+一行禅师	yi;aa xy;xi ij;ud ui;ab	580
 义兴公主	yi;id xy;ba gs;sb vu;dw	194
 一休禅师	yi;aa xq;rm ij;ud ui;ab	189
 一休大师	yi;aa xq;rm da;ad ui;ab	194

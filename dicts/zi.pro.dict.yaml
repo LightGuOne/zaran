@@ -1483,7 +1483,7 @@ sort: by_weight
 㢶	bi;gb	1
 㧙	bi;fb	1
 㪏	bi;pb	1
-㪤	bi;bw	1
+㪤	bi;wb	1
 㮄	bi;mf	1
 㮰	bi;mb	1
 㯇	bi;mt	1
@@ -1547,7 +1547,7 @@ sort: by_weight
 𠽩	bi;kb	1
 𡃇	bi;kb	1
 𡚁	bi;bd	1
-𡚤	bi;dd	1
+𡚤	bi;sd	1
 𡛗	bi;nb	1
 𡠚	bi;nb	1
 𡳄	bi;uh	1
@@ -8793,7 +8793,7 @@ sort: by_weight
 𫄩	fj;sm	1
 𫖺	fj;fy	1
 放	fh;wf	71488
-方	fh;wd	17420
+方	fh;dg	17420
 房	fh;hf	17071
 防	fh;ef	9697
 访	fh;yf	2457
@@ -11707,7 +11707,7 @@ sort: by_weight
 𪆹	go;ng	1
 𪈃	go;nu	1
 𪋊	go;lg	1
-𬪇	go;he	1
+𬪇	go;eh	1
 哈	ha;kh	51801
 蛤	ha;ih	2349
 铪	ha;jh	1110
@@ -12958,6 +12958,7 @@ sort: by_weight
 虍	hu;hu	9
 綔	hu;xk	8
 膴	hu;ow	6
+冴	hu;dy	6
 曶	hu;ow	1
 鰗	hu;yh	1
 嘑	hu;kh	1
@@ -13338,7 +13339,7 @@ sort: by_weight
 䠉	hw;zg	1
 䴳	hw;mx	1
 䶤	hw;ig	1
-𠌶	hw;rk	1
+𠌶	hw;pk	1
 𠝐	hw;dh	1
 𠤎	hw;gp	1
 𠳂	hw;kk	1
@@ -18337,7 +18338,7 @@ sort: by_weight
 㞹	ke;uk	1
 㤩	ke;xg	1
 㥛	ke;xj	1
-㪙	ke;gw	1
+㪙	ke;wg	1
 㪡	ke;ph	1
 㪼	ke;jk	1
 㲺	ke;dq	1
@@ -19226,7 +19227,7 @@ sort: by_weight
 㗥	ko;kg	1
 㣪	ko;xy	1
 㨯	ko;fg	1
-㪙	ko;gw	1
+㪙	ko;wg	1
 䄆	ko;uu	1
 䄑	ko;uh	1
 䙃	ko;yo	1
@@ -20120,11 +20121,16 @@ sort: by_weight
 镉	li;jg	72
 鬲	li;aa	66
 坜	li;tl	61
+裡	li;yl	46
 浬	li;dl	45
 釐	li;lw	27
 轹	li;il	26
 醨	li;yl	25
+褵	li;yl	19
 朸	li;ml	11
+禲	li;ul	10
+䄜	li;ul	6
+䙰	li;yl	4
 凓	li;dl	1
 珕	li;wl	1
 峛	li;ul	1
@@ -20133,7 +20139,6 @@ sort: by_weight
 浰	li;dl	1
 砬	li;ul	1
 𫵷	li;ul	1
-裡	li;yl	1
 裏	li;wy	1
 嚟	li;kl	1
 歷	li;iv	1
@@ -20174,7 +20179,6 @@ sort: by_weight
 儷	li;rl	1
 蒞	li;cw	1
 瓑	li;wl	1
-褵	li;yl	1
 籬	li;vl	1
 斄	li;li	1
 欐	li;ml	1
@@ -20260,7 +20264,6 @@ sort: by_weight
 艃	li;vl	1
 綟	li;sl	1
 粴	li;ml	1
-禲	li;ul	1
 巁	li;ul	1
 穲	li;hl	1
 檪	li;ml	1
@@ -20357,7 +20360,6 @@ sort: by_weight
 㿨	li;bl	1
 䁻	li;ol	1
 䃯	li;um	1
-䄜	li;ul	1
 䅄	li;hl	1
 䅻	li;hl	1
 䇐	li;ll	1
@@ -20379,7 +20381,6 @@ sort: by_weight
 䗍	li;it	1
 䗶	li;ig	1
 䘈	li;il	1
-䙰	li;yl	1
 䚏	li;jl	1
 䚕	li;jl	1
 䟏	li;zl	1
@@ -20778,7 +20779,7 @@ sort: by_weight
 㥕	lm;xy	1
 㦁	lm;xl	1
 㦑	lm;xg	1
-㪘	lm;rw	1
+㪘	lm;wr	1
 㪝	lm;pj	1
 㯬	lm;lj	1
 㰈	lm;ll	1
@@ -25817,7 +25818,7 @@ sort: by_weight
 羺	nb;yx	42
 㝹	nb;um	1
 䅶	nb;hr	1
-䨲	nb;xt	1
+䨲	nb;tx	1
 搙	nb;fr	1
 㳶	nb;dr	1
 䔈	nb;cg	1
@@ -28683,7 +28684,7 @@ sort: by_weight
 㤍	qc;xq	1
 㨽	qc;ff	1
 㩰	qc;fm	1
-㪣	qc;gw	1
+㪣	qc;wg	1
 㱶	qc;dp	1
 㴥	qc;dq	1
 䀉	qc;mq	1
@@ -29459,6 +29460,7 @@ sort: by_weight
 𪨰	qu;uq	111
 岨	qu;uq	107
 𫭟	qu;tq	99
+麯	qu;mq	91
 佢	qu;rj	86
 苣	qu;cj	84
 區	qu;kp	81
@@ -29477,7 +29479,6 @@ sort: by_weight
 駈	qu;mq	1
 蟝	qu;iq	1
 粬	qu;mq	1
-麯	qu;mq	1
 紶	qu;sq	1
 鸜	qu;nq	1
 覷	qu;jx	1
@@ -30838,7 +30839,7 @@ sort: by_weight
 參	sj;sp	1
 㤾	sj;xm	1
 㧲	sj;fs	1
-㪚	sj;xw	1
+㪚	sj;wx	1
 䀐	sj;op	1
 䈀	sj;vu	1
 䉈	sj;vs	1
@@ -39031,7 +39032,7 @@ sort: by_weight
 硣	xc;ux	1
 蟰	xc;is	1
 𢽾	xc;px	1
-㪣	xc;gw	1
+㪣	xc;wg	1
 㬵	xc;oj	1
 䥵	xc;jx	1
 䒕	xc;cx	1
@@ -40853,6 +40854,7 @@ sort: by_weight
 圔	ya;kh	7
 挜	ya;fy	2
 孲	ya;zy	2
+冴	ya;dy	2
 蕥	ya;cy	1
 劜	ya;lg	1
 俹	ya;ry	1
@@ -40870,7 +40872,6 @@ sort: by_weight
 䆘	ya;xj	1
 䦪	ya;mh	1
 𡶦	ya;uq	1
-冴	ya;dy	1
 埡	ya;ty	1
 拁	ya;fj	1
 椻	ya;mn	1
