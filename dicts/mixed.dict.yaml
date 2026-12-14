@@ -6,18 +6,18 @@ name: mixed
 version: "LTS"
 sort: original  #字典初始排序，可選original或by_weight
 ...
-2B	2B
-2H	2H
-3A	3A
-3D	3D
-3M	3M
-4A	4A
-4B	4B
-4H	4H
-4X	4X
-5G	5G
-6G	6G
-7z	7z
+2BB
+2HH
+3AA
+3DD
+3MM
+4AA
+4BB
+4HH
+4XX
+5GG
+6GG
+7zz
 http://	http
 http://www	http
 https://	https
@@ -139,6 +139,7 @@ F6	F6
 F7	F7
 F8	F8
 F9	F9
+3D眼镜D'yǎn'jìng
 G杯	G'bz
 G点	G'dm
 G盘	G'pj
@@ -596,7 +597,12 @@ MB	vk'zi'jx
 浙K	ve'K
 浙L	ve'L
 装B	vd'B
-3DS	3DS
+3DSDS
+80式'shì
+85式'shì
+88式'shì
+96式'shì
+99式'shì
 A出口	A'iu'kb
 A和B	A'he'B
 A4腰	A'si'yk
@@ -719,6 +725,150 @@ Z世代	Z'ui'dl
 α粒子	aa'er'fa'li'zi
 艾AA	ai'AA
 β粒子	bz'ta'li'zi
+AE86	AE86
+AK47	AK47
+AK74	AK74
+amd64	amd64
+arm64	arm64
+AV1 Image File Format	AVIF
+B2B	B2B
+B2C	B2C
+C2B	C2B
+C2C	C2C
+Counter-Strike 2	Counter-Strike2
+COVID-19	COVID-19
+CS2	CS2
+DNS over HTTPS/3	DNSoverHTTPS/3
+ERC-1155	ERC-1155
+ERC-20	ERC-20
+ERC-721	ERC-721
+F2A	F2A
+fcitx5	fcitx5
+g11n	g11n
+globalization	g11n
+i18n	i18n
+internationalization	i18n
+IPv4	IPv4
+IPv6	IPv6
+ISO 8601	ISO8601
+iTerm2	ITerm2
+k8s	k8s
+kubernetes	k8s
+l10n	l10n
+localization	l10n
+lock95	lock95
+lock95win	lock95win
+m17n	m17n
+M4A1	M4A1
+Manifest V2	ManifestV2
+Manifest V3	ManifestV3
+Modula-2	Modula-2
+Modula-3	Modula-3
+MP3	MP3
+MP4	MP4
+n8n	n8n
+NBA 2K	NBA2K
+Neo4j	Neo4j
+O2O	O2O
+p13n	p13n
+personalization	p13n
+P2P	P2P
+PM10	PM10
+PM2.5	PM2.5
+RFC 3339	RFC3339
+SARS-CoV-2	SARS-CoV-2
+t9n	t9n
+translation	t9n
+UTF-16	UTF-16
+UTF-8	UTF-8
+V2EX	V2EX
+V2Ray	V2Ray
+v2ray-core	v2ray-core
+v2rayA	v2rayA
+v2rayN	v2rayN
+v8 engine	v8engine
+V8 JavaScript engine	V8JavaScriptengine
+V8 JS engine	V8JSengine
+W3C	W3C
+WD-40	WD-40
+Windows 10	windows10
+Windows 11	windows11
+Windows 12	windows12
+Windows 2000	windows2000
+Windows 7	windows7
+Windows 8	windows8
+Windows 95	windows95
+Windows 98	windows98
+X11	X11
+x64	x64
+x86	x86
+x86-64	x86-64
+2FAFA
+AES-128	AES-128
+AES-256	AES-256
+ChaCha20-Poly1305	ChaCha20-Poly1305
+E2E	E2E
+EC2	EC2
+HTTP/2	HTTP/2
+HTTP/3	HTTP/3
+IKEv2	IKEv2
+Layer 2	Layer2
+Layer 3	Layer3
+OAuth 2.0	OAuth2.0
+OSPFv2	OSPFv2
+OSPFv3	OSPFv3
+PCIe 4.0	PCIe4.0
+PCIe 5.0	PCIe5.0
+RAID 0	RAID0
+RAID 1	RAID1
+RAID 10	RAID10
+RAID 5	RAID5
+RAID 6	RAID6
+RIPv2	RIPv2
+S3	S3
+SHA-1	SHA-1
+SHA-256	SHA-256
+SHA-512	SHA-512
+TLS 1.2	TLS1.2
+TLS 1.3	TLS1.3
+Wi-Fi 6	Wi-Fi6
+Wi-Fi 6E	Wi-Fi6E
+Wi-Fi 7	Wi-Fi7
+X.509	X.509
+Two-Factor Authenticationfa
+Amazon EC2	AmazonEC2
+Amazon S3	AmazonS3
+Fail2ban	Fail2ban
+Flake8	Flake8
+iperf3	iperf3
+k3s	k3s
+Route 53	Route53
+bzip2	bzip2
+ChaCha20	ChaCha20
+DDR4	DDR4
+DDR5	DDR5
+DNS64	DNS64
+ext4	ext4
+FAT32	FAT32
+ICMPv6	ICMPv6
+IPv4 address	IPv4address
+IPv4 network	IPv4network
+IPv4 routing	IPv4routing
+IPv6 address	IPv6address
+IPv6 network	IPv6network
+IPv6 routing	IPv6routing
+Layer 2 switching	Layer2switching
+Layer 3 routing	Layer3routing
+Layer 4 load balancer	Layer4loadbalancer
+Layer 7 load balancer	Layer7loadbalancer
+MD5	MD5
+NAT64	NAT64
+Poly1305	Poly1305
+POP3	POP3
+SOCKS5	SOCKS5
+SOCKS5 proxy	SOCKS5proxy
+SRv6	SRv6
+E2E test	E2Etest
 查IP	ia'IP
 炒CP	ik'CP
 充Q币	is'Q'bi
@@ -792,12 +942,16 @@ MPa	vk'pa
 AI短剧	AI'dr'ju
 周K线	vb'K'xm
 做B超	zo'B'ik
-2B铅笔	2B'qm'bi
-2H铅笔	2H'qm'bi
-3C认证	3C'rf'vg
-4B铅笔	4B'qm'bi
-4H铅笔	4H'qm'bi
-720p	720p
+2B铅笔B'qiān'bǐ
+2H铅笔H'qiān'bǐ
+3C认证C'rèn'zhèng
+4B铅笔B'qiān'bǐ
+4H铅笔H'qiān'bǐ
+720pp
+96A式A'shì
+96B式B'shì
+99A式A'shì
+99B式B'shì
 AAA级	AAA'ji
 AB型血	AB'xy'xt
 AB血型	AB'xt'xy
@@ -990,10 +1144,13 @@ z逆变换	z'ni'bm'hr
 装到C盘	vd'dk'C'pj
 装到D盘	vd'dk'D'pj
 装到E盘	vd'dk'E'pj
-1080p	1080p
-15式轻坦	15'ui'qy'tj
-7-Zip	7-Zip
-88vip	88vip
+1080pp
+15式轻坦'shì'qīng'tǎn
+59式坦克'shì'tǎn'kè
+69式坦克'shì'tǎn'kè
+7-Zip-Zip
+79式坦克'shì'tǎn'kè
+88vipvip
 ABS刹车	ABS'ua'ie
 AI大模型	AI'da'mo'xy
 API调用	API'dc'ys
@@ -1249,6 +1406,9 @@ macOS端	macOS'dr
 RIME方案	rime'fh'an
 水溶C100	uv'rs'C'yi'bl
 WiFi伴侣	wifi'bj'lv
+15式轻型坦克'shì'qīng'xíng'tǎn'kè
+62式轻型坦克'shì'qīng'xíng'tǎn'kè
+63式两栖坦克'shì'liǎng'qī'tǎn'kè
 ANSYS软件	ANSYS'rr'jm
 Baidu地图	Baidu'di'tu
 CFO财务总监	CFO'cl'wu'zs'jm
@@ -1294,6 +1454,8 @@ RIME输入法	rime'uu'ru'fa
 随身Wi-Fi	sv'uf'Wi'jm'Fi
 修复若干bug	xq'fu'ro'gj'bug
 智能ABC双拼	vi'ng'ABC'ud'pn
+05式两栖突击车'shì'liǎng'qī'tū'jī'chē
+63A式两栖坦克A'shì'liǎng'qī'tǎn'kè
 Android版	Android'bj
 Android端	Android'dr
 CEO首席执行官	CEO'ub'xi'vi'xy'gr
@@ -1321,7 +1483,7 @@ Windows端	Windows'dr
 fail2ban	fail2ban
 智能ABC输入法	vi'ng'ABC'uu'ru'fa
 周刊少年Jump	vb'kj'uk'nm'Jump
-1Password	1Password
+1PasswordPassword
 Android版本	Android'bj'bf
 Android系统	Android'xi'ts
 Android应用	Android'yy'ys
@@ -1339,12 +1501,16 @@ Windows11	Windows'yi'yi
 all in AI	allinai
 city不city	city'bu'city
 智能ABC双拼方案	vi'ng'ABC'ud'pn'fh'an
+300w clips'wàn'clips
+500w clips'wàn'clips
+800w clips'wàn'clips
 Backspace键	Backspace'jm
 .gitignore	Gitignore
 ThinkPad键盘	ThinkPad'jm'pj
 USB Type-A	USBType-A
 USB Type-B	USBType-B
 USB Type-C	USBType-C
+1000w clips'wàn'clips
 Bluetooth耳机	Bluetooth'er'ji
 Bluetooth设备	Bluetooth'ue'bz
 LoongArch架构	LoongArch'jw'gb
