@@ -6,18 +6,41 @@ name: mixed
 version: "LTS"
 sort: original  #字典初始排序，可選original或by_weight
 ...
-2BB
-2HH
-3AA
-3DD
-3MM
-4AA
-4BB
-4HH
-4XX
-5GG
-6GG
-7zz
+2B	2B
+2H	2H
+3A	3A
+3D	3D
+3M	3M
+4A	4A
+4B	4B
+4H	4H
+4X	4X
+5G	5G
+6G	6G
+7z	7z
+山特UPS	uj'te'UPS
+伊顿UPS	yi'dp'UPS
+科华UPS	ke'hw'UPS
+台达UPS	tl'da'UPS
+科士达UPS	ke'ui'da'UPS
+易事特UPS	yi'ui'te'UPS
+英威腾UPS	yy'wz'tg'UPS
+SKG按摩仪	SKG'an'mo'yi
+ABC卫生巾	ABC'wz'ug'jn
+尤CC咖啡	yb'CC'ka'fz
+尼尔森IQ	ni'er'sf'IQ
+SCM木工	SCM'mu'gs
+味全每日C	wz'qr'mz'ri'C
+伊利QQ星	yi'li'QQ'xy
+蒙牛优益C	mg'nq'yb'yi'C
+KEC十字绣	KEC'ui'zi'xq
+58同城	58'ts'ig
+72街	72'jx
+4399游戏	4399'yb'xi
+361度	361'du
+UCC咖啡	UCC'ka'fz
+85度C	85'du'C
+IU酒店	IU'jq'dm
 http://	http
 http://www	http
 https://	https
@@ -139,7 +162,7 @@ F6	F6
 F7	F7
 F8	F8
 F9	F9
-3D眼镜D'yǎn'jìng
+3D眼镜	3D'yj'jy
 G杯	G'bz
 G点	G'dm
 G盘	G'pj
@@ -597,12 +620,7 @@ MB	vk'zi'jx
 浙K	ve'K
 浙L	ve'L
 装B	vd'B
-3DSDS
-80式'shì
-85式'shì
-88式'shì
-96式'shì
-99式'shì
+3DS	3DS
 A出口	A'iu'kb
 A和B	A'he'B
 A4腰	A'si'yk
@@ -731,7 +749,6 @@ AK74	AK74
 amd64	amd64
 arm64	arm64
 AV1 Image File Format	AVIF
-B2B	B2B
 B2C	B2C
 C2B	C2B
 C2C	C2C
@@ -803,7 +820,7 @@ X11	X11
 x64	x64
 x86	x86
 x86-64	x86-64
-2FAFA
+2FA	2FA
 AES-128	AES-128
 AES-256	AES-256
 ChaCha20-Poly1305	ChaCha20-Poly1305
@@ -825,7 +842,6 @@ RAID 10	RAID10
 RAID 5	RAID5
 RAID 6	RAID6
 RIPv2	RIPv2
-S3	S3
 SHA-1	SHA-1
 SHA-256	SHA-256
 SHA-512	SHA-512
@@ -835,7 +851,7 @@ Wi-Fi 6	Wi-Fi6
 Wi-Fi 6E	Wi-Fi6E
 Wi-Fi 7	Wi-Fi7
 X.509	X.509
-Two-Factor Authenticationfa
+Two-Factor Authentication	2FA
 Amazon EC2	AmazonEC2
 Amazon S3	AmazonS3
 Fail2ban	Fail2ban
@@ -942,16 +958,12 @@ MPa	vk'pa
 AI短剧	AI'dr'ju
 周K线	vb'K'xm
 做B超	zo'B'ik
-2B铅笔B'qiān'bǐ
-2H铅笔H'qiān'bǐ
-3C认证C'rèn'zhèng
-4B铅笔B'qiān'bǐ
-4H铅笔H'qiān'bǐ
-720pp
-96A式A'shì
-96B式B'shì
-99A式A'shì
-99B式B'shì
+2B铅笔	2B'qm'bi
+2H铅笔	2H'qm'bi
+3C认证	3C'rf'vg
+4B铅笔	4B'qm'bi
+4H铅笔	4H'qm'bi
+720p	720p
 AAA级	AAA'ji
 AB型血	AB'xy'xt
 AB血型	AB'xt'xy
@@ -971,8 +983,6 @@ CO气体	CO'qi'ti
 CT检查	CT'jm'ia
 CT扫描	CT'sk'mc
 Cmd键	Cmd'jm
-DDR4	DDR4
-DDR5	DDR5
 DJ舞曲	DJ'wu'qu
 DVD版	DVD'bj
 Del键	Del'jm
@@ -1144,13 +1154,10 @@ z逆变换	z'ni'bm'hr
 装到C盘	vd'dk'C'pj
 装到D盘	vd'dk'D'pj
 装到E盘	vd'dk'E'pj
-1080pp
-15式轻坦'shì'qīng'tǎn
-59式坦克'shì'tǎn'kè
-69式坦克'shì'tǎn'kè
-7-Zip-Zip
-79式坦克'shì'tǎn'kè
-88vipvip
+1080p	1080p
+15式轻坦	15'ui'qy'tj
+7-Zip	7-Zip
+88vip	88vip
 ABS刹车	ABS'ua'ie
 AI大模型	AI'da'mo'xy
 API调用	API'dc'ys
@@ -1204,7 +1211,6 @@ ETF基金	ETF'ji'jn
 EV充电桩	EV'is'dm'vd
 EV电动车	EV'dm'ds'ie
 Emby服	Emby'fu
-FAT32	FAT32
 FEA分析	FEA'ff'xi
 FFT变换	FFT'bm'hr
 GDP增速	GDP'zg'su
@@ -1406,9 +1412,6 @@ macOS端	macOS'dr
 RIME方案	rime'fh'an
 水溶C100	uv'rs'C'yi'bl
 WiFi伴侣	wifi'bj'lv
-15式轻型坦克'shì'qīng'xíng'tǎn'kè
-62式轻型坦克'shì'qīng'xíng'tǎn'kè
-63式两栖坦克'shì'liǎng'qī'tǎn'kè
 ANSYS软件	ANSYS'rr'jm
 Baidu地图	Baidu'di'tu
 CFO财务总监	CFO'cl'wu'zs'jm
@@ -1448,14 +1451,14 @@ Wi-Fi密码	Wi'jm'Fi'mi'ma
 非常 nice	fz'ih'nice
 江南Style	jd'nj'Style
 就很 nice	jq'hf'nice
+F-P腔	FP'qd
+F-P谐振腔	FP'xx'vf'qd
 macOS版本	macOS'bj'bf
 macOS系统	macOS'xi'ts
 RIME输入法	rime'uu'ru'fa
 随身Wi-Fi	sv'uf'Wi'jm'Fi
 修复若干bug	xq'fu'ro'gj'bug
 智能ABC双拼	vi'ng'ABC'ud'pn
-05式两栖突击车'shì'liǎng'qī'tū'jī'chē
-63A式两栖坦克A'shì'liǎng'qī'tǎn'kè
 Android版	Android'bj
 Android端	Android'dr
 CEO首席执行官	CEO'ub'xi'vi'xy'gr
@@ -1483,7 +1486,7 @@ Windows端	Windows'dr
 fail2ban	fail2ban
 智能ABC输入法	vi'ng'ABC'uu'ru'fa
 周刊少年Jump	vb'kj'uk'nm'Jump
-1PasswordPassword
+1Password	1Password
 Android版本	Android'bj'bf
 Android系统	Android'xi'ts
 Android应用	Android'yy'ys
@@ -1501,16 +1504,12 @@ Windows11	Windows'yi'yi
 all in AI	allinai
 city不city	city'bu'city
 智能ABC双拼方案	vi'ng'ABC'ud'pn'fh'an
-300w clips'wàn'clips
-500w clips'wàn'clips
-800w clips'wàn'clips
 Backspace键	Backspace'jm
 .gitignore	Gitignore
 ThinkPad键盘	ThinkPad'jm'pj
 USB Type-A	USBType-A
 USB Type-B	USBType-B
 USB Type-C	USBType-C
-1000w clips'wàn'clips
 Bluetooth耳机	Bluetooth'er'ji
 Bluetooth设备	Bluetooth'ue'bz
 LoongArch架构	LoongArch'jw'gb
@@ -1521,3 +1520,81 @@ JavaScript编程	JavaScript'bm'ig
 accessibility	a11y
 AMD64（X86_64)架构	amd64
 AMD64（X86_64)架构	x86
+GPT-6 Astra	GPT-6Astra
+GPT-6 Sol	GPT-6Sol
+GPT-6 Luna	GPT-6Luna
+GPT-6.1	GPT-6.1
+GPT-6.1 Sol	GPT-6.1Sol
+GPT-6.1 Terra	GPT-6.1Terra
+GPT-6.2	GPT-6.2
+GPT-6.2 Astra	GPT-6.2Astra
+GPT-6.2 Sol	GPT-6.2Sol
+GPT-6.3	GPT-6.3
+GPT-6.3 Astra	GPT-6.3Astra
+GPT Image 2.6	GPTImage2.6
+Claude Opus 5	ClaudeOpus5
+Claude Opus 5.5	ClaudeOpus5.5
+Claude Sonnet 5.5	ClaudeSonnet5.5
+Claude Haiku 5.5	ClaudeHaiku5.5
+Claude Fable 5.1	ClaudeFable5.1
+Claude Fable 5.2	ClaudeFable5.2
+Claude Mythos 5.2	ClaudeMythos5.2
+Gemini 4	Gemini4
+Gemini 4 Argon	Gemini4Argon
+Gemini 4 Carbon	Gemini4Carbon
+Gemini 4 Hydrogen	Gemini4Hydrogen
+Gemini 4 Neon	Gemini4Neon
+Gemini 3.7 Flash	Gemini3.7Flash
+Gemini 3.8 Flash	Gemini3.8Flash
+Gemini 3.8 Live	Gemini3.8Live
+Gemini Omni 1.1 Flash	GeminiOmni1.1Flash
+Gemini Omni 1.2 Flash	GeminiOmni1.2Flash
+Nano Banana 2	NanoBanana2
+Nano Banana 2.1	NanoBanana2.1
+Nano Banana 3	NanoBanana3
+Qwen4	Qwen4
+Qwen4-Max	Qwen4Max
+Qwen4-35B-A3B	Qwen4-35B-A3B
+Qwen3.8-Max	Qwen3.8Max
+Qwen3.8-Flash-Next	Qwen3.8FlashNext
+GLM-5.4	GLM5.4
+GLM-5.3-Flash	GLM5.3Flash
+DeepSeek-V4.1-Flash	DeepSeekV4.1Flash
+DeepSeek-V4.1-Flash-1017	DeepSeekV4.1Flash1017
+DeepSeek-V4-Pro-0813	DeepSeekV4Pro0813
+Kimi K3.1 Pro	KimiK3.1Pro
+Kimi K3.1 Pro Highspeed	KimiK3.1ProHighspeed
+MiniMax-M4	MiniMaxM4
+MiniMax H3-Image	MiniMaxH3Image
+MiniMax-M3.1-Flash-Preview	MiniMaxM3.1FlashPreview
+MFlashKV	MFlashKV
+Grok 4.5	Grok4.5
+Grok 4.6	Grok4.6
+Grok 4.7	Grok4.7
+Muse Wonder	MuseWonder
+Muse Wonder 1.0	MuseWonder1.0
+Muse Spark 1.3	MuseSpark1.3
+Muse Ember	MuseEmber
+Muse Ember 1.1	MuseEmber1.1
+Mistral Large 4	MistralLarge4
+Voxtral 3	Voxtral3
+Step 5	Step5
+LongCat-2.5	LongCat2.5
+MiMo-V2.6-Pro	MiMoV2.6Pro
+MiMo-V2.6-Flash	MiMoV2.6Flash
+MiMo-V2.6-Flash-MOPD	MiMoV2.6FlashMOPD
+Hy4	Hy4
+Hy4 Flash	Hy4Flash
+ERNIE-5.5-Flash-Preview	ERNIE5.5FlashPreview
+MAI Code 2	MAICode2
+MAI Code 2 Flash	MAICode2Flash
+MAI Image 2.7	MAIImage2.7
+MiniCPM5-15B-A2.5B	MiniCPM5-15B-A2.5B
+Ling-3.2-Flash	Ling3.2Flash
+Ling-3.2-Air	Ling3.2Air
+Amazon Ergo	AmazonErgo
+Inkling 2 Mini	Inkling2Mini
+LFM3-1.7B	LFM3-1.7B
+Wan3.0-Video	Wan3.0Video
+HappyWan	HappyWan
+HappyWan-Prime	HappyWanPrime
