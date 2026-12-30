@@ -19,7 +19,7 @@ jobs:
       - name: 下载最新 chars.txt 和 moran_chai.txt
         run: |
           mkdir -p tools/data
-          wget -O tools/data/chars.txt "https://github.com/rimeinn/rime-moran/blob/main/tools/data/chars.txt?raw=true"
+          wget -O tools/data/chars.txt "https://github.com/rimeinn/rime-moran/tree/main/components/chars/source/chars.txt?raw=true"
           wget -O tools/data/moran_chai.txt "https://github.com/rimeinn/rime-moran/blob/main/tools/data/moran_chai.txt?raw=true"
           wget -O moran_fixed_simp.dict.yaml "https://github.com/rimeinn/rime-moran/blob/main/moran_fixed_simp.dict.yaml?raw=true"
 
