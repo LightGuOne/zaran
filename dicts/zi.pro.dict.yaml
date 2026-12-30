@@ -1,6 +1,6 @@
 # Rime dictionary
 # encoding: utf-8
-#https://github.com/amzxyz/RIME-LMDG
+#https://github.com/amzxyz/rime-wanxiang-data
 ---
 name: zi
 version: "LTS"
@@ -1483,7 +1483,7 @@ sort: by_weight
 㢶	bi;gb	1
 㧙	bi;fb	1
 㪏	bi;pb	1
-㪤	bi;bw	1
+㪤	bi;wb	1
 㮄	bi;mf	1
 㮰	bi;mb	1
 㯇	bi;mt	1
@@ -1547,7 +1547,7 @@ sort: by_weight
 𠽩	bi;kb	1
 𡃇	bi;kb	1
 𡚁	bi;bd	1
-𡚤	bi;dd	1
+𡚤	bi;sd	1
 𡛗	bi;nb	1
 𡠚	bi;nb	1
 𡳄	bi;uh	1
@@ -6600,11 +6600,11 @@ sort: by_weight
 递	di;zd	2597
 敌	di;wu	1702
 弟	di;bp	811
-的	di;bu	770
 抵	di;fd	666
 帝	di;jb	657
 滴	di;dd	650
 蒂	di;cd	647
+狄	di;qh	630
 堤	di;tu	629
 笛	di;vy	622
 迪	di;zy	613
@@ -6612,13 +6612,13 @@ sort: by_weight
 涤	di;dt	546
 提	di;fu	542
 嘀	di;kd	522
-狄	di;qh	501
 邸	di;ed	499
 睇	di;od	497
 谛	di;yd	487
 嫡	di;nd	468
 棣	di;ml	452
 诋	di;yd	444
+的	di;bu	430
 砥	di;ud	428
 骶	di;gd	425
 荻	di;cd	411
@@ -8793,7 +8793,7 @@ sort: by_weight
 𫄩	fj;sm	1
 𫖺	fj;fy	1
 放	fh;wf	71488
-方	fh;wd	17420
+方	fh;dg	17420
 房	fh;hf	17071
 防	fh;ef	9697
 访	fh;yf	2457
@@ -11707,7 +11707,7 @@ sort: by_weight
 𪆹	go;ng	1
 𪈃	go;nu	1
 𪋊	go;lg	1
-𬪇	go;he	1
+𬪇	go;eh	1
 哈	ha;kh	51801
 蛤	ha;ih	2349
 铪	ha;jh	1110
@@ -12537,10 +12537,10 @@ sort: by_weight
 䓳	hf;ch	1
 𦚣	hf;og	1
 哼	hg;kh	9137
-衡	hg;xd	2974
-横	hg;mh	2677
+横	hg;mh	2974
+衡	hg;xd	2677
 恒	hg;xg	2409
-亨	hg;wl	2065
+亨	hg;wl	1465
 桁	hg;mx	440
 蘅	hg;ch	370
 橫	hg;mh	348
@@ -12583,6 +12583,7 @@ sort: by_weight
 𩙯	hg;fh	1
 𪏓	hg;hh	1
 𫰟	hg;na	1
+噷	hm;kq	1
 红	hs;sg	24527
 洪	hs;dg	2948
 宏	hs;bh	2653
@@ -12957,6 +12958,7 @@ sort: by_weight
 虍	hu;hu	9
 綔	hu;xk	8
 膴	hu;ow	6
+冴	hu;dy	6
 曶	hu;ow	1
 鰗	hu;yh	1
 嘑	hu;kh	1
@@ -13337,7 +13339,7 @@ sort: by_weight
 䠉	hw;zg	1
 䴳	hw;mx	1
 䶤	hw;ig	1
-𠌶	hw;rk	1
+𠌶	hw;pk	1
 𠝐	hw;dh	1
 𠤎	hw;gp	1
 𠳂	hw;kk	1
@@ -13774,9 +13776,9 @@ sort: by_weight
 挥	hv;fj	2895
 灰	hv;hu	2750
 辉	hv;gj	736
-恢	hv;xh	727
+悔	hv;xm	727
 徽	hv;xw	718
-悔	hv;xm	715
+恢	hv;xh	703
 慧	hv;xh	690
 绘	hv;sh	655
 毁	hv;ug	622
@@ -14362,8 +14364,9 @@ sort: by_weight
 及	ji;nd	289489
 即	ji;eg	117088
 既	ji;gg	16948
-计	ji;yu	5508
 急	ji;xi	5397
+记	ji;yj	5363
+计	ji;yu	5008
 积	ji;hv	4046
 几	ji;py	3843
 暨	ji;dj	3172
@@ -14374,7 +14377,6 @@ sort: by_weight
 己	ji;ag	1100
 基	ji;tq	1088
 技	ji;fv	1079
-记	ji;yj	1063
 级	ji;sj	1056
 际	ji;eu	870
 极	ji;mj	855
@@ -14424,9 +14426,9 @@ sort: by_weight
 亟	ji;aa	313
 跻	ji;zq	298
 伎	ji;rv	297
-荠	ji;cq	277
+蓟	ji;cd	277
 畿	ji;tg	266
-蓟	ji;cd	255
+荠	ji;cq	255
 笈	ji;vj	241
 骥	ji;mg	237
 稷	ji;hw	229
@@ -17908,6 +17910,7 @@ sort: by_weight
 懏	jp;xj	38
 攈	jp;fh	38
 銁	jp;jx	38
+鋆	jp;jj	35
 筠	jp;vj	28
 陖	jp;ej	23
 葰	jp;cj	20
@@ -18335,7 +18338,7 @@ sort: by_weight
 㞹	ke;uk	1
 㤩	ke;xg	1
 㥛	ke;xj	1
-㪙	ke;gw	1
+㪙	ke;wg	1
 㪡	ke;ph	1
 㪼	ke;jk	1
 㲺	ke;dq	1
@@ -19224,7 +19227,7 @@ sort: by_weight
 㗥	ko;kg	1
 㣪	ko;xy	1
 㨯	ko;fg	1
-㪙	ko;gw	1
+㪙	ko;wg	1
 䄆	ko;uu	1
 䄑	ko;uh	1
 䙃	ko;yo	1
@@ -19850,6 +19853,7 @@ sort: by_weight
 雷	lz;yt	5248
 累	lz;st	5143
 泪	lz;do	5040
+嘞	lz;kl	2141
 蕾	lz;cl	1387
 垒	lz;tl	894
 磊	lz;uu	569
@@ -19881,7 +19885,6 @@ sort: by_weight
 絫	lz;sl	154
 蕌	lz;cj	150
 勒	lz;lg	148
-嘞	lz;kl	141
 鑸	lz;jl	136
 纇	lz;my	134
 櫑	lz;ml	134
@@ -20118,11 +20121,16 @@ sort: by_weight
 镉	li;jg	72
 鬲	li;aa	66
 坜	li;tl	61
+裡	li;yl	46
 浬	li;dl	45
 釐	li;lw	27
 轹	li;il	26
 醨	li;yl	25
+褵	li;yl	19
 朸	li;ml	11
+禲	li;ul	10
+䄜	li;ul	6
+䙰	li;yl	4
 凓	li;dl	1
 珕	li;wl	1
 峛	li;ul	1
@@ -20131,7 +20139,6 @@ sort: by_weight
 浰	li;dl	1
 砬	li;ul	1
 𫵷	li;ul	1
-裡	li;yl	1
 裏	li;wy	1
 嚟	li;kl	1
 歷	li;iv	1
@@ -20172,7 +20179,6 @@ sort: by_weight
 儷	li;rl	1
 蒞	li;cw	1
 瓑	li;wl	1
-褵	li;yl	1
 籬	li;vl	1
 斄	li;li	1
 欐	li;ml	1
@@ -20258,7 +20264,6 @@ sort: by_weight
 艃	li;vl	1
 綟	li;sl	1
 粴	li;ml	1
-禲	li;ul	1
 巁	li;ul	1
 穲	li;hl	1
 檪	li;ml	1
@@ -20355,7 +20360,6 @@ sort: by_weight
 㿨	li;bl	1
 䁻	li;ol	1
 䃯	li;um	1
-䄜	li;ul	1
 䅄	li;hl	1
 䅻	li;hl	1
 䇐	li;ll	1
@@ -20377,7 +20381,6 @@ sort: by_weight
 䗍	li;it	1
 䗶	li;ig	1
 䘈	li;il	1
-䙰	li;yl	1
 䚏	li;jl	1
 䚕	li;jl	1
 䟏	li;zl	1
@@ -20776,7 +20779,7 @@ sort: by_weight
 㥕	lm;xy	1
 㦁	lm;xl	1
 㦑	lm;xg	1
-㪘	lm;rw	1
+㪘	lm;wr	1
 㪝	lm;pj	1
 㯬	lm;lj	1
 㰈	lm;ll	1
@@ -21586,13 +21589,13 @@ sort: by_weight
 𫟀	ly;mx	1
 𫟑	ly;cl	1
 六	lq;wb	27707
-陆	lq;ej	5322
 刘	lq;dw	5215
 留	lq;td	5110
 流	lq;di	5100
 柳	lq;mm	2843
 浏	lq;dl	691
 瘤	lq;bl	656
+陆	lq;ej	646
 溜	lq;dl	623
 硫	lq;ui	590
 琉	lq;wi	583
@@ -25115,7 +25118,6 @@ sort: by_weight
 浽	nz;dt	1
 餧	nz;uw	1
 㐻	nz;rn	1
-㖏	nz;kn	1
 㘨	nz;tn	1
 㨅	nz;fr	1
 㼏	nz;gt	1
@@ -25514,6 +25516,7 @@ sort: by_weight
 齧	nx;id	113
 糱	nx;mx	97
 帇	nx;aa	92
+㖏	nx;kn	91
 躡	nx;zn	87
 囁	nx;kn	82
 顳	nx;yn	82
@@ -25815,7 +25818,7 @@ sort: by_weight
 羺	nb;yx	42
 㝹	nb;um	1
 䅶	nb;hr	1
-䨲	nb;xt	1
+䨲	nb;tx	1
 搙	nb;fr	1
 㳶	nb;dr	1
 䔈	nb;cg	1
@@ -28681,7 +28684,7 @@ sort: by_weight
 㤍	qc;xq	1
 㨽	qc;ff	1
 㩰	qc;fm	1
-㪣	qc;gw	1
+㪣	qc;wg	1
 㱶	qc;dp	1
 㴥	qc;dq	1
 䀉	qc;mq	1
@@ -28864,12 +28867,12 @@ sort: by_weight
 擒	qn;fq	527
 芹	qn;cj	509
 禽	qn;rl	458
-嗪	qn;kq	445
+噙	qn;kq	445
 芩	qn;cj	426
 檎	qn;mq	408
 溱	qn;dq	408
 衾	qn;yj	393
-噙	qn;kq	380
+嗪	qn;kq	380
 揿	qn;fq	374
 骎	qn;my	309
 吣	qn;kx	302
@@ -29457,6 +29460,7 @@ sort: by_weight
 𪨰	qu;uq	111
 岨	qu;uq	107
 𫭟	qu;tq	99
+麯	qu;mq	91
 佢	qu;rj	86
 苣	qu;cj	84
 區	qu;kp	81
@@ -29475,7 +29479,6 @@ sort: by_weight
 駈	qu;mq	1
 蟝	qu;iq	1
 粬	qu;mq	1
-麯	qu;mq	1
 紶	qu;sq	1
 鸜	qu;nq	1
 覷	qu;jx	1
@@ -30836,7 +30839,7 @@ sort: by_weight
 參	sj;sp	1
 㤾	sj;xm	1
 㧲	sj;fs	1
-㪚	sj;xw	1
+㪚	sj;wx	1
 䀐	sj;op	1
 䈀	sj;vu	1
 䉈	sj;vs	1
@@ -37512,7 +37515,7 @@ sort: by_weight
 惜	xi;xx	873
 析	xi;mj	842
 细	xi;st	799
-嘻	xi;kx	771
+吸	xi;kj	771
 袭	xi;ly	753
 晰	xi;ox	713
 稀	xi;hx	707
@@ -37522,7 +37525,7 @@ sort: by_weight
 夕	xi;pd	680
 熙	xi;hs	661
 膝	xi;oq	655
-吸	xi;kj	647
+嘻	xi;kx	647
 牺	xi;nx	611
 媳	xi;nx	598
 隙	xi;ex	594
@@ -39029,7 +39032,7 @@ sort: by_weight
 硣	xc;ux	1
 蟰	xc;is	1
 𢽾	xc;px	1
-㪣	xc;gw	1
+㪣	xc;wg	1
 㬵	xc;oj	1
 䥵	xc;jx	1
 䒕	xc;cx	1
@@ -40851,6 +40854,7 @@ sort: by_weight
 圔	ya;kh	7
 挜	ya;fy	2
 孲	ya;zy	2
+冴	ya;dy	2
 蕥	ya;cy	1
 劜	ya;lg	1
 俹	ya;ry	1
@@ -40868,7 +40872,6 @@ sort: by_weight
 䆘	ya;xj	1
 䦪	ya;mh	1
 𡶦	ya;uq	1
-冴	ya;dy	1
 埡	ya;ty	1
 拁	ya;fj	1
 椻	ya;mn	1
@@ -44697,13 +44700,13 @@ sort: by_weight
 元	yr;aw	276319
 缘	yr;st	5513
 员	yr;kb	5402
+圆	yr;ky	4388
 袁	yr;ty	4286
 院	yr;ew	4071
 源	yr;dy	3867
 远	yr;zy	3673
 园	yr;ky	3489
 愿	yr;xy	3314
-圆	yr;ky	1188
 媛	yr;ny	1120
 援	yr;fy	747
 怨	yr;xe	742
@@ -46857,7 +46860,6 @@ sort: by_weight
 诤	vg;yv	400
 钲	vg;jv	379
 烝	vg;hi	347
-憕	vg;xd	321
 證	vg;yd	313
 箏	vg;vv	308
 爭	vg;va	307
@@ -46876,6 +46878,7 @@ sort: by_weight
 撜	vg;fd	166
 凧	vg;jj	160
 氶	vg;au	151
+憕	vg;xd	147
 錚	vg;jv	146
 篜	vg;vh	127
 崝	vg;uq	124
@@ -47015,11 +47018,11 @@ sort: by_weight
 秩	vi;hu	625
 稚	vi;hv	593
 蜘	vi;iv	555
-挚	vi;uv	552
+掷	vi;fv	552
 侄	vi;rv	532
 帜	vi;jv	518
+挚	vi;uv	502
 趾	vi;zv	502
-掷	vi;fv	502
 窒	vi;xv	475
 酯	vi;yv	394
 痔	vi;bs	381

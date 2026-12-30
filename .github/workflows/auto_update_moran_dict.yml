@@ -36,7 +36,7 @@ jobs:
       - name: 创建输出子目录（确保目标路径存在）
         run: |
           mkdir -p lua
-          mkdir -p other_dicts/chaifen
+          mkdir -p dicts/chaifen
 
       - name: 运行生成脚本（输出到仓库根目录）
         env:
@@ -52,7 +52,7 @@ jobs:
             tools/data/moran_chai.txt
             moran.chars.dict.yaml
             lua/zrmdb.txt
-            other_dicts/chaifen/zrm_chaifen.dict.yaml
+            dicts/chaifen/zrm_chaifen.dict.yaml
           message: 'ci: 同步moran词库'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

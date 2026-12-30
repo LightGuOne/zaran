@@ -8,6 +8,7 @@
 #
 # Primary Author: ksqsf
 # Contributors: 吕奉先, SunShine, 吥捨洳楓, 三山剑客, Kuroame, 吾因孰
+# Last-Modified-Date: 2026-11-24
 
 ⺁	px	{⺁}	
 ⺄	yi	{乙}	
@@ -1803,35 +1804,25 @@
 㪓	pg	攴乖	auto
 㪓	gp	乖攴	auto
 㪔	pl	攴林	auto
-㪔	lp	林攴	auto
 㪕	pv	攴卓	auto
-㪕	vp	卓攴	auto
 㪖	pl	攴录	auto
-㪖	lp	录攴	auto
-㪗	pk	攴口	auto
-㪗	lp	立攴	auto
-㪘	rw	人攵	auto
-㪙	gw	果攵	auto
-㪚	xw	昔攵	auto
-㪛	pu	攴甚	auto
-㪛	up	甚攴	auto
-㪜	pd	攴耑	auto
-㪜	dp	耑攴	auto
-㪝	pj	攴柬	auto
-㪝	jp	柬攴	auto
-㪞	pm	攴冒	auto
-㪞	mp	冒攴	auto
+㪗	pk	攴口	
+㪘	wr	攵人	auto
+㪙	wg	攵果	
+㪚	wx	攵昔	
+㪛	pu	攴甚	
+㪜	pd	攴耑	
+㪝	pj	攴柬	
+㪞	pm	攴冒	
 㪟	wo	攵日	
-㪠	pj	攴兼	auto
-㪠	jp	兼攴	auto
-㪡	ph	攴害	auto
-㪡	hp	害攴	auto
-㪢	ps	攴叟	auto
-㪢	sp	叟攴	auto
-㪣	gw	高攵	auto
-㪤	bw	畢攵	auto
-㪥	pq	攴且	auto
-㪥	hp	虍攴	auto
+㪠	pj	攴兼	
+㪡	ph	攴害	
+㪢	ps	攴叟	
+㪣	wg	攵高	
+㪤	wb	攵畢	
+㪤	bw	畢攵	
+㪥	pq	攴且	
+㪥	hp	虍攴	
 㪦	yw	寅攵	auto
 㪧	px	攴翕	auto
 㪧	xp	翕攴	auto
@@ -4445,6 +4436,7 @@
 䑝	ib	舛冖	
 䑝	ki	口舛	
 䑞	ik	舛匚	
+䑞	ki	匚舛	
 䑟	uh	舜皇	auto
 䑠	vl	舟了	auto
 䑡	vi	舟叉	
@@ -6009,7 +6001,8 @@
 䨯	yi	雨陳	auto
 䨰	yg	雨革	auto
 䨱	yf	雨復	auto
-䨲	xt	需兔	auto
+䨲	tx	兔需	
+䨲	xt	需兔	
 䨳	yj	雨見	auto
 䨴	yd	雨對	auto
 䨵	yt	雨潭	auto
@@ -6834,7 +6827,8 @@
 䵅	ma	麥敖	auto
 䵆	mm	麥蒙	auto
 䵇	mw	麻攵	auto
-䵈	mh	麻後	auto
+䵈	mh	麻後	
+䵈	hm	後麻	
 䵉	my	麻俞	auto
 䵊	dh	丹黄	auto
 䵊	hd	黄丹	auto
@@ -14512,8 +14506,8 @@
 斷	jy	斤幺	
 斸	ji	斤虫	
 斸	ju	斤屬	
-方	wd	亠刀	
 方	dg	丶𠃌	
+方	wd	亠刀	
 方	dp	丶丿	
 方	dw	丶万	
 斺	fj	方介	
@@ -32926,8 +32920,8 @@
 𠂷	pg	丿干	auto
 𠂷	yg	夭干	auto
 𠂸	pc	丿廾	auto
-𠂹	pr	丿人	auto
-𠂹	rr	亻人	auto
+𠂹	pr	丿人	
+𠂹	rr	亻人	
 𠂺	xc	囟廿	auto
 𠂺	xn	囟廿	auto
 𠂻	pp	丿丿	auto
@@ -33570,7 +33564,8 @@
 𠌴	ri	亻舂	auto
 𠌴	rj	人臼	auto
 𠌵	rn	亻鳥	auto
-𠌶	rk	亻亏	auto
+𠌶	pk	丿亏	
+𠌶	rk	亻亏	
 𠌷	rv	亻執	auto
 𠌸	rp	亻屏	auto
 𠌹	rp	亻丿	auto
@@ -36084,8 +36079,8 @@
 𠮫	wk	丸口	auto
 𠮬	kw	口丸	auto
 𠮭	ku	口勺	auto
-𠮮	ka	口一	auto
-𠮮	py	丿右	auto
+𠮮	kq	口千	
+𠮮	py	丿右	
 𠮯	kj	口己	auto
 𠮯	jk	己口	auto
 𠮱	kk	口亏	auto
@@ -37931,8 +37926,9 @@
 𡍬	tk	土冂	auto
 𡍭	ht	狠土	auto
 𡍭	th	土狠	auto
-𡍮	tr	土人	auto
-𡍮	ra	亻一	auto
+𡍮	tr	土人	
+𡍮	pt	亻土	
+𡍮	pa	亻一	
 𡍯	gt	弓土	auto
 𡍯	td	土丶	auto
 𡍰	tu	土殳	auto
@@ -38879,8 +38875,8 @@
 𡚟	dn	大難	auto
 𡚠	dj	大矍	auto
 𡚣	dl	大林	auto
-𡚤	dd	大大	auto
-𡚤	sd	罒大	auto
+𡚤	sd	罒大	
+𡚤	ds	大罒	
 𡚥	hc	奂藏	auto
 𡚦	nd	女丶	auto
 𡚧	nb	女匕	auto
@@ -49344,7 +49340,8 @@
 𣰅	my	毛羽	auto
 𣰅	mx	毛翕	auto
 𣰆	md	毛登	auto
-𣰇	my	毛矞	auto
+𣰇	my	毛矞	
+𣰇	mk	毛口	
 𣰈	mj	毛幾	auto
 𣰉	bm	敝毛	auto
 𣰉	mb	毛敝	auto
@@ -53896,7 +53893,8 @@
 𤼴	dj	癶弆	auto
 𤼵	du	癶矢	auto
 𤼶	dl	登力	auto
-𤼷	dc	登廾	auto
+𤼷	cd	廾登	
+𤼷	dc	登廾	
 𤼹	db	癶敗	auto
 𤼺	du	癶殳	auto
 𤼻	di	癶齒	auto
@@ -56405,7 +56403,8 @@
 𥤆	hj	禾薦	auto
 𥤇	hc	禾參	auto
 𥤈	hy	禾又	auto
-𥤉	hy	禾龠	auto
+𥤉	hc	禾冊	
+𥤉	hy	禾龠	
 𥤊	hv	禾隹	auto
 𥤋	hn	禾聶	auto
 𥤋	nh	聶禾	auto
@@ -68860,7 +68859,8 @@
 𨫐	jv	金窒	auto
 𨫑	jh	金患	auto
 𨫒	jy	金雨	auto
-𨫓	ji	金呈	auto
+𨫓	jw	金王	
+𨫓	ji	金呈	
 𨫔	jw	金丸	auto
 𨫔	tj	土金	auto
 𨫕	jw	金攵	auto
@@ -80742,7 +80742,7 @@
 𫨬	ql	去來	auto
 𫨱	st	厶土	auto
 𫨱	yq	业去	auto
-𫨲	ay	一又	auto
+𫨲	yk	又丂	
 𫨳	dy	丹又	auto
 𫨳	yd	又丹	auto
 𫨴	wy	未又	auto
@@ -83923,38 +83923,45 @@
 𬩮	zb	辶壁	auto
 𬩰	li	連呈	auto
 𬩰	zi	辵呈	auto
-𬩳	le	力阝	auto
-𬩴	yy	邑又	auto
-𬩶	ne	牛阝	auto
-𬩷	ve	占阝	auto
-𬩺	gy	共邑	auto
-𬩺	yg	邑共	auto
+𬩳	el	阝力	
+𬩳	le	力阝	
+𬩴	yy	邑又	
+𬩶	en	阝牛	
+𬩶	ne	牛阝	
+𬩷	ev	阝占	
+𬩺	gy	共邑	
+𬩺	yg	邑共	
 𬩽	ex	阝寻	
-𬩽	xe	寻阝	auto
-𬩾	le	来阝	auto
-𬩿	ve	止阝	auto
-𬪀	oe	日阝	auto
-𬪄	na	那亅	auto
-𬪇	he	或阝	auto
-𬪉	ye	易阝	auto
-𬪌	de	旦阝	auto
+𬩾	el	阝来	
+𬩿	et	阝土	
+𬪀	en	阝女	
+𬪄	na	那亅	
+𬪄	ng	那亇	
+𬪄	eg	阝亇	
+𬪄	ea	阝亅	
+𬪇	eh	阝或	
+𬪉	ey	阝易	
+𬪌	ew	阝勿	
+𬪌	ey	阝昜	
 𬪍	em	阝贸	
-𬪎	be	白阝	auto
-𬪑	xe	芯阝	auto
-𬪒	ke	口阝	auto
-𬪓	je	今阝	auto
-𬪕	ce	艹阝	auto
-𬪗	se	罒阝	auto
-𬪙	be	稟阝	auto
-𬪚	ge	广阝	auto
-𬪛	we	尾阝	auto
-𬪜	qe	齊阝	auto
-𬪝	ce	蔡阝	auto
-𬪟	ze	自阝	auto
-𬪠	ee	噩阝	auto
-𬪡	we	無阝	auto
-𬪤	fe	繁阝	auto
-𬪥	se	罒阝	auto
+𬪎	em	阝木	
+𬪑	ec	阝廾	
+𬪒	ex	阝幸	
+𬪓	ey	阝酉	
+𬪕	eo	阝月	
+𬪗	eh	阝睘	
+𬪗	ey	阝𧘇	
+𬪙	eb	阝稟	
+𬪚	ev	阝隹	
+𬪚	ey	阝䧹	
+𬪛	et	阝尘	
+𬪜	eq	阝齊	
+𬪝	ec	阝蔡	
+𬪟	ef	阝方	
+𬪠	ee	阝噩	
+𬪡	eo	阝日	
+𬪤	ef	阝繁	
+𬪥	eo	阝日	
 𬪧	yq	酉区	auto
 𬪨	yj	酉戋	auto
 𬪩	yn	酉农	
@@ -91336,8 +91343,9 @@
 𰔼	fs	扌糸	auto
 𰔾	nt	拿提	auto
 𰕁	vx	支寻	auto
-𰕂	vq	支奇	auto
-𰕃	ap	一攴	auto
+𰕂	vk	支可	
+𰕂	vq	支奇	
+𰕃	pk	攴丂	
 𰕅	pq	攴区	auto
 𰕅	qp	区攴	auto
 𰕆	fp	方攴	auto
@@ -100330,6 +100338,9 @@
 𠃉	gg	乚乚	
 𬻒	ag	一乚	
 𠁢	ay	丨乙	
+𳏮	nh	鳥畫	
+𮤔	md	門丶	
+𳋬	us	饣宋	
 
 # 待考
 
@@ -113746,7 +113757,6 @@
 #𮤏	mj	門江	
 #𮤓	mu	門少	
 #𮤓	vm	止門	
-#𮤔	jd	間丶	
 #𮤔	md	門丶	
 #𮤛	mx	門西	
 #𮤠	ml	門梨	
@@ -119852,7 +119862,6 @@
 #𳋧	nu	餒食	
 #𳋧	un	食餒	
 #𳋫	ul	食吝	
-#𳋬	us	饣宋	
 #𳋭	uh	食合	
 #𳋰	ua	食庵	
 #𳋴	ud	首豆	
@@ -119995,8 +120004,6 @@
 #𳏪	nu	鳥善	
 #𳏭	dn	单鳥	
 #𳏭	ng	鳥戈	
-#𳏮	hn	畫鳥	
-#𳏮	nh	鳥畫	
 #𳏴	ny	鳥粤	
 #𳏻	nn	鳥鳥	
 #𳏻	in	厂鳥	
@@ -120051,3 +120058,7 @@
 #𳑸	lv	立重	
 #𳑹	lv	立中	
 #𳑹	ak	丨口	
+
+# Local Variables:
+# time-stamp-pattern: "20/Last-Modified-Date: %Y-%m-%d$"
+# End:

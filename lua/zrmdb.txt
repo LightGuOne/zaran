@@ -1635,23 +1635,23 @@
 㪑	py yp
 㪒	pe ep
 㪓	pg gp
-㪔	pl lp
-㪕	pv vp
-㪖	pl lp
-㪗	pk lp
-㪘	rw
-㪙	gw
-㪚	xw
-㪛	pu up
-㪜	pd dp
-㪝	pj jp
-㪞	pm mp
+㪔	pl
+㪕	pv
+㪖	pl
+㪗	pk
+㪘	wr
+㪙	wg
+㪚	wx
+㪛	pu
+㪜	pd
+㪝	pj
+㪞	pm
 㪟	wo
-㪠	pj jp
-㪡	ph hp
-㪢	ps sp
-㪣	gw
-㪤	bw
+㪠	pj
+㪡	ph
+㪢	ps
+㪣	wg
+㪤	wb bw
 㪥	pq hp
 㪦	yw
 㪧	px xp
@@ -4105,7 +4105,7 @@
 䑛	ud
 䑜	um uy
 䑝	kf ib ki
-䑞	ik
+䑞	ik ki
 䑟	uh
 䑠	vl
 䑡	vi
@@ -5587,7 +5587,7 @@
 䨯	yi
 䨰	yg
 䨱	yf
-䨲	xt
+䨲	tx xt
 䨳	yj
 䨴	yd
 䨵	yt
@@ -6371,7 +6371,7 @@
 䵅	ma
 䵆	mm
 䵇	mw
-䵈	mh
+䵈	mh hm
 䵉	my
 䵊	dh hd
 䵋	hy
@@ -12563,7 +12563,7 @@
 斶	ju
 斷	ja jv jy
 斸	ji ju
-方	wd dg dp dw
+方	dg wd dp dw
 斺	fj
 斻	fj
 於	fd
@@ -28169,7 +28169,7 @@
 𠌳	rn rr
 𠌴	ri rj
 𠌵	rn
-𠌶	rk
+𠌶	pk rk
 𠌷	rv
 𠌸	rp
 𠌹	rp
@@ -30112,7 +30112,7 @@
 𠮫	kw wk
 𠮬	kw
 𠮭	ku
-𠮮	ka py
+𠮮	kq py
 𠮯	kj jk
 𠮱	kk
 𠮲	kk
@@ -31708,7 +31708,7 @@
 𡍫	tz
 𡍬	tk
 𡍭	ht th
-𡍮	tr ra
+𡍮	tr pt pa
 𡍯	gt td
 𡍰	tu
 𡍱	kt tv
@@ -32423,7 +32423,7 @@
 𡚟	dn
 𡚠	dj
 𡚣	dl
-𡚤	dd sd
+𡚤	sd ds
 𡚥	hc
 𡚦	nd
 𡚧	nb
@@ -40712,7 +40712,7 @@
 𣰄	em me
 𣰅	my mx
 𣰆	md
-𣰇	my
+𣰇	my mk
 𣰈	mj
 𣰉	bm mb
 𣰊	mn nm
@@ -44637,7 +44637,7 @@
 𤼴	dj
 𤼵	du
 𤼶	dl
-𤼷	dc
+𤼷	cd dc
 𤼹	db
 𤼺	du
 𤼻	di
@@ -46721,7 +46721,7 @@
 𥤆	hj
 𥤇	hc
 𥤈	hy
-𥤉	hy
+𥤉	hc hy
 𥤊	hv
 𥤋	hn nh
 𥤌	hy
@@ -57502,7 +57502,7 @@
 𨫐	jv
 𨫑	jh
 𨫒	jy
-𨫓	ji
+𨫓	jw ji
 𨫔	jw tj
 𨫕	jw
 𨫖	jw
@@ -67373,7 +67373,7 @@
 𫨪	ss
 𫨬	ql
 𫨱	st yq
-𫨲	ay
+𫨲	yk
 𫨳	dy yd
 𫨴	wy yw
 𫨵	wy yw
@@ -70107,36 +70107,36 @@
 𬩫	zb
 𬩮	zb
 𬩰	li zi
-𬩳	le
+𬩳	el le
 𬩴	yy
-𬩶	ne
-𬩷	ve
+𬩶	en ne
+𬩷	ev
 𬩺	gy yg
-𬩽	ex xe
-𬩾	le
-𬩿	ve
-𬪀	oe
-𬪄	na
-𬪇	he
-𬪉	ye
-𬪌	de
+𬩽	ex
+𬩾	el
+𬩿	et
+𬪀	en
+𬪄	na ng eg ea
+𬪇	eh
+𬪉	ey
+𬪌	ew ey
 𬪍	em
-𬪎	be
-𬪑	xe
-𬪒	ke
-𬪓	je
-𬪕	ce
-𬪗	se
-𬪙	be
-𬪚	ge
-𬪛	we
-𬪜	qe
-𬪝	ce
-𬪟	ze
+𬪎	em
+𬪑	ec
+𬪒	ex
+𬪓	ey
+𬪕	eo
+𬪗	eh ey
+𬪙	eb
+𬪚	ev ey
+𬪛	et
+𬪜	eq
+𬪝	ec
+𬪟	ef
 𬪠	ee
-𬪡	we
-𬪤	fe
-𬪥	se
+𬪡	eo
+𬪤	ef
+𬪥	eo
 𬪧	yq
 𬪨	yj
 𬪩	yn
@@ -76361,8 +76361,8 @@
 𰔼	fs
 𰔾	nt
 𰕁	vx
-𰕂	vq
-𰕃	ap
+𰕂	vk vq
+𰕃	pk
 𰕅	pq qp
 𰕆	fp
 𰕇	bw
@@ -84077,6 +84077,9 @@
 𠃉	py gg
 𬻒	ag
 𠁢	ay
+𳏮	nh
+𮤔	md
+𳋬	us
 𣮚	mf
 𣴅	df
 𨯾	jj
@@ -84104,14 +84107,3 @@
 𲈳	mj mf
 𲯑	qj
 𳈉	mf
-𰆊	
-𰰟	
-𬺤	
-𭷔	
-𰀅	
-𬺨	
-𫠣	
-𣲪	
-𫍝	
-𥘵	
-𢩪	
