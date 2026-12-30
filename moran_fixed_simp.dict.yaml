@@ -5,7 +5,7 @@
 
 ---
 name: moran_fixed_simp
-version: "20261129"
+version: "20261219"
 sort: original
 columns:
   - text
@@ -4176,7 +4176,6 @@ AVL树	avlu
 白兰	bllj
 筚路蓝缕	blll
 白脸	bllm
-博丽灵梦	bllm
 白磷	blln
 败落	bllo
 摆轮	bllp
@@ -22961,6 +22960,8 @@ F盘	fpj
 高考试题	gkut
 高数	gkuu
 港口设施	gkuu
+高刷	gkuw
+搞耍	gkuw
 篙	gkv
 公开招标	gkvb
 告状	gkvd
@@ -23262,7 +23263,6 @@ F盘	fpj
 顾命大臣	gmdi
 关门大吉	gmdj
 革命道路	gmdl
-古明地恋	gmdl
 国民党反动派	gmdp
 国美电器	gmdq
 国民党人	gmdr
@@ -50353,7 +50353,7 @@ JK制服	jkvf
 来者不善，善者不来	lvbl
 滤波	lvbo
 恋栈不去	lvbq
-率部	lvbu
+吕布	lvbu
 来者不善	lvbu
 率兵	lvby
 来之不易	lvby
@@ -81060,8 +81060,8 @@ U盘	upj
 说起来容易做起来难	uqln
 盛气凌人	uqlr
 恃强凌弱	uqlr
-失去理智	uqlv
 身强力壮	uqlv
+失去理智	uqlv
 失去联系	uqlx
 失去理性	uqlx
 失去目标	uqmb
@@ -82488,6 +82488,8 @@ U盘	upj
 上无片瓦	uwpw
 商务培训	uwpx
 刷屏	uwpy
+刷漆	uwqi
+耍起	uwqi
 史无前例	uwql
 耍钱	uwqm
 舍我其谁	uwqu
@@ -109855,6 +109857,7 @@ U盘	upj
 左开右闭	zkyb
 遭殃	zkyh
 早已	zkyi
+造诣	zkyi
 造谣	zkyk
 左看右看	zkyk
 噪音	zkyn
